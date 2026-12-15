@@ -2,12 +2,28 @@
 
 [Français](README.fr.md)
 
+[![Tests](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml/badge.svg)](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml)
+
 iPhone and iPad keyboard in Swift 6 and SwiftUI (iOS 17+), in English and French.
+
+<p align="center">
+  <img src="docs/typing.png" width="24%" alt="Typing with suggestions">
+  <img src="docs/ai.png" width="24%" alt="AI actions">
+  <img src="docs/editor.png" width="24%" alt="Code editor">
+  <img src="docs/theme.png" width="24%" alt="Iris theme in dark mode">
+</p>
 
 - AZERTY, QWERTY or QWERTZ typing, swipe, suggestions and autocorrection, with no server
 - Emoji, GIFs, snippets, clipboard history, trackpad on the space bar
 - AI actions on text and code: Apple Intelligence, or Claude, OpenAI and DeepSeek with your own key
 - Built-in code editor, themes, one-handed mode
+
+## How it works
+
+- **Swipe.** Each word has an ideal path through the centers of its keys. The finger's path is resampled to 32 points and compared with it, letters are aligned in order by dynamic programming, and the result is weighted by how likely the word is in context.
+- **Prediction.** Word, bigram and trigram counts come from Tatoeba sentences and live in a read-only, memory-mapped SQLite file, because iOS gives a keyboard very little memory.
+- **Touch.** A single UIKit multi-touch surface covers the SwiftUI keys. Each key responds over its whole cell, so there are no dead zones between keys.
+- **AI.** Apple Intelligence and the external services share one streaming interface. Nothing is sent until you tap an action.
 
 ## Install on your iPhone
 

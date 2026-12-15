@@ -2,12 +2,28 @@
 
 [English](README.md)
 
+[![Tests](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml/badge.svg)](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml)
+
 Clavier iPhone et iPad en Swift 6 et SwiftUI (iOS 17+), en français et en anglais.
+
+<p align="center">
+  <img src="docs/typing.png" width="24%" alt="Frappe avec suggestions">
+  <img src="docs/ai.png" width="24%" alt="Actions IA">
+  <img src="docs/editor.png" width="24%" alt="Éditeur de code">
+  <img src="docs/theme.png" width="24%" alt="Thème Iris en mode sombre">
+</p>
 
 - Frappe AZERTY, QWERTY ou QWERTZ, glissement, suggestions et autocorrection, sans serveur
 - Emojis, GIF, snippets, historique du presse-papiers, trackpad sur la barre d'espace
 - Actions IA sur le texte et le code : Apple Intelligence, ou Claude, OpenAI et DeepSeek avec ta propre clé
 - Éditeur de code intégré, thèmes, mode une main
+
+## Comment ça marche
+
+- **Glissement.** Chaque mot a un chemin idéal qui passe par le centre de ses touches. Le tracé du doigt est ramené à 32 points et comparé à ce chemin, les lettres sont alignées dans l'ordre par programmation dynamique, puis le résultat est pondéré par la probabilité du mot dans le contexte.
+- **Prédiction.** Les fréquences des mots, des paires et des triplets viennent des phrases de Tatoeba. Elles sont dans un fichier SQLite en lecture seule, projeté en mémoire, car iOS laisse très peu de mémoire à un clavier.
+- **Toucher.** Une seule surface multi-touch UIKit couvre les touches SwiftUI. Chaque touche réagit sur toute sa cellule : il n'y a pas de zone morte entre les touches.
+- **IA.** Apple Intelligence et les services externes passent par la même interface en streaming. Rien n'est envoyé tant que tu ne lances pas une action.
 
 ## Installer sur ton iPhone
 
