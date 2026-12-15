@@ -1,0 +1,35 @@
+# Généré par ./build.sh depuis project.yml
+*.xcodeproj/
+*.xcworkspace/
+KeyboardApp/Info.plist
+KeyboardApp/KeyboardApp.entitlements
+KeyboardExtension/Info.plist
+KeyboardExtension/KeyboardExtension.entitlements
+
+# Compilation
+build/
+DerivedData/
+*.xcresult
+*.ipa
+*.dSYM/
+__pycache__/
+
+# Réglages locaux
+Config/Local.xcconfig
+xcuserdata/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+
+# Signature et secrets
+*.p8
+*.p12
+*.cer
+*.key
+*.mobileprovision
+.env*
+
+# Copies de conflit iCloud (« Info 2.plist »)
+* [0-9].*
+* [0-9][0-9].*

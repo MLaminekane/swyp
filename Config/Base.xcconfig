@@ -1,0 +1,8 @@
+// Identifiants par défaut (simulateur et tests).
+// Pour un iPhone, ./build.sh crée Config/Local.xcconfig (ignoré par git) avec ton équipe
+// et un identifiant unique. Modifie Local.xcconfig, pas ce fichier.
+APP_BUNDLE_ID = com.example.swyp
+APP_GROUP_ID = group.$(APP_BUNDLE_ID)
+KEYCHAIN_GROUP_ID = $(APP_BUNDLE_ID).shared
+
+#include? "Local.xcconfig"

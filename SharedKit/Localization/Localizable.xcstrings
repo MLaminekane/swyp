@@ -1,0 +1,5335 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    " ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " "
+          }
+        }
+      }
+    },
+    " Retour le %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Available again on %@."
+          }
+        }
+      }
+    },
+    "%@ : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %@"
+          }
+        }
+      }
+    },
+    "%@ réfléchit…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is thinking…"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld / 1 000": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 1,000"
+          }
+        }
+      }
+    },
+    "%lld / 28": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 28"
+          }
+        }
+      }
+    },
+    "%lld car.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld chars"
+          }
+        }
+      }
+    },
+    "%lld en file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld queued"
+          }
+        }
+      }
+    },
+    "%lld j": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld d"
+          }
+        }
+      }
+    },
+    "%lld mots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld words"
+          }
+        }
+      }
+    },
+    "%lld réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld settings"
+          }
+        }
+      }
+    },
+    "%lld snippets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld snippets"
+          }
+        }
+      }
+    },
+    "%lld snippets ignorés (raccourci déjà pris)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld snippets skipped (shortcut already in use)"
+          }
+        }
+      }
+    },
+    "%lld éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items"
+          }
+        }
+      }
+    },
+    "%lld×": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld×"
+          }
+        }
+      }
+    },
+    "+": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+"
+          }
+        }
+      }
+    },
+    "+%lld  −%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld  −%lld"
+          }
+        }
+      }
+    },
+    "1 élément": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 item"
+          }
+        }
+      }
+    },
+    "123": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "123"
+          }
+        }
+      }
+    },
+    "4 000 caractères maximum.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4,000 characters maximum."
+          }
+        }
+      }
+    },
+    ";cit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ";quote"
+          }
+        }
+      }
+    },
+    ";rdv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ";meet"
+          }
+        }
+      }
+    },
+    "ABC": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABC"
+          }
+        }
+      }
+    },
+    "Accès complet désactivé : haptique, réglages et apprentissage indisponibles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Access is off: haptics, settings and learning unavailable"
+          }
+        }
+      }
+    },
+    "Actif · Accès complet · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active · Full Access · %@"
+          }
+        }
+      }
+    },
+    "Actions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actions"
+          }
+        }
+      }
+    },
+    "Actions IA": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI Actions"
+          }
+        }
+      }
+    },
+    "Active Enregistrer les images dans Swyp › Presse-papiers.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Save Images in Swyp › Clipboard."
+          }
+        }
+      }
+    },
+    "Active « Swyp », puis « Autoriser l'accès complet ».": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on “Swyp”, then “Allow Full Access”."
+          }
+        }
+      }
+    },
+    "Activer le clavier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On the Keyboard"
+          }
+        }
+      }
+    },
+    "Activez Apple Intelligence dans Réglages › Apple Intelligence et Siri.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Apple Intelligence in Settings › Apple Intelligence & Siri."
+          }
+        }
+      }
+    },
+    "Activités": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activities"
+          }
+        }
+      }
+    },
+    "Activé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        }
+      }
+    },
+    "Activées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        }
+      }
+    },
+    "Afficher la barre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Bar"
+          }
+        }
+      }
+    },
+    "Agit sur la sélection, sinon sur le texte autour du curseur. Aperçu d'abord, puis « Remplacer » ou « Ajouter ». « Annuler la modification » ou ⌫ juste après remet l'original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Works on the selection, or on the text around the cursor. You see a preview first, then “Replace” or “Add”. “Undo” or ⌫ right after restores the original."
+          }
+        }
+      }
+    },
+    "Agrandir le clavier pour cette session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use full width for this session"
+          }
+        }
+      }
+    },
+    "Ajoute ta clé %@ dans Swyp › Actions IA › Images.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your %@ key in Swyp › AI Actions › Images."
+          }
+        }
+      }
+    },
+    "Ajoute une clé %@ dans Swyp › Actions IA › Images.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a %@ key in Swyp › AI Actions › Images."
+          }
+        }
+      }
+    },
+    "Ajouter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Ajouter aux favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Favorites"
+          }
+        }
+      }
+    },
+    "Ajouter des exemples": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Examples"
+          }
+        }
+      }
+    },
+    "Ajouter un mot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a Word"
+          }
+        }
+      }
+    },
+    "Ajoutez votre clé KLIPY (gratuite) dans l'app Swyp › GIF.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your free KLIPY key in the Swyp app › GIF."
+          }
+        }
+      }
+    },
+    "Ajoutez votre clé KLIPY dans l'app Swyp › GIF.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your KLIPY key in the Swyp app › GIF."
+          }
+        }
+      }
+    },
+    "Alterner entre les aperçus clair et sombre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch between light and dark previews"
+          }
+        }
+      }
+    },
+    "Améliorer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Improve"
+          }
+        }
+      }
+    },
+    "Améliorer mon message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Improve My Message"
+          }
+        }
+      }
+    },
+    "Animaux et nature": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animals & Nature"
+          }
+        }
+      }
+    },
+    "Annuler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Annuler la demande": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Request"
+          }
+        }
+      }
+    },
+    "Annuler la recherche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Search"
+          }
+        }
+      }
+    },
+    "Annuler la sélection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Selection"
+          }
+        }
+      }
+    },
+    "Aperçu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview"
+          }
+        }
+      }
+    },
+    "Aperçu des touches": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key Previews"
+          }
+        }
+      }
+    },
+    "Apparence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "Apple Intelligence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence"
+          }
+        }
+      }
+    },
+    "Apple Intelligence : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence: %@"
+          }
+        }
+      }
+    },
+    "Apple Intelligence a refusé ce texte (filtres de sécurité).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence declined this text (safety filters)."
+          }
+        }
+      }
+    },
+    "Apple Intelligence est indisponible pour le moment.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence is unavailable right now."
+          }
+        }
+      }
+    },
+    "Apple Intelligence n'est pas disponible dans cette version.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence isn't available in this version."
+          }
+        }
+      }
+    },
+    "Apple Intelligence · gratuit, sans clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence · free, no key"
+          }
+        }
+      }
+    },
+    "Apple · Sur l’iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple · On iPhone"
+          }
+        }
+      }
+    },
+    "Appliquer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply"
+          }
+        }
+      }
+    },
+    "Appliquer la modification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply Change"
+          }
+        }
+      }
+    },
+    "Apprendre mes mots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Learn My Words"
+          }
+        }
+      }
+    },
+    "Après 1 jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After 1 day"
+          }
+        }
+      }
+    },
+    "Après 30 jours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After 30 days"
+          }
+        }
+      }
+    },
+    "Après 7 jours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After 7 days"
+          }
+        }
+      }
+    },
+    "Après une pause, touche la suggestion marquée ✓ pour corriger le dernier mot en français ou en anglais. Swyp utilise des règles locales et, si disponible, Apple Intelligence sur l’iPhone. Retour arrière annule la correction. Retrouve tes mots appris dans Données › Mots appris.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After a pause, tap the suggestion marked ✓ to correct the last word in French or English. Swyp uses local rules and, when available, on-device Apple Intelligence. Backspace undoes the correction. Find your learned words in Data › Learned Words."
+          }
+        }
+      }
+    },
+    "Aquarelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watercolor"
+          }
+        }
+      }
+    },
+    "Arrêter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        }
+      }
+    },
+    "Au moins 2 caractères.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At least 2 characters."
+          }
+        }
+      }
+    },
+    "Aucun GIF pour « %@ ».": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No GIFs for “%@”."
+          }
+        }
+      }
+    },
+    "Aucun mot appris pour l'instant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No learned words yet."
+          }
+        }
+      }
+    },
+    "Aucun résultat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Results"
+          }
+        }
+      }
+    },
+    "Aucun résultat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results."
+          }
+        }
+      }
+    },
+    "Aucun snippet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Snippets"
+          }
+        }
+      }
+    },
+    "Aucun snippet. Créez-en dans l'app Swyp\n(par ex. « ;adr » pour votre adresse).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No snippets. Create some in the Swyp app\n(for example “;adr” for your address)."
+          }
+        }
+      }
+    },
+    "Aucune clé %@ : ajoutez-la dans l'app Swyp › Actions IA.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No %@ key: add it in the Swyp app › AI Actions."
+          }
+        }
+      }
+    },
+    "Aucune copie trouvée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No clips found."
+          }
+        }
+      }
+    },
+    "Aucune image utilisable. Essaie une autre description.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No usable image. Try another description."
+          }
+        }
+      }
+    },
+    "Automatique (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic (%@)"
+          }
+        }
+      }
+    },
+    "Autre option sans clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other Option, No Key Needed"
+          }
+        }
+      }
+    },
+    "Avant / après": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before / After"
+          }
+        }
+      }
+    },
+    "Avec Siri, dis « Crée une image avec Swyp ».": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With Siri, say “Create an image with Swyp”."
+          }
+        }
+      }
+    },
+    "Barre de suggestions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion Bar"
+          }
+        }
+      }
+    },
+    "Barre et outils": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar & Tools"
+          }
+        }
+      }
+    },
+    "Bien à vous,\nPrénom Nom": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best regards,\nFirst Last"
+          }
+        }
+      }
+    },
+    "Bonjour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hello"
+          }
+        }
+      }
+    },
+    "Bonjour,\n\nSeriez-vous disponible le {curseur} pour un rendez-vous ?\n\nMerci !": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hello,\n\nWould you be available on {cursor} for a meeting?\n\nThank you!"
+          }
+        }
+      }
+    },
+    "Boutons de la barre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bar Buttons"
+          }
+        }
+      }
+    },
+    "Brouillon trop long. Raccourcis le texte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draft too long. Shorten the text."
+          }
+        }
+      }
+    },
+    "Carré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Square"
+          }
+        }
+      }
+    },
+    "Ce fichier n'est pas une sauvegarde Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file isn't a Swyp backup."
+          }
+        }
+      }
+    },
+    "Ce nom est déjà utilisé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This name is already in use."
+          }
+        }
+      }
+    },
+    "Ce raccourci est déjà utilisé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This shortcut is already in use."
+          }
+        }
+      }
+    },
+    "Centré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centered"
+          }
+        }
+      }
+    },
+    "Cet iPhone ne prend pas en charge Apple Intelligence.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This iPhone doesn't support Apple Intelligence."
+          }
+        }
+      }
+    },
+    "Cet iPhone ne prend pas en charge Private Cloud Compute.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This iPhone doesn't support Private Cloud Compute."
+          }
+        }
+      }
+    },
+    "Cette clé n'a pas accès à ce modèle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This key doesn't have access to this model."
+          }
+        }
+      }
+    },
+    "Cette section disparaît dès que Swyp a servi avec l'Accès complet. Elle reste accessible avec ? en haut à droite.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This section disappears once Swyp has been used with Full Access. You can still open it with ? at the top right."
+          }
+        }
+      }
+    },
+    "Champ vide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty field"
+          }
+        }
+      }
+    },
+    "Chaque génération peut être facturée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each generation may be charged."
+          }
+        }
+      }
+    },
+    "Chargement impossible. Réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't load. Try again."
+          }
+        }
+      }
+    },
+    "Choisis les copies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose clips"
+          }
+        }
+      }
+    },
+    "Clavier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keyboard"
+          }
+        }
+      }
+    },
+    "Clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key"
+          }
+        }
+      }
+    },
+    "Clé %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Key"
+          }
+        }
+      }
+    },
+    "Clé API %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ API Key"
+          }
+        }
+      }
+    },
+    "Clé API KLIPY": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY API Key"
+          }
+        }
+      }
+    },
+    "Clé API refusée. Vérifiez-la dans l'app Swyp › Actions IA.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API key rejected. Check it in the Swyp app › AI Actions."
+          }
+        }
+      }
+    },
+    "Clé KLIPY": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY Key"
+          }
+        }
+      }
+    },
+    "Clé KLIPY refusée. Vérifiez-la dans l'app Swyp › GIF.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY key rejected. Check it in the Swyp app › GIF."
+          }
+        }
+      }
+    },
+    "Clé enregistrée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved Key"
+          }
+        }
+      }
+    },
+    "Clé enregistrée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key saved."
+          }
+        }
+      }
+    },
+    "Clé valide : %lld GIF en tendance.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid key: %lld trending GIFs."
+          }
+        }
+      }
+    },
+    "Code": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code"
+          }
+        }
+      }
+    },
+    "Code copié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code copied"
+          }
+        }
+      }
+    },
+    "Code incomplet. Dans Notes, touche la sélection puis Copier. Ici, touche Coller pour charger le bloc entier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incomplete code. In Notes, tap the selection, then Copy. Here, tap Paste to load the whole block."
+          }
+        }
+      }
+    },
+    "Code trop long (plus de %lld caractères).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code too long (over %lld characters)."
+          }
+        }
+      }
+    },
+    "Collage multiple": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multi-Paste"
+          }
+        }
+      }
+    },
+    "Coller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        }
+      }
+    },
+    "Coller avec guillemets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste with Quotes"
+          }
+        }
+      }
+    },
+    "Coller le texte original": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste Original Text"
+          }
+        }
+      }
+    },
+    "Coller nécessite l'Accès complet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasting needs Full Access."
+          }
+        }
+      }
+    },
+    "Collé · %lld car.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasted · %lld chars"
+          }
+        }
+      }
+    },
+    "Commencez par un signe (« ; », « / ») : le snippet remplace le raccourci dès sa dernière lettre. Un raccourci fait de lettres se remplace à l'espace suivant, seulement s'il forme un mot entier. Facultatif : vide, le snippet reste dans le panneau du clavier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start with a symbol (“;” or “/”) and the snippet replaces the shortcut as soon as you type its last letter. A shortcut made of letters is replaced at the next space, only when it is a whole word. Optional: if left empty, the snippet stays in the keyboard panel."
+          }
+        }
+      }
+    },
+    "Consigne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instructions"
+          }
+        }
+      }
+    },
+    "Consignes pour %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instructions for %@"
+          }
+        }
+      }
+    },
+    "Contenu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Content"
+          }
+        }
+      }
+    },
+    "Contenu du presse-papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipboard contents"
+          }
+        }
+      }
+    },
+    "Contenus sensibles : codes, mots de passe, cartes bancaires, IBAN. Si iOS demande l'autorisation de coller : Réglages › Swyp › Coller depuis d'autres apps › Autoriser.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensitive content: codes, passwords, bank cards, IBANs. If iOS asks for permission to paste: Settings › Swyp › Paste from Other Apps › Allow."
+          }
+        }
+      }
+    },
+    "Continuer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Continuer le fil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue Thread"
+          }
+        }
+      }
+    },
+    "Continuer le fil…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue the thread…"
+          }
+        }
+      }
+    },
+    "Copie du texte pour le retrouver ici.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy some text to find it here."
+          }
+        }
+      }
+    },
+    "Copie du texte pour le retrouver ici.\nCodes, mots de passe et cartes bancaires sont ignorés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy some text to find it here.\nCodes, passwords and bank cards are ignored."
+          }
+        }
+      }
+    },
+    "Copie le GIF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the GIF"
+          }
+        }
+      }
+    },
+    "Copie le message reçu ou la conversation, touche Coller puis Actions. Tu pourras vérifier la source avant de lancer la demande.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the message or conversation, tap Paste, then Actions. You can check the source before sending the request."
+          }
+        }
+      }
+    },
+    "Copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "Copier le code": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Code"
+          }
+        }
+      }
+    },
+    "Copier le résultat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Result"
+          }
+        }
+      }
+    },
+    "Copier l’image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Image"
+          }
+        }
+      }
+    },
+    "Copier nécessite l'Accès complet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copying needs Full Access."
+          }
+        }
+      }
+    },
+    "Copiée · Colle dans ton app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied · Paste it in your app"
+          }
+        }
+      }
+    },
+    "Correction automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-Correction"
+          }
+        }
+      }
+    },
+    "Correction grammaticale, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grammar correction, %@"
+          }
+        }
+      }
+    },
+    "Corriger": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix"
+          }
+        }
+      }
+    },
+    "Couper": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cut"
+          }
+        }
+      }
+    },
+    "Création en cours…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creating…"
+          }
+        }
+      }
+    },
+    "Crédit insuffisant sur le compte du fournisseur.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not enough credit on the provider account."
+          }
+        }
+      }
+    },
+    "Crée tes propres boutons pour le menu ✨ du clavier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create your own buttons for the keyboard's ✨ menu."
+          }
+        }
+      }
+    },
+    "Créer une action": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create an Action"
+          }
+        }
+      }
+    },
+    "Créer une clé sur partner.klipy.com": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a Key at partner.klipy.com"
+          }
+        }
+      }
+    },
+    "Créer une image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create Image"
+          }
+        }
+      }
+    },
+    "Curseur · %lld car.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor · %lld chars"
+          }
+        }
+      }
+    },
+    "Dans le clavier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the Keyboard"
+          }
+        }
+      }
+    },
+    "Dans un champ de texte, maintiens 🌐 et choisis Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In a text field, hold 🌐 and choose Swyp."
+          }
+        }
+      }
+    },
+    "Dans ✨ › Mes actions, touche un bouton pour lancer sa consigne sur la sélection, le texte collé ou le passage autour du curseur. Dans un champ vide, seule la consigne est utilisée. Les actions sont incluses dans la sauvegarde Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ✨ › My Actions, tap a button to run its instructions on the selection, the pasted text or the text around the cursor. In an empty field, only the instructions are used. Actions are included in the Swyp backup."
+          }
+        }
+      }
+    },
+    "Dans ✨ › Outils › Créer une image, saisis une description et touche Générer. Siri peut aussi ouvrir le studio dans Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ✨ › Tools › Create Image, type a description and tap Generate. Siri can also open the studio in Swyp."
+          }
+        }
+      }
+    },
+    "Dans ✨ › Outils, sélectionne du code ou décris ton problème pour générer, déboguer, expliquer, refactoriser ou tester du code.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ✨ › Tools, select code or describe your problem to generate, debug, explain, refactor or test code."
+          }
+        }
+      }
+    },
+    "Dans ✨ › Texte, choisis Répondre, Améliorer ou Résumer. Pour un message reçu, copie-le puis touche le compteur de texte et Coller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ✨ › Text, choose Reply, Improve or Summarize. For a message you received, copy it, then tap the text counter and Paste."
+          }
+        }
+      }
+    },
+    "Date du jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Date"
+          }
+        }
+      }
+    },
+    "Demande libre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom Request"
+          }
+        }
+      }
+    },
+    "Demande refusée. Vérifie la description, la clé et le modèle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Request rejected. Check the description, key and model."
+          }
+        }
+      }
+    },
+    "Demander…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask…"
+          }
+        }
+      }
+    },
+    "Demandez à %@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask %@…"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Description"
+          }
+        }
+      }
+    },
+    "Dessin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drawing"
+          }
+        }
+      }
+    },
+    "Disposition": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layout"
+          }
+        }
+      }
+    },
+    "Données": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        }
+      }
+    },
+    "Données trop volumineuses pour iCloud (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too much data for iCloud (%@)."
+          }
+        }
+      }
+    },
+    "Dossier et options": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder and options"
+          }
+        }
+      }
+    },
+    "Dossiers et historique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folders and history"
+          }
+        }
+      }
+    },
+    "Double espace → « . »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Double Space → “.”"
+          }
+        }
+      }
+    },
+    "Drapeaux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flags"
+          }
+        }
+      }
+    },
+    "Droite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "Déboguer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debug"
+          }
+        }
+      }
+    },
+    "Décris ce que le code doit faire.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe what the code should do."
+          }
+        }
+      }
+    },
+    "Décris ce que tu veux puis touche Générer, ou colle du code à analyser.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe what you want, then tap Generate, or paste code to analyze."
+          }
+        }
+      }
+    },
+    "Décris la modification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe the change"
+          }
+        }
+      }
+    },
+    "Décris la modification…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe the change…"
+          }
+        }
+      }
+    },
+    "Décris ton image…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe your image…"
+          }
+        }
+      }
+    },
+    "Délai dépassé. Réessaie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timed out. Try again."
+          }
+        }
+      }
+    },
+    "Délai dépassé. Réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timed out. Try again."
+          }
+        }
+      }
+    },
+    "Désactivé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        }
+      }
+    },
+    "Désactivées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        }
+      }
+    },
+    "Désépingler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpin"
+          }
+        }
+      }
+    },
+    "Effacement automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-Delete"
+          }
+        }
+      }
+    },
+    "Effacer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Effacer hors favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear All but Favorites"
+          }
+        }
+      }
+    },
+    "Effacer la description": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Description"
+          }
+        }
+      }
+    },
+    "Effacer la recherche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Search"
+          }
+        }
+      }
+    },
+    "Effacer le fil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Thread"
+          }
+        }
+      }
+    },
+    "Effacer tous les mots appris ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erase all learned words?"
+          }
+        }
+      }
+    },
+    "Emojis": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emojis"
+          }
+        }
+      }
+    },
+    "En anglais": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To English"
+          }
+        }
+      }
+    },
+    "En français": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To French"
+          }
+        }
+      }
+    },
+    "En trois points": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In three points"
+          }
+        }
+      }
+    },
+    "Enregistrement impossible dans le Keychain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save to the Keychain."
+          }
+        }
+      }
+    },
+    "Enregistrement impossible dans le trousseau.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save to the Keychain."
+          }
+        }
+      }
+    },
+    "Enregistrement impossible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save."
+          }
+        }
+      }
+    },
+    "Enregistrer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Enregistrer la clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Key"
+          }
+        }
+      }
+    },
+    "Enregistrer les images": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Images"
+          }
+        }
+      }
+    },
+    "Envoyer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        }
+      }
+    },
+    "Erreur de l'API (%lld).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API error (%lld)."
+          }
+        }
+      }
+    },
+    "Erreur de l'API : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API error: %@"
+          }
+        }
+      }
+    },
+    "Erreur de l'API.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API error."
+          }
+        }
+      }
+    },
+    "Erreur réseau : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network error: %@"
+          }
+        }
+      }
+    },
+    "Erreur.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error."
+          }
+        }
+      }
+    },
+    "Essai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try It"
+          }
+        }
+      }
+    },
+    "Ex. ;adr": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. ;adr"
+          }
+        }
+      }
+    },
+    "Ex. Adresse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. Address"
+          }
+        }
+      }
+    },
+    "Ex. Extrais les décisions et les tâches en gardant les noms et les dates.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. Extract the decisions and tasks, keeping names and dates."
+          }
+        }
+      }
+    },
+    "Ex. Note de réunion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. Meeting notes"
+          }
+        }
+      }
+    },
+    "Ex. Tutoie-moi et écris en français canadien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. Use British spelling and a casual tone"
+          }
+        }
+      }
+    },
+    "Ex. Un phare en aquarelle au coucher du soleil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E.g. A watercolor lighthouse at sunset"
+          }
+        }
+      }
+    },
+    "Exemples à adapter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Examples to Adapt"
+          }
+        }
+      }
+    },
+    "Expansion automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-Expand"
+          }
+        }
+      }
+    },
+    "Expliquer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explain"
+          }
+        }
+      }
+    },
+    "Export impossible : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't export: %@"
+          }
+        }
+      }
+    },
+    "Exporter une sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export a Backup"
+          }
+        }
+      }
+    },
+    "Facultatif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        }
+      }
+    },
+    "Facultatif · 500 caractères. Ces préférences accompagnent les demandes à ce fournisseur. Évite les informations privées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional · 500 characters. These preferences go with requests to this provider. Avoid private information."
+          }
+        }
+      }
+    },
+    "Fais glisser les poignées pour changer l’ordre. Si tu masques tous les outils, le bouton du menu disparaît aussi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag the handles to change the order. If you hide every tool, the menu button disappears too."
+          }
+        }
+      }
+    },
+    "Fermer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Fermer l'éditeur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Editor"
+          }
+        }
+      }
+    },
+    "Fermer la recherche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Search"
+          }
+        }
+      }
+    },
+    "Fermer la traduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Translation"
+          }
+        }
+      }
+    },
+    "Fermer les outils": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Tools"
+          }
+        }
+      }
+    },
+    "Fichier JSON avec les réglages, les snippets, les mots appris et les emojis récents. La restauration ajoute sans rien effacer. Les clés API et le presse-papiers ne sont pas inclus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON file with settings, snippets, learned words and recent emoji. Restoring adds data without erasing anything. API keys and the clipboard are not included."
+          }
+        }
+      }
+    },
+    "Fichier illisible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the file."
+          }
+        }
+      }
+    },
+    "Format": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        }
+      }
+    },
+    "Fourni par KLIPY": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powered by KLIPY"
+          }
+        }
+      }
+    },
+    "Fournisseur d’images": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image Provider"
+          }
+        }
+      }
+    },
+    "Frappe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typing"
+          }
+        }
+      }
+    },
+    "GIF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        }
+      }
+    },
+    "GIF copié · appui long dans le champ › Coller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF copied · Hold the text field › Paste"
+          }
+        }
+      }
+    },
+    "Gauche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "Graphite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Graphite"
+          }
+        }
+      }
+    },
+    "Génère du code à partir de ta demande avec %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generates code from your request with %@"
+          }
+        }
+      }
+    },
+    "Générer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generate"
+          }
+        }
+      }
+    },
+    "Hauteur · %lld %%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Height · %lld%%"
+          }
+        }
+      }
+    },
+    "Heure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time"
+          }
+        }
+      }
+    },
+    "Historique du presse-papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipboard History"
+          }
+        }
+      }
+    },
+    "Historique désactivé. Activez-le dans l'app Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History is off. Turn it on in the Swyp app."
+          }
+        }
+      }
+    },
+    "Historique vide.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No history."
+          }
+        }
+      }
+    },
+    "IA utilisée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI in use"
+          }
+        }
+      }
+    },
+    "Identifiant du modèle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model ID"
+          }
+        }
+      }
+    },
+    "Ignorer les contenus sensibles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore Sensitive Content"
+          }
+        }
+      }
+    },
+    "Il sera proposé tout de suite dans les suggestions (un seul mot, lettres, ' ou -).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It will appear in suggestions right away (a single word, letters, ' or -)."
+          }
+        }
+      }
+    },
+    "Image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image"
+          }
+        }
+      }
+    },
+    "Image Playground est indisponible. Vérifie la compatibilité de cet appareil et l’activation d’Apple Intelligence.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image Playground is unavailable. Check that this device is compatible and that Apple Intelligence is turned on."
+          }
+        }
+      }
+    },
+    "Image copiée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image Copied"
+          }
+        }
+      }
+    },
+    "Image copiée · Maintiens le champ puis touche Coller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image copied · Hold the text field, then tap Paste"
+          }
+        }
+      }
+    },
+    "Images": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images"
+          }
+        }
+      }
+    },
+    "Impossible d'ajouter après la sélection. Place le curseur à la fin du texte, puis recommence.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't add after the selection. Place the cursor at the end of the text and try again."
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Save"
+          }
+        }
+      }
+    },
+    "Impossible de lire l’image. Réessaie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the image. Try again."
+          }
+        }
+      }
+    },
+    "Insère le code dans l'app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserts the code into the app"
+          }
+        }
+      }
+    },
+    "Insère le snippet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserts the snippet"
+          }
+        }
+      }
+    },
+    "Insérer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insert"
+          }
+        }
+      }
+    },
+    "Intensité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intensity"
+          }
+        }
+      }
+    },
+    "Intensité du thème": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theme intensity"
+          }
+        }
+      }
+    },
+    "Iris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iris"
+          }
+        }
+      }
+    },
+    "Jamais": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never"
+          }
+        }
+      }
+    },
+    "KLIPY": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY"
+          }
+        }
+      }
+    },
+    "KLIPY fournit les GIF (Tenor n'est plus disponible depuis juin 2026). Clé gratuite : créez un compte sur partner.klipy.com › API Keys. En mode test : 100 requêtes par heure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY provides the GIFs (Tenor shut down in June 2026). To get a free key, create an account at partner.klipy.com › API Keys. Test mode allows 100 requests per hour."
+          }
+        }
+      }
+    },
+    "KLIPY ne répond pas (erreur %lld).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY isn't responding (error %lld)."
+          }
+        }
+      }
+    },
+    "L'IA nécessite l'Accès complet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI needs Full Access."
+          }
+        }
+      }
+    },
+    "L'accès complet sert à partager les réglages avec le clavier, à l'haptique, au presse-papiers, aux snippets, à l'IA et aux GIF. Sans lui, Swyp fonctionne en mode simple.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Access is used to share settings with the keyboard and for haptics, clipboard, snippets, AI and GIFs. Without it, Swyp works in basic mode."
+          }
+        }
+      }
+    },
+    "L'app n'a transmis que les délimiteurs du bloc : copie le code puis touche Coller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The app only shared the block's delimiters. Copy the code, then tap Paste."
+          }
+        }
+      }
+    },
+    "L'historique du presse-papiers nécessite l'Accès complet.\nRéglages › Général › Clavier › Claviers › Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipboard history needs Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        }
+      }
+    },
+    "La clé OpenAI est commune au texte et aux images. ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The OpenAI key is shared between text and images. "
+          }
+        }
+      }
+    },
+    "La description et, pour une retouche, l’image seront envoyées à %@. Chaque génération peut être facturée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The description and, for edits, the image will be sent to %@. Each generation may be charged."
+          }
+        }
+      }
+    },
+    "La description sera envoyée à %@. Facturation possible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The description will be sent to %@. Charges may apply."
+          }
+        }
+      }
+    },
+    "La hauteur s’applique en portrait. Sur iPhone, touche la flèche latérale pour retrouver toute la largeur jusqu’à la fermeture du clavier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Height applies in portrait. On iPhone, tap the side arrow to get the full width back until the keyboard closes."
+          }
+        }
+      }
+    },
+    "La réponse a changé de langue. Réessaie pour garder la langue d’origine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The response switched languages. Try again to keep the original language."
+          }
+        }
+      }
+    },
+    "La sélection a disparu. Sélectionne à nouveau le passage.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selection is gone. Select the text again."
+          }
+        }
+      }
+    },
+    "La vibration du trackpad (appui long sur espace) reste active, comme sur le clavier Apple. L'haptique et le son nécessitent l'Accès complet : c'est une règle d'iOS.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trackpad vibration (hold the space bar) stays on, as on the Apple keyboard. Haptics and sound need Full Access: this is an iOS rule."
+          }
+        }
+      }
+    },
+    "Langage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "Langue non prise en charge par Apple Intelligence.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language not supported by Apple Intelligence."
+          }
+        }
+      }
+    },
+    "Le fournisseur reçoit la description et, pour une retouche, l’image. Chaque génération peut être facturée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The provider receives the description and, for edits, the image. Each generation may be charged."
+          }
+        }
+      }
+    },
+    "Le modèle a refusé cette demande.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model declined this request."
+          }
+        }
+      }
+    },
+    "Le modèle d'Apple Intelligence se télécharge encore. Réessayez plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Apple Intelligence model is still downloading. Try again later."
+          }
+        }
+      }
+    },
+    "Le nettoyage retire les espaces parasites et les caractères invisibles courants. Il préserve le code et les liens. Les images jusqu’à 4 Mo sont conservées localement sans analyse de leur contenu sensible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean-up removes stray spaces and common invisible characters. It leaves code and links intact. Images up to 4 MB are kept on this device and are not checked for sensitive content."
+          }
+        }
+      }
+    },
+    "Le texte a changé depuis la demande. Rouvrez ✨ pour recommencer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The text changed since the request. Reopen ✨ to start over."
+          }
+        }
+      }
+    },
+    "Le texte ou la sélection a changé. Rouvre le panneau pour recommencer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The text or selection changed. Reopen the panel to start over."
+          }
+        }
+      }
+    },
+    "Le thème s’adapte au mode clair ou sombre de chaque app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The theme adapts to each app's light or dark mode."
+          }
+        }
+      }
+    },
+    "Les 50 dernières copies et tous les favoris restent sur cet appareil. Les dossiers regroupent les copies sans changer leur durée de conservation.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 50 clips and all favorites stay on this device. Folders group clips without changing how long they are kept."
+          }
+        }
+      }
+    },
+    "Les GIF nécessitent l'Accès complet.\nRéglages › Général › Clavier › Claviers › Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIFs need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        }
+      }
+    },
+    "Les actions IA nécessitent l'Accès complet.\nRéglages › Général › Clavier › Claviers › Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI actions need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        }
+      }
+    },
+    "Les données iCloud sont illisibles.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the iCloud data."
+          }
+        }
+      }
+    },
+    "Les snippets nécessitent l'Accès complet.\nRéglages › Général › Clavier › Claviers › Swyp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snippets need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        }
+      }
+    },
+    "Libre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any"
+          }
+        }
+      }
+    },
+    "Liens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Links"
+          }
+        }
+      }
+    },
+    "Limite de KLIPY atteinte (100 requêtes par heure en mode test). Réessayez plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY limit reached (100 requests per hour in test mode). Try again later."
+          }
+        }
+      }
+    },
+    "Liste de tâches": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task list"
+          }
+        }
+      }
+    },
+    "L’image et la consigne seront envoyées à %@. Facturation possible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The image and prompt will be sent to %@. Charges may apply."
+          }
+        }
+      }
+    },
+    "Majuscule automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-Capitalization"
+          }
+        }
+      }
+    },
+    "Masquer la barre libère de la place au-dessus des touches et conserve tes choix.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiding the bar frees up space above the keys and keeps your choices."
+          }
+        }
+      }
+    },
+    "Masqué": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden"
+          }
+        }
+      }
+    },
+    "Menthe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mint"
+          }
+        }
+      }
+    },
+    "Menu Outils": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools Menu"
+          }
+        }
+      }
+    },
+    "Merci": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanks"
+          }
+        }
+      }
+    },
+    "Mes actions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My Actions"
+          }
+        }
+      }
+    },
+    "Mode développeur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer Mode"
+          }
+        }
+      }
+    },
+    "Modifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "Modifier l’action": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Action"
+          }
+        }
+      }
+    },
+    "Modèle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        }
+      }
+    },
+    "Modèle introuvable. Choisissez-en un autre dans l'app Swyp › Actions IA.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model not found. Choose another one in the Swyp app › AI Actions."
+          }
+        }
+      }
+    },
+    "Mot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word"
+          }
+        }
+      }
+    },
+    "Mots appris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Learned Words"
+          }
+        }
+      }
+    },
+    "Mots appris, historique, sauvegarde et remise à zéro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Learned words, history, backup and reset."
+          }
+        }
+      }
+    },
+    "Nettoyer le texte au collage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean Up Pasted Text"
+          }
+        }
+      }
+    },
+    "Nom du bouton": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Button Name"
+          }
+        }
+      }
+    },
+    "Nom du dossier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder name"
+          }
+        }
+      }
+    },
+    "Nourriture et boissons": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Food & Drink"
+          }
+        }
+      }
+    },
+    "Nouveau dossier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Folder"
+          }
+        }
+      }
+    },
+    "Nouveau snippet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Snippet"
+          }
+        }
+      }
+    },
+    "Nouvelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New"
+          }
+        }
+      }
+    },
+    "Nouvelle action": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Action"
+          }
+        }
+      }
+    },
+    "Nouvelle image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Image"
+          }
+        }
+      }
+    },
+    "Nécessite iOS 26 ou plus récent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requires iOS 26 or later."
+          }
+        }
+      }
+    },
+    "Nécessite iOS 26.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requires iOS 26."
+          }
+        }
+      }
+    },
+    "Nécessite iOS 27 ou plus récent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requires iOS 27 or later."
+          }
+        }
+      }
+    },
+    "Nécessite iOS 27.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requires iOS 27."
+          }
+        }
+      }
+    },
+    "Nécessite une autorisation spéciale d'Apple que Swyp n'a pas.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requires a special permission from Apple that Swyp doesn't have."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Objets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objects"
+          }
+        }
+      }
+    },
+    "Océan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocean"
+          }
+        }
+      }
+    },
+    "Outils": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools"
+          }
+        }
+      }
+    },
+    "Outils et mémoire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools and Memory"
+          }
+        }
+      }
+    },
+    "Ouvre Réglages › Swyp › Claviers.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings › Swyp › Keyboards."
+          }
+        }
+      }
+    },
+    "Ouvrir Image Playground": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Image Playground"
+          }
+        }
+      }
+    },
+    "Ouvrir les Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Pas d'espace dans un raccourci.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No spaces in a shortcut."
+          }
+        }
+      }
+    },
+    "Pas de clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No key"
+          }
+        }
+      }
+    },
+    "Pas de connexion Internet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No internet connection."
+          }
+        }
+      }
+    },
+    "Pas encore détecté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not detected yet"
+          }
+        }
+      }
+    },
+    "Paysage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Landscape"
+          }
+        }
+      }
+    },
+    "Personnalise les boutons du clavier dans Apparence › Barre et outils.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customize the keyboard buttons in Appearance › Bar & Tools."
+          }
+        }
+      }
+    },
+    "Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo"
+          }
+        }
+      }
+    },
+    "Plus amical": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friendlier"
+          }
+        }
+      }
+    },
+    "Plus formel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Formal"
+          }
+        }
+      }
+    },
+    "Portrait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portrait"
+          }
+        }
+      }
+    },
+    "Position du curseur après l'insertion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor position after insertion"
+          }
+        }
+      }
+    },
+    "Presse-papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipboard"
+          }
+        }
+      }
+    },
+    "Presse-papiers vide.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipboard is empty."
+          }
+        }
+      }
+    },
+    "Private Cloud Compute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute"
+          }
+        }
+      }
+    },
+    "Private Cloud Compute indisponible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute unavailable."
+          }
+        }
+      }
+    },
+    "Private Cloud Compute n'est pas prêt. Vérifiez qu'Apple Intelligence est activé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute isn't ready. Check that Apple Intelligence is turned on."
+          }
+        }
+      }
+    },
+    "Quota gratuit d'Apple atteint.%@ Utilisez le modèle « Sur l'iPhone » en attendant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple's free quota has been reached.%@ Use the “On iPhone” model in the meantime."
+          }
+        }
+      }
+    },
+    "Quota ou limite atteint. Vérifie ton crédit API.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quota or limit reached. Check your API credit."
+          }
+        }
+      }
+    },
+    "Raccourci": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcut"
+          }
+        }
+      }
+    },
+    "Raccourci %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcut %@"
+          }
+        }
+      }
+    },
+    "Raccourcir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shorten"
+          }
+        }
+      }
+    },
+    "Rangée de chiffres": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number Row"
+          }
+        }
+      }
+    },
+    "Rangée de chiffres : 1 à 0 au-dessus des lettres. Touche point : « . » à droite de l'espace, appui long pour , ? ! … ' : ; Sans touche emoji, la barre d'espace est plus large ; les emojis restent dans Outils.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number row: 1 to 0 above the letters. Period key: “.” to the right of the space bar, hold it for , ? ! … ' : ; Without the emoji key, the space bar is wider; emoji stay available in Tools."
+          }
+        }
+      }
+    },
+    "Rechercher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        }
+      }
+    },
+    "Rechercher dans les copies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search clips"
+          }
+        }
+      }
+    },
+    "Rechercher des emojis": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Emoji"
+          }
+        }
+      }
+    },
+    "Rechercher des snippets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Snippets"
+          }
+        }
+      }
+    },
+    "Rechercher sur KLIPY": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search KLIPY"
+          }
+        }
+      }
+    },
+    "Refactoriser": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refactor"
+          }
+        }
+      }
+    },
+    "Reformuler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rephrase"
+          }
+        }
+      }
+    },
+    "Remettre tous les réglages par défaut ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset all settings to their defaults?"
+          }
+        }
+      }
+    },
+    "Remplacer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
+          }
+        }
+      }
+    },
+    "Rendez-vous": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meeting"
+          }
+        }
+      }
+    },
+    "Restaurer une sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore a Backup"
+          }
+        }
+      }
+    },
+    "Restauré : ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restored: "
+          }
+        }
+      }
+    },
+    "Retirer des favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Favorites"
+          }
+        }
+      }
+    },
+    "Retirer du dossier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Folder"
+          }
+        }
+      }
+    },
+    "Retour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "Retour au clavier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Keyboard"
+          }
+        }
+      }
+    },
+    "Retour haptique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptic Feedback"
+          }
+        }
+      }
+    },
+    "Revenir au modèle par défaut (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Default Model (%@)"
+          }
+        }
+      }
+    },
+    "Revenir aux tendances": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Trending"
+          }
+        }
+      }
+    },
+    "Rose": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rose"
+          }
+        }
+      }
+    },
+    "Récents": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recents"
+          }
+        }
+      }
+    },
+    "Rédige une réponse chaleureuse et professionnelle sans inventer de faits.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write a warm, professional reply without making up facts."
+          }
+        }
+      }
+    },
+    "Réessayer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "Réglages, actions IA, snippets, mots appris et emojis récents, entre vos appareils connectés au même compte iCloud, à chaque ouverture de l'app. Les données sont fusionnées sans rien effacer. Les clés API, le fournisseur IA choisi et le presse-papiers restent sur cet appareil.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings, AI actions, snippets, learned words and recent emoji, across your devices signed in to the same iCloud account, each time the app opens. Data is merged without erasing anything. API keys, the chosen AI provider and the clipboard stay on this device."
+          }
+        }
+      }
+    },
+    "Régénérer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regenerate"
+          }
+        }
+      }
+    },
+    "Réinitialiser": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        }
+      }
+    },
+    "Réinitialiser les emojis récents et les teints": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Recent Emoji and Skin Tones"
+          }
+        }
+      }
+    },
+    "Réinitialiser les réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Settings"
+          }
+        }
+      }
+    },
+    "Répondre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply"
+          }
+        }
+      }
+    },
+    "Répondre, résumer, améliorer, traduire et travailler sur du code se font sur cet iPhone. Active Apple Intelligence dans les réglages iOS.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replying, summarizing, improving, translating and working on code all happen on this iPhone. Turn on Apple Intelligence in iOS Settings."
+          }
+        }
+      }
+    },
+    "Réponse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Response"
+          }
+        }
+      }
+    },
+    "Réponse coupée (trop longue).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Response cut off (too long)."
+          }
+        }
+      }
+    },
+    "Réponse de KLIPY illisible.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read KLIPY's response."
+          }
+        }
+      }
+    },
+    "Réponse polie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polite reply"
+          }
+        }
+      }
+    },
+    "Réponse vide.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty response."
+          }
+        }
+      }
+    },
+    "Résume le passage en trois points courts dans sa langue d’origine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the text in three short points in its original language."
+          }
+        }
+      }
+    },
+    "Résumer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize"
+          }
+        }
+      }
+    },
+    "Rétablir l’apparence d’origine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Default Appearance"
+          }
+        }
+      }
+    },
+    "S'il en manque, copie-la puis touche Coller.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If some is missing, copy it, then tap Paste."
+          }
+        }
+      }
+    },
+    "Saisie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
+          }
+        }
+      }
+    },
+    "Salut": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hi"
+          }
+        }
+      }
+    },
+    "Sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup"
+          }
+        }
+      }
+    },
+    "Sauvegarde faite par une version plus récente de Swyp (format %lld).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This backup was made by a newer version of Swyp (format %lld)."
+          }
+        }
+      }
+    },
+    "Service": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service"
+          }
+        }
+      }
+    },
+    "Service indisponible (%lld). Réessaie plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service unavailable (%lld). Try again later."
+          }
+        }
+      }
+    },
+    "Service surchargé. Réessayez dans un instant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service overloaded. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Services externes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "External Services"
+          }
+        }
+      }
+    },
+    "Signature": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signature"
+          }
+        }
+      }
+    },
+    "Snippets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snippets"
+          }
+        }
+      }
+    },
+    "Son des touches": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key Sounds"
+          }
+        }
+      }
+    },
+    "Stockage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage"
+          }
+        }
+      }
+    },
+    "Stockage partagé indisponible (App Group).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shared storage unavailable (App Group)."
+          }
+        }
+      }
+    },
+    "Style": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Style"
+          }
+        }
+      }
+    },
+    "Style et langues": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Style & Languages"
+          }
+        }
+      }
+    },
+    "Suggestions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestions"
+          }
+        }
+      }
+    },
+    "Suggestions grammaticales": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grammar Suggestions"
+          }
+        }
+      }
+    },
+    "Suivant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "Supprimer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Supprimer ce snippet ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this snippet?"
+          }
+        }
+      }
+    },
+    "Supprimer la clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Key"
+          }
+        }
+      }
+    },
+    "Supprimer la clé %@ ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the %@ key?"
+          }
+        }
+      }
+    },
+    "Supprimer le snippet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Snippet"
+          }
+        }
+      }
+    },
+    "Sur l'iPhone (hors ligne)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On iPhone (offline)"
+          }
+        }
+      }
+    },
+    "Swipe activé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe on"
+          }
+        }
+      }
+    },
+    "Swyp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swyp"
+          }
+        }
+      }
+    },
+    "Symboles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbols"
+          }
+        }
+      }
+    },
+    "Synchroniser avec iCloud": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync with iCloud"
+          }
+        }
+      }
+    },
+    "Synchroniser maintenant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync Now"
+          }
+        }
+      }
+    },
+    "Système": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        }
+      }
+    },
+    "Sélection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selection"
+          }
+        }
+      }
+    },
+    "Sélection copiée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selection copied"
+          }
+        }
+      }
+    },
+    "Sélection reprise : %lld ligne%@, %lld caractères. ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selection loaded: %lld line%@, %lld characters. "
+          }
+        }
+      }
+    },
+    "Sélection · %lld car.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selection · %lld chars"
+          }
+        }
+      }
+    },
+    "Sélectionne ou saisis un texte à transformer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select or type some text to transform."
+          }
+        }
+      }
+    },
+    "Sélectionner": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select"
+          }
+        }
+      }
+    },
+    "Taille et mode une main": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size and One-Handed Mode"
+          }
+        }
+      }
+    },
+    "Tape ici pour essayer Swyp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type here to try Swyp"
+          }
+        }
+      }
+    },
+    "Tapez un raccourci comme « ;adr » : il est remplacé par le snippet ; un retour arrière juste après le remet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type a shortcut such as “;adr” and it is replaced by the snippet. Press backspace right after to bring it back."
+          }
+        }
+      }
+    },
+    "Tendances": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trending"
+          }
+        }
+      }
+    },
+    "Texte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        }
+      }
+    },
+    "Texte autour du curseur · %lld car.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text around the cursor · %lld chars"
+          }
+        }
+      }
+    },
+    "Texte et Outils ont chacun leur fil. Demander démarre un nouveau fil. Continuer reprend celui de l’onglet actif. Maintiens Continuer pour l’effacer. Fermer le clavier efface les deux fils.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text and Tools each have their own thread. Ask starts a new one. Continue resumes the active tab's thread. Hold Continue to clear it. Closing the keyboard clears both threads."
+          }
+        }
+      }
+    },
+    "Texte et code": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text and Code"
+          }
+        }
+      }
+    },
+    "Texte trop long (plus de %lld caractères). Sélectionnez une partie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text too long (over %lld characters). Select part of it."
+          }
+        }
+      }
+    },
+    "Texte trop long pour ce modèle. Sélectionnez une partie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text too long for this model. Select part of it."
+          }
+        }
+      }
+    },
+    "Textes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        }
+      }
+    },
+    "Titre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title"
+          }
+        }
+      }
+    },
+    "Total": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        }
+      }
+    },
+    "Touche emoji": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emoji Key"
+          }
+        }
+      }
+    },
+    "Touche point": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Period Key"
+          }
+        }
+      }
+    },
+    "Touches": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keys"
+          }
+        }
+      }
+    },
+    "Tous les dossiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All Folders"
+          }
+        }
+      }
+    },
+    "Tout": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "Tout coller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste All"
+          }
+        }
+      }
+    },
+    "Tout effacer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erase All"
+          }
+        }
+      }
+    },
+    "Tout effacer ? Exportez une sauvegarde avant si besoin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erase everything? Export a backup first if you need one."
+          }
+        }
+      }
+    },
+    "Tout sélectionner": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select All"
+          }
+        }
+      }
+    },
+    "Tout vider": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear All"
+          }
+        }
+      }
+    },
+    "Trad. en direct": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Translate"
+          }
+        }
+      }
+    },
+    "Traduction en direct utilise Apple Intelligence sur cet iPhone. Tape ton brouillon, choisis FR ou EN, puis valide avant de l’insérer. Les traductions ponctuelles se trouvent dans Style et langues.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Translate uses Apple Intelligence on this iPhone. Type your draft, choose FR or EN, then confirm before inserting it. One-off translations are in Style & Languages."
+          }
+        }
+      }
+    },
+    "Traduction vide. Réessaie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty translation. Try again."
+          }
+        }
+      }
+    },
+    "Traduction · Apple": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translation · Apple"
+          }
+        }
+      }
+    },
+    "Traduction…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating…"
+          }
+        }
+      }
+    },
+    "Traduire en %@. Changer de langue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate to %@. Switch language"
+          }
+        }
+      }
+    },
+    "Traduire en direct": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Translate"
+          }
+        }
+      }
+    },
+    "Transforme ce texte en liste de tâches avec une case à cocher par ligne.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn this text into a task list with one checkbox per line."
+          }
+        }
+      }
+    },
+    "Trop de demandes pour le moment. Réessayez dans un instant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many requests right now. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Trop de demandes à Apple Intelligence. Réessayez dans un instant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many requests to Apple Intelligence. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Tu peux masquer l’étoile et garder Actions IA dans le menu Outils. Le réglage Suggestions est partagé avec la page Suggestions.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can hide the star and keep AI Actions in the Tools menu. The Suggestions setting is shared with the Suggestions page."
+          }
+        }
+      }
+    },
+    "Téléchargement du GIF impossible. Réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't download the GIF. Try again."
+          }
+        }
+      }
+    },
+    "Un phare au coucher du soleil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A lighthouse at sunset"
+          }
+        }
+      }
+    },
+    "Un service externe reçoit le texte et peut facturer la demande. La traduction en direct reste sur l’iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An external service receives the text and may charge for the request. Live Translate stays on the iPhone."
+          }
+        }
+      }
+    },
+    "Un snippet est un texte que vous réutilisez souvent (adresse, signature, réponse type). Tapez son raccourci, par exemple « ;adr », et Swyp le remplace par le texte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A snippet is text you reuse often (address, signature, standard reply). Type its shortcut, for example “;adr”, and Swyp replaces it with the text."
+          }
+        }
+      }
+    },
+    "Une main": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-Handed"
+          }
+        }
+      }
+    },
+    "Utilise une clé Google AI Studio. ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use a Google AI Studio key. "
+          }
+        }
+      }
+    },
+    "Utiliser Image Playground": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Image Playground"
+          }
+        }
+      }
+    },
+    "Valide la création dans Image Playground. Tu pourras ensuite copier l’image pour la coller dans ton app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm the image in Image Playground. You can then copy it and paste it in your app."
+          }
+        }
+      }
+    },
+    "Variables : {date}, {heure}, {presse-papiers}, {curseur}. Dans le clavier : tapez le raccourci, ou ouvrez Outils › Snippets. Retour arrière juste après une expansion pour retrouver le raccourci.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variables: {date}, {time}, {clipboard}, {cursor}. On the keyboard, type the shortcut or open Tools › Snippets. Press backspace right after an expansion to get the shortcut back."
+          }
+        }
+      }
+    },
+    "Vibration et son": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibration and Sound"
+          }
+        }
+      }
+    },
+    "Vider (garder les épinglés)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear (Keep Pinned)"
+          }
+        }
+      }
+    },
+    "Vider l'historique ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear history?"
+          }
+        }
+      }
+    },
+    "Vider…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear…"
+          }
+        }
+      }
+    },
+    "Voir la traduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Translation"
+          }
+        }
+      }
+    },
+    "Voyages et lieux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Travel & Places"
+          }
+        }
+      }
+    },
+    "Vérification impossible (connexion ?).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't check the key (connection?)."
+          }
+        }
+      }
+    },
+    "Vérifie la clé et l’accès au modèle dans ton compte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the key and model access in your account."
+          }
+        }
+      }
+    },
+    "Vérifier la clé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Key"
+          }
+        }
+      }
+    },
+    "Vérifier le texte à envoyer ou coller une sélection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the text to send or paste a selection"
+          }
+        }
+      }
+    },
+    "[presse-papiers]": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[clipboard]"
+          }
+        }
+      }
+    },
+    "aller": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "go"
+          }
+        }
+      }
+    },
+    "continuer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "continue"
+          }
+        }
+      }
+    },
+    "envoyer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "send"
+          }
+        }
+      }
+    },
+    "iCloud": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        }
+      }
+    },
+    "iOS a bloqué la lecture du presse-papiers (autorisation de collage).\nRéglages › Swyp › Coller depuis d'autres apps › Autoriser, puis rouvrez le clavier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS blocked access to the clipboard (paste permission).\nSettings › Swyp › Paste from Other Apps › Allow, then reopen the keyboard."
+          }
+        }
+      }
+    },
+    "iOS n'a pas laissé lire le presse-papiers.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS didn't allow reading the clipboard."
+          }
+        }
+      }
+    },
+    "itinéraire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "route"
+          }
+        }
+      }
+    },
+    "mots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "words"
+          }
+        }
+      }
+    },
+    "rechercher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "search"
+          }
+        }
+      }
+    },
+    "rejoindre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "join"
+          }
+        }
+      }
+    },
+    "retour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "return"
+          }
+        }
+      }
+    },
+    "snippets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "snippets"
+          }
+        }
+      }
+    },
+    "suivant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "next"
+          }
+        }
+      }
+    },
+    "undo": {
+      "comment": "Défait la dernière modification IA (« Annuler » au sens de Cancel a sa propre entrée).",
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "urgence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS"
+          }
+        }
+      }
+    },
+    "{curseur}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{cursor}"
+          }
+        }
+      }
+    },
+    "{date} et {heure} : au moment de l'insertion. {presse-papiers} : le texte copié (iOS peut demander l'autorisation de coller). {curseur} : où placer le curseur ensuite.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{date} and {time}: when the snippet is inserted. {clipboard}: the copied text (iOS may ask for permission to paste). {cursor}: where to place the cursor afterwards."
+          }
+        }
+      }
+    },
+    "{heure}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{time}"
+          }
+        }
+      }
+    },
+    "{presse-papiers}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{clipboard}"
+          }
+        }
+      }
+    },
+    "« %@ »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”"
+          }
+        }
+      }
+    },
+    "« %@ » n'est pas un mot valide.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” is not a valid word."
+          }
+        }
+      }
+    },
+    "« Tout effacer » supprime les mots appris, le presse-papiers, les snippets, les emojis récents et remet les réglages par défaut. Les clés API restent (Actions IA › Supprimer la clé).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Erase All” deletes learned words, the clipboard, snippets and recent emoji, and restores default settings. API keys are kept (AI Actions › Delete Key)."
+          }
+        }
+      }
+    },
+    "« Vérifier la clé » charge la liste des modèles disponibles avec votre compte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Check Key” loads the list of models available to your account."
+          }
+        }
+      }
+    },
+    "« {presse-papiers} »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“{clipboard}”"
+          }
+        }
+      }
+    },
+    "À créer sur %@. C'est un compte API, facturé à l'usage, distinct de l'abonnement ChatGPT ou Claude.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create one at %@. This is an API account, billed by usage, separate from a ChatGPT or Claude subscription."
+          }
+        }
+      }
+    },
+    "Échap": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escape"
+          }
+        }
+      }
+    },
+    "Écrire des tests": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write Tests"
+          }
+        }
+      }
+    },
+    "Écrire du code": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write Code"
+          }
+        }
+      }
+    },
+    "Écris ici…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type here…"
+          }
+        }
+      }
+    },
+    "Écris ou colle du code d'abord.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write or paste some code first."
+          }
+        }
+      }
+    },
+    "Écriture gestuelle (swipe)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe Typing"
+          }
+        }
+      }
+    },
+    "Émoticônes et personnes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smileys & People"
+          }
+        }
+      }
+    },
+    "Épingler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin"
+          }
+        }
+      }
+    },
+    "Épinglé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinned"
+          }
+        }
+      }
+    },
+    "éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "items"
+          }
+        }
+      }
+    },
+    "−": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "−"
+          }
+        }
+      }
+    },
+    "★ Favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "★ Favorites"
+          }
+        }
+      }
+    },
+    "✅ Clé valide · %lld modèles.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ Valid key · %lld models."
+          }
+        }
+      }
+    },
+    "✅ Clé valide.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ Valid key."
+          }
+        }
+      }
+    },
+    "❌ Enregistrement impossible dans le Keychain (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "❌ Couldn't save to the Keychain (%@)."
+          }
+        }
+      }
+    },
+    "❌ Pas de connexion : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "❌ No connection: %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

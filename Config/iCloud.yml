@@ -1,0 +1,14 @@
+# Inclus par project.yml si SWYP_ICLOUD = YES : synchro iCloud facultative (stockage clé-valeur).
+# Apple ne propose pas iCloud aux comptes développeur gratuits.
+targets:
+  KeyboardApp:
+    info:
+      properties:
+        ICloudSyncAvailable: true
+    attributes:
+      SystemCapabilities:
+        com.apple.iCloud:
+          enabled: 1
+    entitlements:
+      properties:
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)

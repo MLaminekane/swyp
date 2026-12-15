@@ -1,0 +1,205 @@
+import UIKit
+import SwiftUI
+import SharedKit
+
+/// Point d'entrée de l'extension (NSExtensionPrincipalClass).
+/// Héberge la vue SwiftUI et relaie les évènements du système.
+final class KeyboardViewController: UIInputViewController {
+    private let state = KeyboardState()
+    private lazy var suggestions = SuggestionController(state: state)
+    private lazy var emoji = EmojiController(state: state)
+    private lazy var clipboard = ClipboardController(state: state)
+    private lazy var snippets = SnippetController(state: state)
+    private lazy var ai = AIController(state: state)
+    private lazy var gif = GIFController(state: state)
+    private lazy var code = CodeController(state: state)
+    private lazy var actions = KeyboardActionHandler(state: state, suggestions: suggestions, emoji: emoji,
+                                                     snippets: snippets, ai: ai, gif: gif, clipboard: clipboard, code: code)
+    private lazy var feedback = KeyFeedback(state: state)
+    private lazy var touchCoordinator = KeyTouchCoordinator(state: state, actions: actions, feedback: feedback)
+    private var heightConstraint: NSLayoutConstraint?
+    private var isPresentingKeyboard = false
+
+    // MARK: Cycle de vie
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Un changement de mode peut se produire sans frappe ni nouvel appel à textDidChange.
+        view.registerForTraitChanges([UITraitUserInterfaceStyle.self]) { [weak self] (_: UIView, _) in
+            guard let self, self.isPresentingKeyboard else { return }
+            self.refreshKeyboardStyle()
+            self.actions.refreshAppearance()
+        }
+        // Le système peut mesurer le clavier avant viewWillAppear, avec une largeur encore nulle.
+        // Réglages lus d'abord : la rangée de chiffres change la hauteur, et iOS (puis l'app derrière)
+        // retient la hauteur annoncée à l'ouverture. Une hauteur qui change pendant l'apparition
+        // laissait le clavier recouvrir le champ.
+        state.assign(\.settings, SettingsStore().loadForUse())
+        // L'Info.plist annonce le français ; un iPhone en anglais attend un clavier anglais.
+        if !AppLanguage.isFrench { primaryLanguage = "en-US" }
+        updateHeight()
+        actions.controller = self
+        feedback.attach(to: view)
+        suggestions.controller = self
+        snippets.controller = self
+        suggestions.snippets = snippets
+        // Expansion asynchrone ({presse-papiers}) terminée : majuscule et barre à jour.
+        snippets.onTextChanged = { [weak self] in self?.actions.refreshFromDocument() }
+        ai.controller = self
+        ai.onTextChanged = { [weak self] in self?.actions.refreshFromDocument() }
+        // GIF copié : retour aux lettres pour le coller tout de suite.
+        gif.onCopied = { [weak self] in self?.actions.showPanel(.keys) }
+        code.controller = self
+        code.onTextChanged = { [weak self] in self?.actions.refreshFromDocument() }
+        // L'éditeur de code agrandit le clavier : la hauteur suit le panneau affiché.
+        observePanelHeight()
+
+        let root = KeyboardRootView(state: state, coordinator: touchCoordinator, actions: actions, emoji: emoji,
+                                    clipboard: clipboard, snippets: snippets, ai: ai, gif: gif, code: code,
+                                    feedback: feedback) { [weak self] suggestion in
+            self?.feedback.keyDown(.space)
+            self?.actions.selectSuggestion(suggestion)
+        }
+        let host = UIHostingController(rootView: root)
+        host.view.isOpaque = false
+        host.view.backgroundColor = .clear
+        host.view.translatesAutoresizingMaskIntoConstraints = false
+        addChild(host)
+        view.addSubview(host.view)
+        NSLayoutConstraint.activate([
+            host.view.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            host.view.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+            host.view.topAnchor.constraint(equalTo: view.topAnchor),
+            host.view.bottomAnchor.constraint(equalTo: view.bottomAnchor),
+        ])
+        host.didMove(toParent: self)
+    }
+
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        isPresentingKeyboard = true
+        state.expandedForSession = false
+        // Les réglages ont pu changer dans l'app depuis la dernière apparition : relus avant
+        // de calculer la hauteur, pour ne l'annoncer qu'une fois, déjà juste.
+        reloadSettings()
+        refreshEnvironment()
+        actions.refreshFromDocument()
+    }
+
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        refreshKeyboardStyle()
+        // Sans ça, iOS retarde les touchers près des bords de l'écran (gestes système).
+        view.window?.gestureRecognizers?.forEach { $0.delaysTouchesBegan = false }
+        if state.hasFullAccess != hasFullAccess {
+            reloadSettings()
+            actions.refreshFromDocument()
+        } else {
+            actions.refreshAppearance()
+        }
+        feedback.prepare()
+        snippets.reload()
+        suggestions.scheduleUpdate()
+        suggestions.loadSupplementaryLexicon()
+        suggestions.warmUpSpellChecker()
+        clipboard.startMonitoring()
+    }
+
+    override func didReceiveMemoryWarning() {
+        super.didReceiveMemoryWarning()
+        suggestions.releaseCaches()
+    }
+
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        isPresentingKeyboard = false
+        state.assign(\.interfaceStyle, .unspecified)
+        state.assign(\.keyboardAppearance, .default)
+        touchCoordinator.reset()
+        feedback.stopTrackpadEngine()
+        clipboard.stopMonitoring()
+        // Clavier caché : une demande en cours est abandonnée (rien n'est inséré).
+        actions.endSession()
+    }
+
+    override func viewWillLayoutSubviews() {
+        super.viewWillLayoutSubviews()
+        refreshEnvironment()
+    }
+
+    override func selectionDidChange(_ textInput: UITextInput?) {
+        super.selectionDidChange(textInput)
+        guard isPresentingKeyboard, !state.isTrackpadActive else { return }
+        ai.refreshSelection()
+    }
+
+    override func textDidChange(_ textInput: UITextInput?) {
+        super.textDidChange(textInput)
+        // Pendant le trackpad, chaque pas du curseur déclenche textDidChange : on attend
+        // la fin du geste (cursorMoved) au lieu de recalculer les suggestions à chaque caractère.
+        guard isPresentingKeyboard, !state.isTrackpadActive else { return }
+        actions.refreshFromDocument()
+    }
+
+    // MARK: Environnement
+
+    private func reloadSettings() {
+        state.assign(\.settings, SettingsStore().loadForUse())
+        state.assign(\.hasFullAccess, hasFullAccess)
+        // Pour l'app : « clavier actif, Accès complet » (sans Accès complet, l'App Group est illisible).
+        if hasFullAccess {
+            AppGroup.userDefaults.set(Date().timeIntervalSince1970, forKey: AppGroup.keyboardLastSeenKey)
+        }
+        suggestions.prepare()
+        emoji.prepare()
+    }
+
+    private func refreshKeyboardStyle() {
+        guard isPresentingKeyboard else { return }
+        let style = view.traitCollection.userInterfaceStyle
+        state.assign(\.interfaceStyle, style == .unspecified ? view.window?.traitCollection.userInterfaceStyle ?? .unspecified : style)
+    }
+
+    /// Appareil, orientation et touche 🌐, puis hauteur du clavier.
+    private func refreshEnvironment() {
+        refreshKeyboardStyle()
+        state.assign(\.device, traitCollection.userInterfaceIdiom == .pad ? .pad : .phone)
+        state.assign(\.isLandscape, isLandscape)
+        state.assign(\.keyboardWidth, view.bounds.width)
+        state.assign(\.showsGlobeKey, needsInputModeSwitchKey)
+        updateHeight()
+    }
+
+    private var isLandscape: Bool {
+        if let screen = view.window?.windowScene?.screen {
+            return screen.bounds.width > screen.bounds.height
+        }
+        return traitCollection.verticalSizeClass == .compact
+    }
+
+    /// Rappelé à chaque changement de panneau (suivi d'observation à usage unique, réarmé).
+    private func observePanelHeight() {
+        withObservationTracking {
+            _ = state.panel
+            _ = state.showsHeader
+        } onChange: { [weak self] in
+            Task { @MainActor [weak self] in
+                self?.updateHeight()
+                self?.observePanelHeight()
+            }
+        }
+    }
+
+    private func updateHeight() {
+        let height = state.keyboardHeight
+        if let heightConstraint {
+            if heightConstraint.constant != height { heightConstraint.constant = height }
+            if !heightConstraint.isActive { heightConstraint.isActive = true }
+        } else {
+            let constraint = view.heightAnchor.constraint(equalToConstant: height)
+            constraint.priority = UILayoutPriority(999)
+            constraint.isActive = true
+            heightConstraint = constraint
+        }
+    }
+}

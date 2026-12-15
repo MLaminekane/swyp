@@ -1,0 +1,204 @@
+# Projet Xcode généré par XcodeGen : `./build.sh` le régénère à chaque build.
+# Ne modifie pas Swyp.xcodeproj à la main, modifie ce fichier.
+name: Swyp
+
+# SWYP_BUNDLE_ID et SWYP_ICLOUD viennent de build.sh (Config/Local.xcconfig).
+include:
+  - path: Config/iCloud.yml
+    relativePaths: false
+    enable: ${SWYP_ICLOUD}
+
+options:
+  # Textes écrits en français dans le code, traduits dans SharedKit/Localization/Localizable.xcstrings.
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_EMIT_LOC_STRINGS: YES
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  # Framework partagé : modèles, dispositions, réglages, règles de texte, thèmes.
+  SharedKit:
+    type: framework
+    platform: iOS
+    sources:
+      - path: SharedKit
+        excludes: ["Resources/**"]
+      # Modèles n-gramme générés par Tools/build_language_models.py (lus en mmap).
+      - path: SharedKit/Resources/LanguageModels
+        type: folder
+        buildPhase: resources
+      # Catalogue emoji généré par Tools/build_emoji_data.py.
+      - path: SharedKit/Resources/Emoji
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).SharedKit
+        GENERATE_INFOPLIST_FILE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        DEFINES_MODULE: YES
+        SKIP_INSTALL: YES
+
+  # Le clavier (Custom Keyboard Extension).
+  KeyboardExtension:
+    type: app-extension
+    platform: iOS
+    sources: [KeyboardExtension, SharedKit/Localization/Localizable.xcstrings]
+    dependencies:
+      - target: SharedKit
+        embed: false
+    info:
+      path: KeyboardExtension/Info.plist
+      properties:
+        CFBundleDisplayName: Swyp
+        CFBundleLocalizations: [fr, en]
+        AppGroupIdentifier: $(APP_GROUP_ID)
+        # Keychain partagé (clé API) : même valeur que l'entitlement keychain-access-groups.
+        KeychainAccessGroup: $(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)
+        CADisableMinimumFrameDurationOnPhone: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes:
+            IsASCIICapable: true
+            PrefersRightToLeft: false
+            PrimaryLanguage: fr-FR
+            RequestsOpenAccess: true
+    attributes:
+      SystemCapabilities:
+        com.apple.ApplicationGroups.iOS:
+          enabled: 1
+    entitlements:
+      path: KeyboardExtension/KeyboardExtension.entitlements
+      properties:
+        com.apple.security.application-groups: ["group.${SWYP_BUNDLE_ID}"]   # = APP_GROUP_ID (la signature auto ne lit pas les variables Xcode ici)
+        keychain-access-groups: [$(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).extension
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+
+  # L'app conteneur : réglages, onboarding et snippets.
+  KeyboardApp:
+    type: application
+    platform: iOS
+    sources: [KeyboardApp, SharedKit/Localization/Localizable.xcstrings]
+    dependencies:
+      - target: SharedKit
+      - target: KeyboardExtension
+    info:
+      path: KeyboardApp/Info.plist
+      properties:
+        CFBundleDisplayName: Swyp
+        CFBundleLocalizations: [fr, en]
+        AppGroupIdentifier: $(APP_GROUP_ID)
+        # Keychain partagé (clé API) : même valeur que l'entitlement keychain-access-groups.
+        KeychainAccessGroup: $(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    attributes:
+      SystemCapabilities:
+        com.apple.ApplicationGroups.iOS:
+          enabled: 1
+    entitlements:
+      path: KeyboardApp/KeyboardApp.entitlements
+      properties:
+        com.apple.security.application-groups: ["group.${SWYP_BUNDLE_ID}"]   # = APP_GROUP_ID (la signature auto ne lit pas les variables Xcode ici)
+        keychain-access-groups: [$(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+
+  SharedKitTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests/SharedKitTests]
+    dependencies:
+      - target: SharedKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  KeyboardExtensionTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests/KeyboardExtensionTests
+      - path: KeyboardExtension
+        includes: ["**/*.swift"]
+    dependencies:
+      - target: SharedKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).keyboardtests
+        GENERATE_INFOPLIST_FILE: YES
+
+  KeyboardUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests/KeyboardUITests, SharedKit/Localization/Localizable.xcstrings]
+    dependencies:
+      - target: KeyboardApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: KeyboardApp
+
+schemes:
+  Swyp:
+    build:
+      targets:
+        KeyboardApp: all
+        KeyboardExtension: all
+        SharedKit: all
+        SharedKitTests: [test]
+        KeyboardExtensionTests: [test]
+    run:
+      config: Debug
+      executable: KeyboardApp
+    test:
+      config: Debug
+      targets: [SharedKitTests, KeyboardExtensionTests]
+      # Les tests comparent les textes français, langue du code.
+      language: fr
+      region: FR
+    archive:
+      config: Release
+  # Tests d'interface (clavier dans le simulateur) : xcodebuild -scheme SwypUI … test
+  SwypUI:
+    build:
+      targets:
+        KeyboardApp: all
+        KeyboardExtension: all
+        KeyboardUITests: [test]
+    test:
+      config: Debug
+      targets: [KeyboardUITests]
