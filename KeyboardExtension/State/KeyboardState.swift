@@ -29,7 +29,7 @@ final class KeyboardState {
     var isReturnKeyEnabled = true
 
     // Suggestions
-    var language: Language = AppLanguage.typing
+    var language: Language = AppLanguage.current
     var suggestions: [Suggestion] = []
     var hasPendingAutocorrection = false
 

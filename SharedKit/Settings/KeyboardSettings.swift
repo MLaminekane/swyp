@@ -27,7 +27,9 @@ public struct KeyboardSettings: Sendable, Equatable {
     public var showsMainBar: Bool {
         barEnabled && (predictionsEnabled || toolsButton != .hidden || aiPosition != .hidden)
     }
-    public var layout: KeyboardLayoutType = AppLanguage.isFrench ? .azerty : .qwerty
+    public var layout: KeyboardLayoutType = .standard(for: AppLanguage.current)
+    /// Langues de frappe actives, au moins une. La première sert à l'ouverture du clavier.
+    public var languages: [Language] = AppLanguage.typingLanguages
     public var showsEmojiKey = true
     /// Rangée de chiffres 1–0 au-dessus des lettres.
     public var numberRow = false
@@ -68,6 +70,15 @@ public struct KeyboardSettings: Sendable, Equatable {
     }
 
     public init() {}
+
+    /// Active ou désactive une langue, sans jamais vider la liste ni changer l'ordre des autres.
+    public mutating func setLanguage(_ language: Language, active: Bool) {
+        if active, !languages.contains(language) {
+            languages.append(language)
+        } else if !active, languages.count > 1 {
+            languages.removeAll { $0 == language }
+        }
+    }
 }
 
 /// Lecture et écriture des réglages dans les UserDefaults de l'App Group.
@@ -92,6 +103,7 @@ public struct SettingsStore {
         static let hiddenTools = "settings.hiddenTools"
         static let tools = "settings.tools"
         static let layout = "settings.layout"
+        static let languages = "settings.languages"
         static let showsEmojiKey = "settings.showsEmojiKey"
         static let numberRow = "settings.numberRow"
         static let periodKey = "settings.periodKey"
@@ -140,6 +152,8 @@ public struct SettingsStore {
         if let raw = defaults.string(forKey: Key.layout), let layout = KeyboardLayoutType(rawValue: raw) {
             settings.layout = layout
         }
+        let languages = (defaults.stringArray(forKey: Key.languages) ?? []).compactMap(Language.init(rawValue:))
+        if !languages.isEmpty { settings.languages = languages }
         settings.showsEmojiKey = bool(Key.showsEmojiKey, default: settings.showsEmojiKey)
         settings.numberRow = bool(Key.numberRow, default: settings.numberRow)
         settings.showsPeriodKey = bool(Key.periodKey, default: settings.showsPeriodKey)
@@ -186,6 +200,7 @@ public struct SettingsStore {
         defaults.set(settings.hiddenTools.map(\.rawValue).sorted(), forKey: Key.hiddenTools)
         defaults.set(settings.tools.map(\.rawValue), forKey: Key.tools)
         defaults.set(settings.layout.rawValue, forKey: Key.layout)
+        defaults.set(settings.languages.map(\.rawValue), forKey: Key.languages)
         defaults.set(settings.showsEmojiKey, forKey: Key.showsEmojiKey)
         defaults.set(settings.numberRow, forKey: Key.numberRow)
         defaults.set(settings.showsPeriodKey, forKey: Key.periodKey)

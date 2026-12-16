@@ -72,7 +72,7 @@ public final class EmojiCatalog: @unchecked Sendable {
     init(data: Data, maxVersion: Double) throws {
         let file = try JSONDecoder().decode(File.self, from: data)
         var emojis: [Emoji] = []
-        var keywords: [Language: [String]] = [.french: [], .english: []]
+        var keywords: [Language: [String]] = [:]
         for (index, entry) in file.emojis.enumerated() where entry.v <= maxVersion {
             guard file.categories.indices.contains(entry.c),
                   let category = EmojiCategory(rawValue: file.categories[entry.c]) else { continue }
@@ -103,14 +103,14 @@ public final class EmojiCatalog: @unchecked Sendable {
     // MARK: Recherche
 
     /// Recherche par mots-clés : chaque mot tapé doit commencer un mot-clé.
-    /// Langue courante d'abord, puis l'autre. « coeur » trouve « cœur ».
+    /// Langue courante d'abord, puis les autres. « coeur » trouve « cœur ».
     public func search(_ query: String, language: Language, limit: Int = 40) -> [Emoji] {
         let normalized = Self.normalize(query).trimmingCharacters(in: .whitespaces)
         guard !normalized.isEmpty else { return [] }
         let tokens = normalized.split(separator: " ").map(String.init)
         var results: [Emoji] = []
         var seen = Set<Int>()
-        for searched in [language, language.other] {
+        for searched in [language] + Language.allCases.filter({ $0 != language }) {
             for emoji in ranked(tokens: tokens, phrase: normalized, language: searched) where seen.insert(emoji.id).inserted {
                 results.append(emoji)
                 if results.count == limit { return results }

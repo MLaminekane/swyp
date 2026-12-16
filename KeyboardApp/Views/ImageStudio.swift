@@ -24,7 +24,9 @@ struct SwypShortcuts: AppShortcutsProvider {
         AppShortcut(intent: OpenImageStudio(), phrases: [
             "Créer une image avec \(.applicationName)",
             "Crée une image avec \(.applicationName)",
-            "Create an image with \(.applicationName)"
+            "Create an image with \(.applicationName)",
+            "Crear una imagen con \(.applicationName)",
+            "Crea una imagen con \(.applicationName)"
         ], shortTitle: "Créer une image", systemImageName: "photo.badge.plus")
     }
 }

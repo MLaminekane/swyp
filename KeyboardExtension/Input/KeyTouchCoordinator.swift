@@ -321,7 +321,7 @@ final class KeyTouchCoordinator {
 
     private func makeLongPressTask(for id: ObjectIdentifier, key: PlacedKey) -> Task<Void, Never>? {
         guard case .character(let base) = key.kind else { return nil }
-        let variants = AccentMap.variants(for: base, uppercase: state.isUppercase)
+        let variants = AccentMap.variants(for: base, uppercase: state.isUppercase, language: state.language)
         guard !variants.isEmpty else { return nil }
         return Task { [weak self] in
             do { try await Task.sleep(for: Self.longPressDelay) } catch { return }

@@ -35,8 +35,12 @@ final class KeyboardViewController: UIInputViewController {
         // retient la hauteur annoncée à l'ouverture. Une hauteur qui change pendant l'apparition
         // laissait le clavier recouvrir le champ.
         state.assign(\.settings, SettingsStore().loadForUse())
-        // L'Info.plist annonce le français ; un iPhone en anglais attend un clavier anglais.
-        if !AppLanguage.isFrench { primaryLanguage = "en-US" }
+        // L'Info.plist annonce le français ; un iPhone dans une autre langue attend un clavier de cette langue.
+        switch AppLanguage.current {
+        case .french: break
+        case .english: primaryLanguage = "en-US"
+        case .spanish: primaryLanguage = "es-ES"
+        }
         updateHeight()
         actions.controller = self
         feedback.attach(to: view)

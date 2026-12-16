@@ -60,11 +60,12 @@ public enum LayoutProvider {
             case .azerty: [chars("azertyuiop"), chars("qsdfghjklm"), chars("wxcvbn'")]
             case .qwerty: [chars("qwertyuiop"), chars("asdfghjkl"), chars("zxcvbnm")]
             case .qwertz: [chars("qwertzuiopü"), chars("asdfghjklöä"), chars("yxcvbnm")]
+            case .spanish: [chars("qwertyuiop"), chars("asdfghjklñ"), chars("zxcvbnm")]
             }
         case .numbers:
             [chars("1234567890"),
              ["-", "/", ":", ";", "(", ")", "€", "&", "@", "\""],
-             [".", ",", "?", "!", "'"]]
+             layout == .spanish ? [".", ",", "¿", "?", "¡", "!", "'"] : [".", ",", "?", "!", "'"]]
         case .symbols:
             [["[", "]", "{", "}", "#", "%", "^", "*", "+", "="],
              ["_", "\\", "|", "~", "<", ">", "$", "£", "¥", "•"],

@@ -4,7 +4,7 @@
 
 [![Tests](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml/badge.svg)](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml)
 
-iPhone and iPad keyboard in Swift 6 and SwiftUI (iOS 17+), in English and French.
+iPhone and iPad keyboard in Swift 6 and SwiftUI (iOS 17+), in English, French and Spanish.
 
 <p align="center">
   <img src="docs/typing.png" width="24%" alt="Typing with suggestions">
@@ -50,7 +50,7 @@ On first run, `build.sh` creates `Config/Local.xcconfig` with your team and a un
 
 The Xcode project is generated: edit `project.yml`, not the `.xcodeproj`.
 
-Strings are written in French in the code and translated into English in `SharedKit/Localization/Localizable.xcstrings`. The app and keyboard follow the iPhone's language.
+Strings are written in French in the code and translated into English and Spanish in `SharedKit/Localization/Localizable.xcstrings`. The app and keyboard follow the iPhone's language.
 
 | Folder | Contents |
 |---|---|

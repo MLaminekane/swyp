@@ -8,6 +8,12 @@
             "state": "translated",
             "value": " "
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " "
+          }
         }
       }
     },
@@ -18,12 +24,24 @@
             "state": "translated",
             "value": " Available again on %@."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Disponible de nuevo el %@."
+          }
         }
       }
     },
     "%@ : %@": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %@"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%@: %@"
@@ -38,12 +56,24 @@
             "state": "translated",
             "value": "%@ is thinking…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está pensando…"
+          }
         }
       }
     },
     "%lld": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld"
@@ -58,12 +88,24 @@
             "state": "translated",
             "value": "%lld / 1,000"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 1000"
+          }
         }
       }
     },
     "%lld / 28": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 28"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld / 28"
@@ -78,6 +120,12 @@
             "state": "translated",
             "value": "%lld chars"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld caract."
+          }
         }
       }
     },
@@ -88,12 +136,24 @@
             "state": "translated",
             "value": "%lld queued"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld en cola"
+          }
         }
       }
     },
     "%lld j": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld d"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld d"
@@ -108,6 +168,12 @@
             "state": "translated",
             "value": "%lld words"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld palabras"
+          }
         }
       }
     },
@@ -118,12 +184,24 @@
             "state": "translated",
             "value": "%lld settings"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ajustes"
+          }
         }
       }
     },
     "%lld snippets": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld snippets"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld snippets"
@@ -138,6 +216,12 @@
             "state": "translated",
             "value": "%lld snippets skipped (shortcut already in use)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld snippets omitidos (atajo ya en uso)"
+          }
         }
       }
     },
@@ -148,12 +232,24 @@
             "state": "translated",
             "value": "%lld items"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld elementos"
+          }
         }
       }
     },
     "%lld×": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld×"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld×"
@@ -168,12 +264,24 @@
             "state": "translated",
             "value": "+"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+"
+          }
         }
       }
     },
     "+%lld  −%lld": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld  −%lld"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "+%lld  −%lld"
@@ -188,12 +296,24 @@
             "state": "translated",
             "value": "1 item"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 elemento"
+          }
         }
       }
     },
     "123": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "123"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "123"
@@ -208,6 +328,12 @@
             "state": "translated",
             "value": "4,000 characters maximum."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4000 caracteres como máximo."
+          }
         }
       }
     },
@@ -217,6 +343,12 @@
           "stringUnit": {
             "state": "translated",
             "value": ";quote"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ";cita"
           }
         }
       }
@@ -228,12 +360,24 @@
             "state": "translated",
             "value": ";meet"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ";reu"
+          }
         }
       }
     },
     "ABC": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABC"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "ABC"
@@ -248,6 +392,12 @@
             "state": "translated",
             "value": "Full Access is off: haptics, settings and learning unavailable"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso total desactivado: vibración, ajustes y aprendizaje no disponibles"
+          }
         }
       }
     },
@@ -257,6 +407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Active · Full Access · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activo · Acceso total · %@"
           }
         }
       }
@@ -268,6 +424,12 @@
             "state": "translated",
             "value": "Actions"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acciones"
+          }
         }
       }
     },
@@ -277,6 +439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "AI Actions"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acciones de IA"
           }
         }
       }
@@ -288,6 +456,12 @@
             "state": "translated",
             "value": "Turn on Save Images in Swyp › Clipboard."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa Guardar imágenes en Swyp › Portapapeles."
+          }
         }
       }
     },
@@ -297,6 +471,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turn on “Swyp”, then “Allow Full Access”."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa «Swyp» y luego «Permitir acceso total»."
           }
         }
       }
@@ -308,6 +488,12 @@
             "state": "translated",
             "value": "Turn On the Keyboard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar el teclado"
+          }
         }
       }
     },
@@ -317,6 +503,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turn on Apple Intelligence in Settings › Apple Intelligence & Siri."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa Apple Intelligence en Ajustes › Apple Intelligence y Siri."
           }
         }
       }
@@ -328,6 +520,12 @@
             "state": "translated",
             "value": "Activities"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actividades"
+          }
         }
       }
     },
@@ -337,6 +535,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado"
           }
         }
       }
@@ -348,6 +552,12 @@
             "state": "translated",
             "value": "On"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activadas"
+          }
         }
       }
     },
@@ -357,6 +567,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Show Bar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar la barra"
           }
         }
       }
@@ -368,6 +584,12 @@
             "state": "translated",
             "value": "Works on the selection, or on the text around the cursor. You see a preview first, then “Replace” or “Add”. “Undo” or ⌫ right after restores the original."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actúa sobre la selección o, si no hay, sobre el texto alrededor del cursor. Primero ves una vista previa y luego eliges «Reemplazar» o «Añadir». «Deshacer» o ⌫ justo después recupera el original."
+          }
         }
       }
     },
@@ -377,6 +599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Use full width for this session"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ampliar el teclado durante esta sesión"
           }
         }
       }
@@ -388,6 +616,12 @@
             "state": "translated",
             "value": "Add your %@ key in Swyp › AI Actions › Images."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade tu clave de %@ en Swyp › Acciones de IA › Imágenes."
+          }
         }
       }
     },
@@ -397,6 +631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add a %@ key in Swyp › AI Actions › Images."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade una clave de %@ en Swyp › Acciones de IA › Imágenes."
           }
         }
       }
@@ -408,6 +648,12 @@
             "state": "translated",
             "value": "Add"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir"
+          }
         }
       }
     },
@@ -417,6 +663,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add to Favorites"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir a favoritos"
           }
         }
       }
@@ -428,6 +680,12 @@
             "state": "translated",
             "value": "Add Examples"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir ejemplos"
+          }
         }
       }
     },
@@ -437,6 +695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add a Word"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir una palabra"
           }
         }
       }
@@ -448,6 +712,12 @@
             "state": "translated",
             "value": "Add your free KLIPY key in the Swyp app › GIF."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade tu clave de KLIPY (gratuita) en la app Swyp › GIF."
+          }
         }
       }
     },
@@ -457,6 +727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add your KLIPY key in the Swyp app › GIF."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade tu clave de KLIPY en la app Swyp › GIF."
           }
         }
       }
@@ -468,6 +744,12 @@
             "state": "translated",
             "value": "Switch between light and dark previews"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar entre las vistas previas clara y oscura"
+          }
         }
       }
     },
@@ -477,6 +759,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Improve"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejorar"
           }
         }
       }
@@ -488,6 +776,12 @@
             "state": "translated",
             "value": "Improve My Message"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejorar mi mensaje"
+          }
         }
       }
     },
@@ -497,6 +791,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Animals & Nature"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animales y naturaleza"
           }
         }
       }
@@ -508,6 +808,12 @@
             "state": "translated",
             "value": "Cancel"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
         }
       }
     },
@@ -517,6 +823,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel Request"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar la petición"
           }
         }
       }
@@ -528,6 +840,12 @@
             "state": "translated",
             "value": "Cancel Search"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar la búsqueda"
+          }
         }
       }
     },
@@ -537,6 +855,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel Selection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar la selección"
           }
         }
       }
@@ -548,6 +872,12 @@
             "state": "translated",
             "value": "Preview"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa"
+          }
         }
       }
     },
@@ -557,6 +887,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Key Previews"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa de las teclas"
           }
         }
       }
@@ -568,12 +904,24 @@
             "state": "translated",
             "value": "Appearance"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apariencia"
+          }
         }
       }
     },
     "Apple Intelligence": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Apple Intelligence"
@@ -588,6 +936,12 @@
             "state": "translated",
             "value": "Apple Intelligence: %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence: %@"
+          }
         }
       }
     },
@@ -598,6 +952,12 @@
             "state": "translated",
             "value": "Apple Intelligence declined this text (safety filters)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence ha rechazado este texto (filtros de seguridad)."
+          }
         }
       }
     },
@@ -607,6 +967,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple Intelligence is unavailable right now."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence no está disponible en este momento."
           }
         }
       }
@@ -619,6 +985,12 @@
             "state": "translated",
             "value": "Apple Intelligence isn't available in this version."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence no está disponible en esta versión."
+          }
         }
       }
     },
@@ -628,6 +1000,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple Intelligence · free, no key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Intelligence · gratis, sin clave"
           }
         }
       }
@@ -639,6 +1017,12 @@
             "state": "translated",
             "value": "Apple · On iPhone"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple · En el iPhone"
+          }
         }
       }
     },
@@ -648,6 +1032,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apply"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar"
           }
         }
       }
@@ -659,6 +1049,12 @@
             "state": "translated",
             "value": "Apply Change"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar el cambio"
+          }
         }
       }
     },
@@ -668,6 +1064,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Learn My Words"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aprender mis palabras"
           }
         }
       }
@@ -679,6 +1081,12 @@
             "state": "translated",
             "value": "After 1 day"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después de 1 día"
+          }
         }
       }
     },
@@ -688,6 +1096,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "After 30 days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después de 30 días"
           }
         }
       }
@@ -699,15 +1113,27 @@
             "state": "translated",
             "value": "After 7 days"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después de 7 días"
+          }
         }
       }
     },
-    "Après une pause, touche la suggestion marquée ✓ pour corriger le dernier mot en français ou en anglais. Swyp utilise des règles locales et, si disponible, Apple Intelligence sur l’iPhone. Retour arrière annule la correction. Retrouve tes mots appris dans Données › Mots appris.": {
+    "Après une pause, touche la suggestion marquée ✓ pour corriger le dernier mot en français, en anglais ou en espagnol. Swyp utilise des règles locales et, si disponible, Apple Intelligence sur l’iPhone. Retour arrière annule la correction. Retrouve tes mots appris dans Données › Mots appris.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "After a pause, tap the suggestion marked ✓ to correct the last word in French or English. Swyp uses local rules and, when available, on-device Apple Intelligence. Backspace undoes the correction. Find your learned words in Data › Learned Words."
+            "value": "After a pause, tap the suggestion marked ✓ to correct the last word in French, English or Spanish. Swyp uses local rules and, when available, on-device Apple Intelligence. Backspace undoes the correction. Find your learned words in Data › Learned Words."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tras una pausa, toca la sugerencia marcada con ✓ para corregir la última palabra en francés, inglés o español. Swyp usa reglas locales y, si está disponible, Apple Intelligence en el iPhone. Borrar anula la corrección. Encuentra tus palabras aprendidas en Datos › Palabras aprendidas."
           }
         }
       }
@@ -719,6 +1145,12 @@
             "state": "translated",
             "value": "Watercolor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acuarela"
+          }
         }
       }
     },
@@ -728,6 +1160,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stop"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener"
           }
         }
       }
@@ -739,6 +1177,12 @@
             "state": "translated",
             "value": "At least 2 characters."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al menos 2 caracteres."
+          }
         }
       }
     },
@@ -748,6 +1192,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No GIFs for “%@”."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún GIF para «%@»."
           }
         }
       }
@@ -759,6 +1209,12 @@
             "state": "translated",
             "value": "No learned words yet."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay palabras aprendidas."
+          }
         }
       }
     },
@@ -768,6 +1224,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No Results"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin resultados"
           }
         }
       }
@@ -779,6 +1241,12 @@
             "state": "translated",
             "value": "No results."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin resultados."
+          }
         }
       }
     },
@@ -788,6 +1256,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No Snippets"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún snippet"
           }
         }
       }
@@ -799,6 +1273,12 @@
             "state": "translated",
             "value": "No snippets. Create some in the Swyp app\n(for example “;adr” for your address)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún snippet. Crea alguno en la app Swyp\n(por ejemplo, «;adr» para tu dirección)."
+          }
         }
       }
     },
@@ -808,6 +1288,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No %@ key: add it in the Swyp app › AI Actions."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay clave de %@: añádela en la app Swyp › Acciones de IA."
           }
         }
       }
@@ -819,6 +1305,12 @@
             "state": "translated",
             "value": "No clips found."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha encontrado ninguna copia."
+          }
         }
       }
     },
@@ -828,6 +1320,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No usable image. Try another description."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguna imagen utilizable. Prueba con otra descripción."
           }
         }
       }
@@ -839,6 +1337,12 @@
             "state": "translated",
             "value": "Automatic (%@)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automático (%@)"
+          }
         }
       }
     },
@@ -848,6 +1352,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Other Option, No Key Needed"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otra opción sin clave"
           }
         }
       }
@@ -859,6 +1369,12 @@
             "state": "translated",
             "value": "Before / After"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes / después"
+          }
         }
       }
     },
@@ -868,6 +1384,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "With Siri, say “Create an image with Swyp”."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con Siri, di «Crea una imagen con Swyp»."
           }
         }
       }
@@ -879,6 +1401,12 @@
             "state": "translated",
             "value": "Suggestion Bar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de sugerencias"
+          }
         }
       }
     },
@@ -888,6 +1416,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bar & Tools"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra y herramientas"
           }
         }
       }
@@ -899,6 +1433,12 @@
             "state": "translated",
             "value": "Best regards,\nFirst Last"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un saludo,\nNombre Apellido"
+          }
         }
       }
     },
@@ -908,6 +1448,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hello"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hola"
           }
         }
       }
@@ -919,6 +1465,12 @@
             "state": "translated",
             "value": "Hello,\n\nWould you be available on {cursor} for a meeting?\n\nThank you!"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hola:\n\n¿Estarías disponible el {cursor} para una reunión?\n\n¡Gracias!"
+          }
         }
       }
     },
@@ -928,6 +1480,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bar Buttons"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botones de la barra"
           }
         }
       }
@@ -939,6 +1497,12 @@
             "state": "translated",
             "value": "Draft too long. Shorten the text."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrador demasiado largo. Acorta el texto."
+          }
         }
       }
     },
@@ -948,6 +1512,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Square"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuadrado"
           }
         }
       }
@@ -959,6 +1529,12 @@
             "state": "translated",
             "value": "This file isn't a Swyp backup."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este archivo no es una copia de seguridad de Swyp."
+          }
         }
       }
     },
@@ -968,6 +1544,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This name is already in use."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este nombre ya está en uso."
           }
         }
       }
@@ -979,6 +1561,12 @@
             "state": "translated",
             "value": "This shortcut is already in use."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este atajo ya está en uso."
+          }
         }
       }
     },
@@ -988,6 +1576,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Centered"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrado"
           }
         }
       }
@@ -999,6 +1593,12 @@
             "state": "translated",
             "value": "This iPhone doesn't support Apple Intelligence."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone no es compatible con Apple Intelligence."
+          }
         }
       }
     },
@@ -1008,6 +1608,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This iPhone doesn't support Private Cloud Compute."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone no es compatible con Private Cloud Compute."
           }
         }
       }
@@ -1019,6 +1625,12 @@
             "state": "translated",
             "value": "This key doesn't have access to this model."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta clave no tiene acceso a este modelo."
+          }
         }
       }
     },
@@ -1028,6 +1640,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This section disappears once Swyp has been used with Full Access. You can still open it with ? at the top right."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta sección desaparece en cuanto Swyp se ha usado con Acceso total. Puedes volver a abrirla con ? arriba a la derecha."
           }
         }
       }
@@ -1039,6 +1657,12 @@
             "state": "translated",
             "value": "Empty field"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Campo vacío"
+          }
         }
       }
     },
@@ -1048,6 +1672,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Each generation may be charged."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada generación puede tener un coste."
           }
         }
       }
@@ -1059,6 +1689,12 @@
             "state": "translated",
             "value": "Couldn't load. Try again."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido cargar. Inténtalo de nuevo."
+          }
         }
       }
     },
@@ -1068,6 +1704,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choose clips"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige las copias"
           }
         }
       }
@@ -1079,6 +1721,12 @@
             "state": "translated",
             "value": "Keyboard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teclado"
+          }
         }
       }
     },
@@ -1088,6 +1736,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave"
           }
         }
       }
@@ -1099,6 +1753,12 @@
             "state": "translated",
             "value": "%@ Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de %@"
+          }
         }
       }
     },
@@ -1108,6 +1768,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ API Key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave API de %@"
           }
         }
       }
@@ -1119,6 +1785,12 @@
             "state": "translated",
             "value": "KLIPY API Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave API de KLIPY"
+          }
         }
       }
     },
@@ -1128,6 +1800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API key rejected. Check it in the Swyp app › AI Actions."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave API rechazada. Compruébala en la app Swyp › Acciones de IA."
           }
         }
       }
@@ -1139,6 +1817,12 @@
             "state": "translated",
             "value": "KLIPY Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de KLIPY"
+          }
         }
       }
     },
@@ -1148,6 +1832,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "KLIPY key rejected. Check it in the Swyp app › GIF."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de KLIPY rechazada. Compruébala en la app Swyp › GIF."
           }
         }
       }
@@ -1159,6 +1849,12 @@
             "state": "translated",
             "value": "Saved Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave guardada"
+          }
         }
       }
     },
@@ -1168,6 +1864,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Key saved."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave guardada."
           }
         }
       }
@@ -1179,6 +1881,12 @@
             "state": "translated",
             "value": "Valid key: %lld trending GIFs."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave válida: %lld GIF en tendencia."
+          }
         }
       }
     },
@@ -1188,6 +1896,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código"
           }
         }
       }
@@ -1199,6 +1913,12 @@
             "state": "translated",
             "value": "Code copied"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código copiado"
+          }
         }
       }
     },
@@ -1208,6 +1928,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Incomplete code. In Notes, tap the selection, then Copy. Here, tap Paste to load the whole block."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código incompleto. En Notas, toca la selección y luego Copiar. Aquí, toca Pegar para cargar el bloque entero."
           }
         }
       }
@@ -1219,6 +1945,12 @@
             "state": "translated",
             "value": "Code too long (over %lld characters)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código demasiado largo (más de %lld caracteres)."
+          }
         }
       }
     },
@@ -1228,6 +1960,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Multi-Paste"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegado múltiple"
           }
         }
       }
@@ -1239,6 +1977,12 @@
             "state": "translated",
             "value": "Paste"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegar"
+          }
         }
       }
     },
@@ -1248,6 +1992,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paste with Quotes"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegar con comillas"
           }
         }
       }
@@ -1259,6 +2009,12 @@
             "state": "translated",
             "value": "Paste Original Text"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegar el texto original"
+          }
         }
       }
     },
@@ -1268,6 +2024,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pasting needs Full Access."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegar requiere Acceso total."
           }
         }
       }
@@ -1279,6 +2041,12 @@
             "state": "translated",
             "value": "Pasted · %lld chars"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegado · %lld caract."
+          }
         }
       }
     },
@@ -1288,6 +2056,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Start with a symbol (“;” or “/”) and the snippet replaces the shortcut as soon as you type its last letter. A shortcut made of letters is replaced at the next space, only when it is a whole word. Optional: if left empty, the snippet stays in the keyboard panel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empieza con un signo («;» o «/») y el snippet sustituirá al atajo en cuanto escribas su última letra. Un atajo hecho de letras se sustituye en el siguiente espacio, solo si forma una palabra entera. Opcional: si lo dejas vacío, el snippet se queda en el panel del teclado."
           }
         }
       }
@@ -1299,6 +2073,12 @@
             "state": "translated",
             "value": "Instructions"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrucciones"
+          }
         }
       }
     },
@@ -1308,6 +2088,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Instructions for %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrucciones para %@"
           }
         }
       }
@@ -1319,6 +2105,12 @@
             "state": "translated",
             "value": "Content"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenido"
+          }
         }
       }
     },
@@ -1328,6 +2120,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clipboard contents"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenido del portapapeles"
           }
         }
       }
@@ -1339,6 +2137,12 @@
             "state": "translated",
             "value": "Sensitive content: codes, passwords, bank cards, IBANs. If iOS asks for permission to paste: Settings › Swyp › Paste from Other Apps › Allow."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenido sensible: códigos, contraseñas, tarjetas bancarias, IBAN. Si iOS pide permiso para pegar: Ajustes › Swyp › Pegar desde otras apps › Permitir."
+          }
         }
       }
     },
@@ -1348,6 +2152,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Continue"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
           }
         }
       }
@@ -1359,6 +2169,12 @@
             "state": "translated",
             "value": "Continue Thread"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar el hilo"
+          }
         }
       }
     },
@@ -1368,6 +2184,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Continue the thread…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar el hilo…"
           }
         }
       }
@@ -1379,6 +2201,12 @@
             "state": "translated",
             "value": "Copy some text to find it here."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia un texto para encontrarlo aquí."
+          }
         }
       }
     },
@@ -1388,6 +2216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy some text to find it here.\nCodes, passwords and bank cards are ignored."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia un texto para encontrarlo aquí.\nLos códigos, las contraseñas y las tarjetas bancarias se ignoran."
           }
         }
       }
@@ -1399,6 +2233,12 @@
             "state": "translated",
             "value": "Copies the GIF"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia el GIF"
+          }
         }
       }
     },
@@ -1408,6 +2248,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy the message or conversation, tap Paste, then Actions. You can check the source before sending the request."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia el mensaje recibido o la conversación, toca Pegar y luego Acciones. Podrás comprobar el texto antes de enviar la petición."
           }
         }
       }
@@ -1419,6 +2265,12 @@
             "state": "translated",
             "value": "Copy"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar"
+          }
         }
       }
     },
@@ -1428,6 +2280,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar el código"
           }
         }
       }
@@ -1439,6 +2297,12 @@
             "state": "translated",
             "value": "Copy Result"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar el resultado"
+          }
         }
       }
     },
@@ -1448,6 +2312,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy Image"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar la imagen"
           }
         }
       }
@@ -1459,6 +2329,12 @@
             "state": "translated",
             "value": "Copying needs Full Access."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar requiere Acceso total."
+          }
         }
       }
     },
@@ -1468,6 +2344,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copied · Paste it in your app"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiada · Pégala en tu app"
           }
         }
       }
@@ -1479,6 +2361,12 @@
             "state": "translated",
             "value": "Auto-Correction"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección automática"
+          }
         }
       }
     },
@@ -1488,6 +2376,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Grammar correction, %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección gramatical, %@"
           }
         }
       }
@@ -1499,6 +2393,12 @@
             "state": "translated",
             "value": "Fix"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corregir"
+          }
         }
       }
     },
@@ -1508,6 +2408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cut"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cortar"
           }
         }
       }
@@ -1519,6 +2425,12 @@
             "state": "translated",
             "value": "Creating…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creando…"
+          }
         }
       }
     },
@@ -1528,6 +2440,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Not enough credit on the provider account."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saldo insuficiente en la cuenta del proveedor."
           }
         }
       }
@@ -1539,6 +2457,12 @@
             "state": "translated",
             "value": "Create your own buttons for the keyboard's ✨ menu."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea tus propios botones para el menú ✨ del teclado."
+          }
         }
       }
     },
@@ -1548,6 +2472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Create an Action"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear una acción"
           }
         }
       }
@@ -1559,6 +2489,12 @@
             "state": "translated",
             "value": "Create a Key at partner.klipy.com"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear una clave en partner.klipy.com"
+          }
         }
       }
     },
@@ -1568,6 +2504,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Create Image"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear una imagen"
           }
         }
       }
@@ -1579,6 +2521,12 @@
             "state": "translated",
             "value": "Cursor · %lld chars"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor · %lld caract."
+          }
         }
       }
     },
@@ -1588,6 +2536,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On the Keyboard"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el teclado"
           }
         }
       }
@@ -1599,6 +2553,12 @@
             "state": "translated",
             "value": "In a text field, hold 🌐 and choose Swyp."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En un campo de texto, mantén pulsado 🌐 y elige Swyp."
+          }
         }
       }
     },
@@ -1608,6 +2568,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "In ✨ › My Actions, tap a button to run its instructions on the selection, the pasted text or the text around the cursor. In an empty field, only the instructions are used. Actions are included in the Swyp backup."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En ✨ › Mis acciones, toca un botón para aplicar sus instrucciones a la selección, al texto pegado o al texto alrededor del cursor. En un campo vacío solo se usan las instrucciones. Las acciones se incluyen en la copia de seguridad de Swyp."
           }
         }
       }
@@ -1619,6 +2585,12 @@
             "state": "translated",
             "value": "In ✨ › Tools › Create Image, type a description and tap Generate. Siri can also open the studio in Swyp."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En ✨ › Herramientas › Crear una imagen, escribe una descripción y toca Generar. Siri también puede abrir el estudio en Swyp."
+          }
         }
       }
     },
@@ -1628,6 +2600,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "In ✨ › Tools, select code or describe your problem to generate, debug, explain, refactor or test code."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En ✨ › Herramientas, selecciona código o describe tu problema para generar, depurar, explicar, refactorizar o probar código."
           }
         }
       }
@@ -1639,6 +2617,12 @@
             "state": "translated",
             "value": "In ✨ › Text, choose Reply, Improve or Summarize. For a message you received, copy it, then tap the text counter and Paste."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En ✨ › Texto, elige Responder, Mejorar o Resumir. Para un mensaje recibido, cópialo, toca el contador de texto y luego Pegar."
+          }
         }
       }
     },
@@ -1648,6 +2632,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Today's Date"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de hoy"
           }
         }
       }
@@ -1659,6 +2649,12 @@
             "state": "translated",
             "value": "Custom Request"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petición libre"
+          }
         }
       }
     },
@@ -1668,6 +2664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Request rejected. Check the description, key and model."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petición rechazada. Comprueba la descripción, la clave y el modelo."
           }
         }
       }
@@ -1679,6 +2681,12 @@
             "state": "translated",
             "value": "Ask…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preguntar…"
+          }
         }
       }
     },
@@ -1688,6 +2696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ask %@…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregunta a %@…"
           }
         }
       }
@@ -1699,6 +2713,12 @@
             "state": "translated",
             "value": "Description"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción"
+          }
         }
       }
     },
@@ -1708,6 +2728,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Drawing"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dibujo"
           }
         }
       }
@@ -1719,6 +2745,12 @@
             "state": "translated",
             "value": "Layout"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disposición"
+          }
         }
       }
     },
@@ -1728,6 +2760,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Data"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos"
           }
         }
       }
@@ -1739,6 +2777,12 @@
             "state": "translated",
             "value": "Too much data for iCloud (%@)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demasiados datos para iCloud (%@)."
+          }
         }
       }
     },
@@ -1748,6 +2792,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Folder and options"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carpeta y opciones"
           }
         }
       }
@@ -1759,6 +2809,12 @@
             "state": "translated",
             "value": "Folders and history"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carpetas e historial"
+          }
         }
       }
     },
@@ -1768,6 +2824,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Double Space → “.”"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doble espacio → «.»"
           }
         }
       }
@@ -1779,6 +2841,12 @@
             "state": "translated",
             "value": "Flags"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Banderas"
+          }
         }
       }
     },
@@ -1788,6 +2856,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Right"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Derecha"
           }
         }
       }
@@ -1799,6 +2873,12 @@
             "state": "translated",
             "value": "Debug"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depurar"
+          }
         }
       }
     },
@@ -1808,6 +2888,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Describe what the code should do."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe qué debe hacer el código."
           }
         }
       }
@@ -1819,6 +2905,12 @@
             "state": "translated",
             "value": "Describe what you want, then tap Generate, or paste code to analyze."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe lo que quieres y toca Generar, o pega código para analizarlo."
+          }
         }
       }
     },
@@ -1828,6 +2920,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Describe the change"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe el cambio"
           }
         }
       }
@@ -1839,6 +2937,12 @@
             "state": "translated",
             "value": "Describe the change…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe el cambio…"
+          }
         }
       }
     },
@@ -1848,6 +2952,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Describe your image…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe tu imagen…"
           }
         }
       }
@@ -1859,6 +2969,12 @@
             "state": "translated",
             "value": "Timed out. Try again."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo agotado. Inténtalo de nuevo."
+          }
         }
       }
     },
@@ -1868,6 +2984,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Timed out. Try again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo agotado. Inténtalo de nuevo."
           }
         }
       }
@@ -1879,6 +3001,12 @@
             "state": "translated",
             "value": "Off"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
         }
       }
     },
@@ -1888,6 +3016,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Off"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivadas"
           }
         }
       }
@@ -1899,6 +3033,12 @@
             "state": "translated",
             "value": "Unpin"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desfijar"
+          }
         }
       }
     },
@@ -1908,6 +3048,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Auto-Delete"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrado automático"
           }
         }
       }
@@ -1919,6 +3065,12 @@
             "state": "translated",
             "value": "Delete"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar"
+          }
         }
       }
     },
@@ -1928,6 +3080,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clear All but Favorites"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar todo salvo los favoritos"
           }
         }
       }
@@ -1939,6 +3097,12 @@
             "state": "translated",
             "value": "Clear Description"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar la descripción"
+          }
         }
       }
     },
@@ -1948,6 +3112,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clear Search"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar la búsqueda"
           }
         }
       }
@@ -1959,6 +3129,12 @@
             "state": "translated",
             "value": "Clear Thread"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar el hilo"
+          }
         }
       }
     },
@@ -1969,12 +3145,24 @@
             "state": "translated",
             "value": "Erase all learned words?"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar todas las palabras aprendidas?"
+          }
         }
       }
     },
     "Emojis": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emojis"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Emojis"
@@ -1989,6 +3177,28 @@
             "state": "translated",
             "value": "To English"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En inglés"
+          }
+        }
+      }
+    },
+    "En espagnol": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To Spanish"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En español"
+          }
         }
       }
     },
@@ -1998,6 +3208,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "To French"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En francés"
           }
         }
       }
@@ -2009,6 +3225,12 @@
             "state": "translated",
             "value": "In three points"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En tres puntos"
+          }
         }
       }
     },
@@ -2018,6 +3240,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't save to the Keychain."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido guardar en el Llavero."
           }
         }
       }
@@ -2029,6 +3257,12 @@
             "state": "translated",
             "value": "Couldn't save to the Keychain."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido guardar en el Llavero."
+          }
         }
       }
     },
@@ -2038,6 +3272,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't save."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido guardar."
           }
         }
       }
@@ -2049,6 +3289,12 @@
             "state": "translated",
             "value": "Save"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
         }
       }
     },
@@ -2058,6 +3304,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Save Key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar la clave"
           }
         }
       }
@@ -2069,6 +3321,12 @@
             "state": "translated",
             "value": "Save Images"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar imágenes"
+          }
         }
       }
     },
@@ -2078,6 +3336,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Send"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
           }
         }
       }
@@ -2089,6 +3353,12 @@
             "state": "translated",
             "value": "API error (%lld)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de la API (%lld)."
+          }
         }
       }
     },
@@ -2098,6 +3368,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API error: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de la API: %@"
           }
         }
       }
@@ -2109,6 +3385,12 @@
             "state": "translated",
             "value": "API error."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de la API."
+          }
         }
       }
     },
@@ -2119,12 +3401,24 @@
             "state": "translated",
             "value": "Network error: %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de red: %@"
+          }
         }
       }
     },
     "Erreur.": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error."
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Error."
@@ -2139,6 +3433,12 @@
             "state": "translated",
             "value": "Try It"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba"
+          }
         }
       }
     },
@@ -2148,6 +3448,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "E.g. ;adr"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: ;adr"
           }
         }
       }
@@ -2159,6 +3465,12 @@
             "state": "translated",
             "value": "E.g. Address"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: Dirección"
+          }
         }
       }
     },
@@ -2168,6 +3480,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "E.g. Extract the decisions and tasks, keeping names and dates."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: Extrae las decisiones y las tareas, conservando los nombres y las fechas."
           }
         }
       }
@@ -2179,6 +3497,12 @@
             "state": "translated",
             "value": "E.g. Meeting notes"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: Notas de reunión"
+          }
         }
       }
     },
@@ -2188,6 +3512,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "E.g. Use British spelling and a casual tone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: Tutéame y escribe en español de México"
           }
         }
       }
@@ -2199,6 +3529,12 @@
             "state": "translated",
             "value": "E.g. A watercolor lighthouse at sunset"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ej.: Un faro en acuarela al atardecer"
+          }
         }
       }
     },
@@ -2208,6 +3544,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Examples to Adapt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejemplos para adaptar"
           }
         }
       }
@@ -2219,6 +3561,12 @@
             "state": "translated",
             "value": "Auto-Expand"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expansión automática"
+          }
         }
       }
     },
@@ -2228,6 +3576,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Explain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explicar"
           }
         }
       }
@@ -2239,6 +3593,12 @@
             "state": "translated",
             "value": "Couldn't export: %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido exportar: %@"
+          }
         }
       }
     },
@@ -2248,6 +3608,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Export a Backup"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar una copia de seguridad"
           }
         }
       }
@@ -2259,6 +3625,12 @@
             "state": "translated",
             "value": "Optional"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcional"
+          }
         }
       }
     },
@@ -2268,6 +3640,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Optional · 500 characters. These preferences go with requests to this provider. Avoid private information."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcional · 500 caracteres. Estas preferencias acompañan las peticiones a este proveedor. Evita la información privada."
           }
         }
       }
@@ -2279,6 +3657,12 @@
             "state": "translated",
             "value": "Drag the handles to change the order. If you hide every tool, the menu button disappears too."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrastra los tiradores para cambiar el orden. Si ocultas todas las herramientas, el botón del menú también desaparece."
+          }
         }
       }
     },
@@ -2288,6 +3672,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Close"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
           }
         }
       }
@@ -2299,6 +3689,12 @@
             "state": "translated",
             "value": "Close Editor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar el editor"
+          }
         }
       }
     },
@@ -2308,6 +3704,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Close Search"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar la búsqueda"
           }
         }
       }
@@ -2319,6 +3721,12 @@
             "state": "translated",
             "value": "Close Translation"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar la traducción"
+          }
         }
       }
     },
@@ -2328,6 +3736,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Close Tools"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar las herramientas"
           }
         }
       }
@@ -2339,6 +3753,12 @@
             "state": "translated",
             "value": "JSON file with settings, snippets, learned words and recent emoji. Restoring adds data without erasing anything. API keys and the clipboard are not included."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivo JSON con los ajustes, los snippets, las palabras aprendidas y los emojis recientes. Restaurar añade datos sin borrar nada. Las claves API y el portapapeles no se incluyen."
+          }
         }
       }
     },
@@ -2348,6 +3768,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't read the file."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido leer el archivo."
           }
         }
       }
@@ -2359,6 +3785,12 @@
             "state": "translated",
             "value": "Format"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato"
+          }
         }
       }
     },
@@ -2368,6 +3800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Powered by KLIPY"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tecnología de KLIPY"
           }
         }
       }
@@ -2379,6 +3817,12 @@
             "state": "translated",
             "value": "Image Provider"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proveedor de imágenes"
+          }
         }
       }
     },
@@ -2389,12 +3833,24 @@
             "state": "translated",
             "value": "Typing"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritura"
+          }
         }
       }
     },
     "GIF": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "GIF"
@@ -2409,6 +3865,12 @@
             "state": "translated",
             "value": "GIF copied · Hold the text field › Paste"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF copiado · mantén pulsado el campo › Pegar"
+          }
         }
       }
     },
@@ -2418,6 +3880,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Left"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izquierda"
           }
         }
       }
@@ -2429,6 +3897,12 @@
             "state": "translated",
             "value": "Graphite"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafito"
+          }
         }
       }
     },
@@ -2438,6 +3912,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Generates code from your request with %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genera código a partir de tu petición con %@"
           }
         }
       }
@@ -2449,6 +3929,12 @@
             "state": "translated",
             "value": "Generate"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generar"
+          }
         }
       }
     },
@@ -2458,6 +3944,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Height · %lld%%"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altura · %lld %%"
           }
         }
       }
@@ -2469,6 +3961,12 @@
             "state": "translated",
             "value": "Time"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora"
+          }
         }
       }
     },
@@ -2478,6 +3976,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clipboard History"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial del portapapeles"
           }
         }
       }
@@ -2489,6 +3993,12 @@
             "state": "translated",
             "value": "History is off. Turn it on in the Swyp app."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial desactivado. Actívalo en la app Swyp."
+          }
         }
       }
     },
@@ -2498,6 +4008,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No history."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial vacío."
           }
         }
       }
@@ -2509,6 +4025,12 @@
             "state": "translated",
             "value": "AI in use"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IA en uso"
+          }
         }
       }
     },
@@ -2518,6 +4040,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model ID"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identificador del modelo"
           }
         }
       }
@@ -2529,6 +4057,12 @@
             "state": "translated",
             "value": "Ignore Sensitive Content"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorar el contenido sensible"
+          }
         }
       }
     },
@@ -2538,6 +4072,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "It will appear in suggestions right away (a single word, letters, ' or -)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparecerá enseguida en las sugerencias (una sola palabra, letras, ' o -)."
           }
         }
       }
@@ -2549,6 +4089,12 @@
             "state": "translated",
             "value": "Image"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen"
+          }
         }
       }
     },
@@ -2558,6 +4104,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Image Playground is unavailable. Check that this device is compatible and that Apple Intelligence is turned on."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image Playground no está disponible. Comprueba que este dispositivo es compatible y que Apple Intelligence está activado."
           }
         }
       }
@@ -2569,6 +4121,12 @@
             "state": "translated",
             "value": "Image Copied"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen copiada"
+          }
         }
       }
     },
@@ -2578,6 +4136,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Image copied · Hold the text field, then tap Paste"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen copiada · Mantén pulsado el campo y toca Pegar"
           }
         }
       }
@@ -2589,6 +4153,12 @@
             "state": "translated",
             "value": "Images"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imágenes"
+          }
         }
       }
     },
@@ -2598,6 +4168,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't add after the selection. Place the cursor at the end of the text and try again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede añadir después de la selección. Coloca el cursor al final del texto e inténtalo de nuevo."
           }
         }
       }
@@ -2609,6 +4185,12 @@
             "state": "translated",
             "value": "Couldn't Save"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido guardar"
+          }
         }
       }
     },
@@ -2618,6 +4200,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't read the image. Try again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido leer la imagen. Inténtalo de nuevo."
           }
         }
       }
@@ -2629,6 +4217,12 @@
             "state": "translated",
             "value": "Inserts the code into the app"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserta el código en la app"
+          }
         }
       }
     },
@@ -2638,6 +4232,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Inserts the snippet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserta el snippet"
           }
         }
       }
@@ -2649,6 +4249,12 @@
             "state": "translated",
             "value": "Insert"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insertar"
+          }
         }
       }
     },
@@ -2658,6 +4264,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intensity"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intensidad"
           }
         }
       }
@@ -2669,12 +4281,24 @@
             "state": "translated",
             "value": "Theme intensity"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intensidad del tema"
+          }
         }
       }
     },
     "Iris": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iris"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Iris"
@@ -2689,12 +4313,24 @@
             "state": "translated",
             "value": "Never"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nunca"
+          }
         }
       }
     },
     "KLIPY": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "KLIPY"
@@ -2709,6 +4345,12 @@
             "state": "translated",
             "value": "KLIPY provides the GIFs (Tenor shut down in June 2026). To get a free key, create an account at partner.klipy.com › API Keys. Test mode allows 100 requests per hour."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY proporciona los GIF (Tenor dejó de estar disponible en junio de 2026). Clave gratuita: crea una cuenta en partner.klipy.com › API Keys. En modo de prueba: 100 peticiones por hora."
+          }
         }
       }
     },
@@ -2718,6 +4360,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "KLIPY isn't responding (error %lld)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLIPY no responde (error %lld)."
           }
         }
       }
@@ -2729,6 +4377,12 @@
             "state": "translated",
             "value": "AI needs Full Access."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA requiere Acceso total."
+          }
         }
       }
     },
@@ -2738,6 +4392,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Full Access is used to share settings with the keyboard and for haptics, clipboard, snippets, AI and GIFs. Without it, Swyp works in basic mode."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El acceso total sirve para compartir los ajustes con el teclado y para la vibración, el portapapeles, los snippets, la IA y los GIF. Sin él, Swyp funciona en modo sencillo."
           }
         }
       }
@@ -2749,6 +4409,12 @@
             "state": "translated",
             "value": "The app only shared the block's delimiters. Copy the code, then tap Paste."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app solo ha transmitido los delimitadores del bloque: copia el código y toca Pegar."
+          }
         }
       }
     },
@@ -2758,6 +4424,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clipboard history needs Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El historial del portapapeles requiere Acceso total.\nAjustes › General › Teclado › Teclados › Swyp."
           }
         }
       }
@@ -2769,6 +4441,12 @@
             "state": "translated",
             "value": "The OpenAI key is shared between text and images. "
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave de OpenAI es común para el texto y las imágenes. "
+          }
         }
       }
     },
@@ -2778,6 +4456,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The description and, for edits, the image will be sent to %@. Each generation may be charged."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La descripción y, para un retoque, la imagen se enviarán a %@. Cada generación puede tener un coste."
           }
         }
       }
@@ -2789,6 +4473,12 @@
             "state": "translated",
             "value": "The description will be sent to %@. Charges may apply."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La descripción se enviará a %@. Puede tener un coste."
+          }
         }
       }
     },
@@ -2798,6 +4488,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Height applies in portrait. On iPhone, tap the side arrow to get the full width back until the keyboard closes."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La altura se aplica en vertical. En el iPhone, toca la flecha lateral para recuperar todo el ancho hasta que se cierre el teclado."
           }
         }
       }
@@ -2809,6 +4505,12 @@
             "state": "translated",
             "value": "The response switched languages. Try again to keep the original language."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La respuesta ha cambiado de idioma. Inténtalo de nuevo para conservar el idioma original."
+          }
         }
       }
     },
@@ -2818,6 +4520,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The selection is gone. Select the text again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La selección ha desaparecido. Vuelve a seleccionar el texto."
           }
         }
       }
@@ -2829,6 +4537,12 @@
             "state": "translated",
             "value": "Trackpad vibration (hold the space bar) stays on, as on the Apple keyboard. Haptics and sound need Full Access: this is an iOS rule."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vibración del trackpad (mantener pulsado el espacio) sigue activa, como en el teclado de Apple. La vibración y el sonido requieren Acceso total: es una regla de iOS."
+          }
         }
       }
     },
@@ -2838,6 +4552,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Language"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lenguaje"
           }
         }
       }
@@ -2849,6 +4569,28 @@
             "state": "translated",
             "value": "Language not supported by Apple Intelligence."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma no compatible con Apple Intelligence."
+          }
+        }
+      }
+    },
+    "Langues de frappe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typing Languages"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idiomas de escritura"
+          }
         }
       }
     },
@@ -2858,6 +4600,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The provider receives the description and, for edits, the image. Each generation may be charged."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveedor recibe la descripción y, para un retoque, la imagen. Cada generación puede tener un coste."
           }
         }
       }
@@ -2869,6 +4617,12 @@
             "state": "translated",
             "value": "The model declined this request."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modelo ha rechazado esta petición."
+          }
         }
       }
     },
@@ -2878,6 +4632,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The Apple Intelligence model is still downloading. Try again later."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modelo de Apple Intelligence aún se está descargando. Inténtalo más tarde."
           }
         }
       }
@@ -2889,6 +4649,12 @@
             "state": "translated",
             "value": "Clean-up removes stray spaces and common invisible characters. It leaves code and links intact. Images up to 4 MB are kept on this device and are not checked for sensitive content."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La limpieza elimina los espacios sobrantes y los caracteres invisibles habituales. Respeta el código y los enlaces. Las imágenes de hasta 4 MB se guardan en el dispositivo sin analizar si contienen datos sensibles."
+          }
         }
       }
     },
@@ -2898,6 +4664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The text changed since the request. Reopen ✨ to start over."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El texto ha cambiado desde la petición. Vuelve a abrir ✨ para empezar de nuevo."
           }
         }
       }
@@ -2909,6 +4681,12 @@
             "state": "translated",
             "value": "The text or selection changed. Reopen the panel to start over."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El texto o la selección ha cambiado. Vuelve a abrir el panel para empezar de nuevo."
+          }
         }
       }
     },
@@ -2918,6 +4696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The theme adapts to each app's light or dark mode."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El tema se adapta al modo claro u oscuro de cada app."
           }
         }
       }
@@ -2929,6 +4713,12 @@
             "state": "translated",
             "value": "The last 50 clips and all favorites stay on this device. Folders group clips without changing how long they are kept."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las 50 últimas copias y todos los favoritos se quedan en este dispositivo. Las carpetas agrupan las copias sin cambiar cuánto tiempo se conservan."
+          }
         }
       }
     },
@@ -2938,6 +4728,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GIFs need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los GIF requieren Acceso total.\nAjustes › General › Teclado › Teclados › Swyp."
           }
         }
       }
@@ -2949,6 +4745,12 @@
             "state": "translated",
             "value": "AI actions need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las acciones de IA requieren Acceso total.\nAjustes › General › Teclado › Teclados › Swyp."
+          }
         }
       }
     },
@@ -2958,6 +4760,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't read the iCloud data."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se han podido leer los datos de iCloud."
           }
         }
       }
@@ -2969,6 +4777,12 @@
             "state": "translated",
             "value": "Snippets need Full Access.\nSettings › General › Keyboard › Keyboards › Swyp."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los snippets requieren Acceso total.\nAjustes › General › Teclado › Teclados › Swyp."
+          }
         }
       }
     },
@@ -2978,6 +4792,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Any"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libre"
           }
         }
       }
@@ -2989,6 +4809,12 @@
             "state": "translated",
             "value": "Links"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlaces"
+          }
         }
       }
     },
@@ -2998,6 +4824,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "KLIPY limit reached (100 requests per hour in test mode). Try again later."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Límite de KLIPY alcanzado (100 peticiones por hora en modo de prueba). Inténtalo más tarde."
           }
         }
       }
@@ -3009,6 +4841,12 @@
             "state": "translated",
             "value": "Task list"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de tareas"
+          }
         }
       }
     },
@@ -3018,6 +4856,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The image and prompt will be sent to %@. Charges may apply."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La imagen y las instrucciones se enviarán a %@. Puede tener un coste."
           }
         }
       }
@@ -3029,6 +4873,12 @@
             "state": "translated",
             "value": "Auto-Capitalization"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mayúsculas automáticas"
+          }
         }
       }
     },
@@ -3038,6 +4888,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hiding the bar frees up space above the keys and keeps your choices."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultar la barra libera espacio encima de las teclas y conserva tus preferencias."
           }
         }
       }
@@ -3049,6 +4905,12 @@
             "state": "translated",
             "value": "Hidden"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oculto"
+          }
         }
       }
     },
@@ -3058,6 +4920,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mint"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menta"
           }
         }
       }
@@ -3069,6 +4937,12 @@
             "state": "translated",
             "value": "Tools Menu"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menú Herramientas"
+          }
         }
       }
     },
@@ -3078,6 +4952,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Thanks"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gracias"
           }
         }
       }
@@ -3089,6 +4969,12 @@
             "state": "translated",
             "value": "My Actions"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis acciones"
+          }
         }
       }
     },
@@ -3098,6 +4984,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Developer Mode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo desarrollador"
           }
         }
       }
@@ -3109,6 +5001,12 @@
             "state": "translated",
             "value": "Edit"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
         }
       }
     },
@@ -3118,6 +5016,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Edit Action"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar la acción"
           }
         }
       }
@@ -3129,6 +5033,12 @@
             "state": "translated",
             "value": "Model"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo"
+          }
         }
       }
     },
@@ -3138,6 +5048,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model not found. Choose another one in the Swyp app › AI Actions."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo no encontrado. Elige otro en la app Swyp › Acciones de IA."
           }
         }
       }
@@ -3149,6 +5065,12 @@
             "state": "translated",
             "value": "Word"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabra"
+          }
         }
       }
     },
@@ -3158,6 +5080,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Learned Words"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabras aprendidas"
           }
         }
       }
@@ -3169,6 +5097,12 @@
             "state": "translated",
             "value": "Learned words, history, backup and reset."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabras aprendidas, historial, copia de seguridad y restablecimiento."
+          }
         }
       }
     },
@@ -3178,6 +5112,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clean Up Pasted Text"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpiar el texto al pegar"
           }
         }
       }
@@ -3189,6 +5129,12 @@
             "state": "translated",
             "value": "Button Name"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre del botón"
+          }
         }
       }
     },
@@ -3198,6 +5144,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Folder name"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre de la carpeta"
           }
         }
       }
@@ -3209,6 +5161,12 @@
             "state": "translated",
             "value": "Food & Drink"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comida y bebida"
+          }
         }
       }
     },
@@ -3218,6 +5176,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Folder"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva carpeta"
           }
         }
       }
@@ -3229,6 +5193,12 @@
             "state": "translated",
             "value": "New Snippet"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo snippet"
+          }
         }
       }
     },
@@ -3238,6 +5208,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva"
           }
         }
       }
@@ -3249,6 +5225,12 @@
             "state": "translated",
             "value": "New Action"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva acción"
+          }
         }
       }
     },
@@ -3258,6 +5240,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Image"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva imagen"
           }
         }
       }
@@ -3269,6 +5257,12 @@
             "state": "translated",
             "value": "Requires iOS 26 or later."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere iOS 26 o posterior."
+          }
         }
       }
     },
@@ -3278,6 +5272,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Requires iOS 26."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere iOS 26."
           }
         }
       }
@@ -3289,6 +5289,12 @@
             "state": "translated",
             "value": "Requires iOS 27 or later."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere iOS 27 o posterior."
+          }
         }
       }
     },
@@ -3298,6 +5304,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Requires iOS 27."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere iOS 27."
           }
         }
       }
@@ -3309,12 +5321,24 @@
             "state": "translated",
             "value": "Requires a special permission from Apple that Swyp doesn't have."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere una autorización especial de Apple que Swyp no tiene."
+          }
         }
       }
     },
     "OK": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -3329,6 +5353,12 @@
             "state": "translated",
             "value": "Objects"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetos"
+          }
         }
       }
     },
@@ -3338,6 +5368,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ocean"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Océano"
           }
         }
       }
@@ -3349,6 +5385,12 @@
             "state": "translated",
             "value": "Tools"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramientas"
+          }
         }
       }
     },
@@ -3358,6 +5400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tools and Memory"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramientas y memoria"
           }
         }
       }
@@ -3369,6 +5417,12 @@
             "state": "translated",
             "value": "Open Settings › Swyp › Keyboards."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Ajustes › Swyp › Teclados."
+          }
         }
       }
     },
@@ -3378,6 +5432,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open Image Playground"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Image Playground"
           }
         }
       }
@@ -3389,6 +5449,12 @@
             "state": "translated",
             "value": "Open Settings"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
         }
       }
     },
@@ -3398,6 +5464,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No spaces in a shortcut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin espacios en un atajo."
           }
         }
       }
@@ -3409,6 +5481,12 @@
             "state": "translated",
             "value": "No key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin clave"
+          }
         }
       }
     },
@@ -3418,6 +5496,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No internet connection."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión a Internet."
           }
         }
       }
@@ -3429,6 +5513,12 @@
             "state": "translated",
             "value": "Not detected yet"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no detectado"
+          }
         }
       }
     },
@@ -3438,6 +5528,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Landscape"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horizontal"
           }
         }
       }
@@ -3449,6 +5545,12 @@
             "state": "translated",
             "value": "Customize the keyboard buttons in Appearance › Bar & Tools."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personaliza los botones del teclado en Apariencia › Barra y herramientas."
+          }
         }
       }
     },
@@ -3458,6 +5560,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Photo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto"
           }
         }
       }
@@ -3469,6 +5577,12 @@
             "state": "translated",
             "value": "Friendlier"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más amistoso"
+          }
         }
       }
     },
@@ -3478,6 +5592,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "More Formal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más formal"
           }
         }
       }
@@ -3489,6 +5609,12 @@
             "state": "translated",
             "value": "Portrait"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertical"
+          }
         }
       }
     },
@@ -3498,6 +5624,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cursor position after insertion"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posición del cursor tras la inserción"
           }
         }
       }
@@ -3509,6 +5641,12 @@
             "state": "translated",
             "value": "Clipboard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portapapeles"
+          }
         }
       }
     },
@@ -3519,12 +5657,24 @@
             "state": "translated",
             "value": "Clipboard is empty."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portapapeles vacío."
+          }
         }
       }
     },
     "Private Cloud Compute": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Private Cloud Compute"
@@ -3539,6 +5689,12 @@
             "state": "translated",
             "value": "Private Cloud Compute unavailable."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute no está disponible."
+          }
         }
       }
     },
@@ -3548,6 +5704,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Private Cloud Compute isn't ready. Check that Apple Intelligence is turned on."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Cloud Compute no está listo. Comprueba que Apple Intelligence está activado."
           }
         }
       }
@@ -3559,6 +5721,12 @@
             "state": "translated",
             "value": "Apple's free quota has been reached.%@ Use the “On iPhone” model in the meantime."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Has alcanzado el límite gratuito de Apple.%@ Mientras tanto, usa el modelo «En el iPhone»."
+          }
         }
       }
     },
@@ -3568,6 +5736,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quota or limit reached. Check your API credit."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuota o límite alcanzado. Comprueba tu saldo de la API."
           }
         }
       }
@@ -3579,6 +5753,12 @@
             "state": "translated",
             "value": "Shortcut"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajo"
+          }
         }
       }
     },
@@ -3588,6 +5768,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Shortcut %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajo %@"
           }
         }
       }
@@ -3599,6 +5785,12 @@
             "state": "translated",
             "value": "Shorten"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acortar"
+          }
         }
       }
     },
@@ -3608,6 +5800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Number Row"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fila de números"
           }
         }
       }
@@ -3619,6 +5817,12 @@
             "state": "translated",
             "value": "Number row: 1 to 0 above the letters. Period key: “.” to the right of the space bar, hold it for , ? ! … ' : ; Without the emoji key, the space bar is wider; emoji stay available in Tools."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fila de números: del 1 al 0 encima de las letras. Tecla punto: «.» a la derecha del espacio, mantén pulsado para otros signos. Sin la tecla emoji, la barra espaciadora es más ancha; los emojis siguen en Herramientas."
+          }
         }
       }
     },
@@ -3628,6 +5832,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Search"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
           }
         }
       }
@@ -3639,6 +5849,12 @@
             "state": "translated",
             "value": "Search clips"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar en las copias"
+          }
         }
       }
     },
@@ -3648,6 +5864,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Search Emoji"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar emojis"
           }
         }
       }
@@ -3659,6 +5881,12 @@
             "state": "translated",
             "value": "Search Snippets"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar snippets"
+          }
         }
       }
     },
@@ -3668,6 +5896,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Search KLIPY"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar en KLIPY"
           }
         }
       }
@@ -3679,6 +5913,12 @@
             "state": "translated",
             "value": "Refactor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refactorizar"
+          }
         }
       }
     },
@@ -3688,6 +5928,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rephrase"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reformular"
           }
         }
       }
@@ -3699,6 +5945,12 @@
             "state": "translated",
             "value": "Reset all settings to their defaults?"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Restablecer todos los ajustes por defecto?"
+          }
         }
       }
     },
@@ -3708,6 +5960,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Replace"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reemplazar"
           }
         }
       }
@@ -3719,6 +5977,12 @@
             "state": "translated",
             "value": "Meeting"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reunión"
+          }
         }
       }
     },
@@ -3728,6 +5992,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Restore a Backup"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar una copia de seguridad"
           }
         }
       }
@@ -3739,6 +6009,12 @@
             "state": "translated",
             "value": "Restored: "
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurado: "
+          }
         }
       }
     },
@@ -3748,6 +6024,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Remove from Favorites"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de favoritos"
           }
         }
       }
@@ -3759,6 +6041,12 @@
             "state": "translated",
             "value": "Remove from Folder"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de la carpeta"
+          }
         }
       }
     },
@@ -3768,6 +6056,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Back"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrás"
           }
         }
       }
@@ -3779,6 +6073,12 @@
             "state": "translated",
             "value": "Back to Keyboard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver al teclado"
+          }
         }
       }
     },
@@ -3788,6 +6088,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Haptic Feedback"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta háptica"
           }
         }
       }
@@ -3799,6 +6105,12 @@
             "state": "translated",
             "value": "Use Default Model (%@)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver al modelo por defecto (%@)"
+          }
         }
       }
     },
@@ -3808,6 +6120,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Back to Trending"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a las tendencias"
           }
         }
       }
@@ -3819,6 +6137,12 @@
             "state": "translated",
             "value": "Rose"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosa"
+          }
         }
       }
     },
@@ -3828,6 +6152,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Recents"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recientes"
           }
         }
       }
@@ -3839,6 +6169,12 @@
             "state": "translated",
             "value": "Write a warm, professional reply without making up facts."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe una respuesta cálida y profesional sin inventar datos."
+          }
         }
       }
     },
@@ -3848,6 +6184,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Try Again"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
           }
         }
       }
@@ -3859,6 +6201,12 @@
             "state": "translated",
             "value": "Settings, AI actions, snippets, learned words and recent emoji, across your devices signed in to the same iCloud account, each time the app opens. Data is merged without erasing anything. API keys, the chosen AI provider and the clipboard stay on this device."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes, acciones de IA, snippets, palabras aprendidas y emojis recientes, entre tus dispositivos con la misma cuenta de iCloud, cada vez que abres la app. Los datos se combinan sin borrar nada. Las claves API, el proveedor de IA elegido y el portapapeles se quedan en este dispositivo."
+          }
         }
       }
     },
@@ -3868,6 +6216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Regenerate"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regenerar"
           }
         }
       }
@@ -3879,6 +6233,12 @@
             "state": "translated",
             "value": "Reset"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
         }
       }
     },
@@ -3888,6 +6248,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reset Recent Emoji and Skin Tones"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer los emojis recientes y los tonos de piel"
           }
         }
       }
@@ -3899,6 +6265,12 @@
             "state": "translated",
             "value": "Reset Settings"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer los ajustes"
+          }
         }
       }
     },
@@ -3908,6 +6280,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reply"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Responder"
           }
         }
       }
@@ -3919,6 +6297,12 @@
             "state": "translated",
             "value": "Replying, summarizing, improving, translating and working on code all happen on this iPhone. Turn on Apple Intelligence in iOS Settings."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Responder, resumir, mejorar, traducir y trabajar con código se hace en este iPhone. Activa Apple Intelligence en los ajustes de iOS."
+          }
         }
       }
     },
@@ -3928,6 +6312,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Response"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta"
           }
         }
       }
@@ -3939,6 +6329,12 @@
             "state": "translated",
             "value": "Response cut off (too long)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta cortada (demasiado larga)."
+          }
         }
       }
     },
@@ -3948,6 +6344,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't read KLIPY's response."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido leer la respuesta de KLIPY."
           }
         }
       }
@@ -3959,6 +6361,12 @@
             "state": "translated",
             "value": "Polite reply"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta cortés"
+          }
         }
       }
     },
@@ -3968,6 +6376,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Empty response."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta vacía."
           }
         }
       }
@@ -3979,6 +6393,12 @@
             "state": "translated",
             "value": "Summarize the text in three short points in its original language."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume el texto en tres puntos cortos en su idioma original."
+          }
         }
       }
     },
@@ -3988,6 +6408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Summarize"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir"
           }
         }
       }
@@ -3999,6 +6425,12 @@
             "state": "translated",
             "value": "Restore Default Appearance"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar la apariencia original"
+          }
         }
       }
     },
@@ -4008,6 +6440,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "If some is missing, copy it, then tap Paste."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si falta algo, cópiala y luego toca Pegar."
           }
         }
       }
@@ -4019,6 +6457,12 @@
             "state": "translated",
             "value": "Input"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
+          }
         }
       }
     },
@@ -4028,6 +6472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hi"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buenas"
           }
         }
       }
@@ -4039,6 +6489,12 @@
             "state": "translated",
             "value": "Backup"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia de seguridad"
+          }
         }
       }
     },
@@ -4048,6 +6504,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This backup was made by a newer version of Swyp (format %lld)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia de seguridad creada con una versión más reciente de Swyp (formato %lld)."
           }
         }
       }
@@ -4059,6 +6521,12 @@
             "state": "translated",
             "value": "Service"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servicio"
+          }
         }
       }
     },
@@ -4068,6 +6536,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Service unavailable (%lld). Try again later."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servicio no disponible (%lld). Inténtalo más tarde."
           }
         }
       }
@@ -4079,6 +6553,12 @@
             "state": "translated",
             "value": "Service overloaded. Try again in a moment."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servicio sobrecargado. Inténtalo en un momento."
+          }
         }
       }
     },
@@ -4088,6 +6568,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "External Services"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servicios externos"
           }
         }
       }
@@ -4099,12 +6585,24 @@
             "state": "translated",
             "value": "Signature"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Firma"
+          }
         }
       }
     },
     "Snippets": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snippets"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Snippets"
@@ -4119,6 +6617,12 @@
             "state": "translated",
             "value": "Key Sounds"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido de las teclas"
+          }
         }
       }
     },
@@ -4128,6 +6632,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Storage"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacenamiento"
           }
         }
       }
@@ -4139,6 +6649,12 @@
             "state": "translated",
             "value": "Shared storage unavailable (App Group)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacenamiento compartido no disponible (App Group)."
+          }
         }
       }
     },
@@ -4148,6 +6664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Style"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estilo"
           }
         }
       }
@@ -4159,6 +6681,12 @@
             "state": "translated",
             "value": "Style & Languages"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estilo e idiomas"
+          }
         }
       }
     },
@@ -4168,6 +6696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Suggestions"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias"
           }
         }
       }
@@ -4179,6 +6713,12 @@
             "state": "translated",
             "value": "Grammar Suggestions"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias gramaticales"
+          }
         }
       }
     },
@@ -4188,6 +6728,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Next"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente"
           }
         }
       }
@@ -4199,6 +6745,12 @@
             "state": "translated",
             "value": "Delete"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
         }
       }
     },
@@ -4208,6 +6760,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete this snippet?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar este snippet?"
           }
         }
       }
@@ -4219,6 +6777,12 @@
             "state": "translated",
             "value": "Delete Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar la clave"
+          }
         }
       }
     },
@@ -4228,6 +6792,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete the %@ key?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar la clave de %@?"
           }
         }
       }
@@ -4239,6 +6809,12 @@
             "state": "translated",
             "value": "Delete Snippet"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar el snippet"
+          }
         }
       }
     },
@@ -4248,6 +6824,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On iPhone (offline)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el iPhone (sin conexión)"
           }
         }
       }
@@ -4259,6 +6841,12 @@
             "state": "translated",
             "value": "Swipe on"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritura deslizante activada"
+          }
         }
       }
     },
@@ -4268,6 +6856,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Swyp"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swyp"
+          }
+        }
+      }
+    },
+    "Swyp reconnaît la langue pendant la frappe, parmi celles qui sont activées. Moins il y en a, plus la détection est sûre.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swyp detects the language as you type, among the ones you turn on. The fewer there are, the more reliable detection is."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swyp reconoce el idioma mientras escribes, entre los que están activados. Cuantos menos haya, más fiable es la detección."
           }
         }
       }
@@ -4279,6 +6889,12 @@
             "state": "translated",
             "value": "Symbols"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Símbolos"
+          }
         }
       }
     },
@@ -4288,6 +6904,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sync with iCloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar con iCloud"
           }
         }
       }
@@ -4299,6 +6921,12 @@
             "state": "translated",
             "value": "Sync Now"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar ahora"
+          }
         }
       }
     },
@@ -4308,6 +6936,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "System"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistema"
           }
         }
       }
@@ -4319,6 +6953,12 @@
             "state": "translated",
             "value": "Selection"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selección"
+          }
         }
       }
     },
@@ -4328,6 +6968,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Selection copied"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selección copiada"
           }
         }
       }
@@ -4339,6 +6985,12 @@
             "state": "translated",
             "value": "Selection loaded: %lld line%@, %lld characters. "
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selección cargada: %lld línea%@, %lld caracteres. "
+          }
         }
       }
     },
@@ -4348,6 +7000,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Selection · %lld chars"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selección · %lld caract."
           }
         }
       }
@@ -4359,6 +7017,12 @@
             "state": "translated",
             "value": "Select or type some text to transform."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona o escribe un texto para transformarlo."
+          }
         }
       }
     },
@@ -4368,6 +7032,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Select"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar"
           }
         }
       }
@@ -4379,6 +7049,12 @@
             "state": "translated",
             "value": "Size and One-Handed Mode"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño y modo a una mano"
+          }
         }
       }
     },
@@ -4388,6 +7064,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Type here to try Swyp"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe aquí para probar Swyp"
           }
         }
       }
@@ -4399,6 +7081,12 @@
             "state": "translated",
             "value": "Type a shortcut such as “;adr” and it is replaced by the snippet. Press backspace right after to bring it back."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe un atajo como «;adr» y el snippet lo sustituye; si borras justo después, el atajo vuelve."
+          }
         }
       }
     },
@@ -4408,6 +7096,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Trending"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencias"
           }
         }
       }
@@ -4419,6 +7113,12 @@
             "state": "translated",
             "value": "Text"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto"
+          }
         }
       }
     },
@@ -4428,6 +7128,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Text around the cursor · %lld chars"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto alrededor del cursor · %lld caract."
           }
         }
       }
@@ -4439,6 +7145,12 @@
             "state": "translated",
             "value": "Text and Tools each have their own thread. Ask starts a new one. Continue resumes the active tab's thread. Hold Continue to clear it. Closing the keyboard clears both threads."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto y Herramientas tienen cada uno su hilo. Preguntar empieza uno nuevo. Continuar retoma el de la pestaña activa. Mantén pulsado Continuar para borrarlo. Cerrar el teclado borra los dos hilos."
+          }
         }
       }
     },
@@ -4448,6 +7160,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Text and Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto y código"
           }
         }
       }
@@ -4459,6 +7177,12 @@
             "state": "translated",
             "value": "Text too long (over %lld characters). Select part of it."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto demasiado largo (más de %lld caracteres). Selecciona una parte."
+          }
         }
       }
     },
@@ -4468,6 +7192,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Text too long for this model. Select part of it."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto demasiado largo para este modelo. Selecciona una parte."
           }
         }
       }
@@ -4479,6 +7209,12 @@
             "state": "translated",
             "value": "Text"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Textos"
+          }
         }
       }
     },
@@ -4489,12 +7225,24 @@
             "state": "translated",
             "value": "Title"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Título"
+          }
         }
       }
     },
     "Total": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Total"
@@ -4509,6 +7257,12 @@
             "state": "translated",
             "value": "Emoji Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tecla emoji"
+          }
         }
       }
     },
@@ -4518,6 +7272,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Period Key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tecla punto"
           }
         }
       }
@@ -4529,6 +7289,12 @@
             "state": "translated",
             "value": "Keys"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teclas"
+          }
         }
       }
     },
@@ -4538,6 +7304,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "All Folders"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las carpetas"
           }
         }
       }
@@ -4549,6 +7321,12 @@
             "state": "translated",
             "value": "All"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo"
+          }
         }
       }
     },
@@ -4558,6 +7336,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paste All"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pegar todo"
           }
         }
       }
@@ -4569,6 +7353,12 @@
             "state": "translated",
             "value": "Erase All"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar todo"
+          }
         }
       }
     },
@@ -4578,6 +7368,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erase everything? Export a backup first if you need one."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar todo? Exporta antes una copia de seguridad si la necesitas."
           }
         }
       }
@@ -4589,6 +7385,12 @@
             "state": "translated",
             "value": "Select All"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar todo"
+          }
         }
       }
     },
@@ -4598,6 +7400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clear All"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaciar todo"
           }
         }
       }
@@ -4609,15 +7417,27 @@
             "state": "translated",
             "value": "Live Translate"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trad. en directo"
+          }
         }
       }
     },
-    "Traduction en direct utilise Apple Intelligence sur cet iPhone. Tape ton brouillon, choisis FR ou EN, puis valide avant de l’insérer. Les traductions ponctuelles se trouvent dans Style et langues.": {
+    "Traduction en direct utilise Apple Intelligence sur cet iPhone. Tape ton brouillon, choisis la langue, puis valide avant de l’insérer. Les traductions ponctuelles se trouvent dans Style et langues.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Translate uses Apple Intelligence on this iPhone. Type your draft, choose FR or EN, then confirm before inserting it. One-off translations are in Style & Languages."
+            "value": "Live Translate uses Apple Intelligence on this iPhone. Type your draft, choose the language, then confirm before inserting it. One-off translations are in Style & Languages."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La traducción en directo usa Apple Intelligence en este iPhone. Escribe tu borrador, elige el idioma y confirma antes de insertarlo. Las traducciones puntuales están en Estilo e idiomas."
           }
         }
       }
@@ -4629,6 +7449,12 @@
             "state": "translated",
             "value": "Empty translation. Try again."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducción vacía. Inténtalo de nuevo."
+          }
         }
       }
     },
@@ -4638,6 +7464,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Translation · Apple"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducción · Apple"
           }
         }
       }
@@ -4649,6 +7481,12 @@
             "state": "translated",
             "value": "Translating…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduciendo…"
+          }
         }
       }
     },
@@ -4658,6 +7496,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Translate to %@. Switch language"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducir a: %@. Cambiar de idioma"
           }
         }
       }
@@ -4669,6 +7513,12 @@
             "state": "translated",
             "value": "Live Translate"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducir en directo"
+          }
         }
       }
     },
@@ -4678,6 +7528,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turn this text into a task list with one checkbox per line."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convierte este texto en una lista de tareas con una casilla por línea."
           }
         }
       }
@@ -4689,6 +7545,12 @@
             "state": "translated",
             "value": "Too many requests right now. Try again in a moment."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demasiadas peticiones por ahora. Inténtalo en un momento."
+          }
         }
       }
     },
@@ -4698,6 +7560,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Too many requests to Apple Intelligence. Try again in a moment."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demasiadas peticiones a Apple Intelligence. Inténtalo en un momento."
           }
         }
       }
@@ -4709,6 +7577,12 @@
             "state": "translated",
             "value": "You can hide the star and keep AI Actions in the Tools menu. The Suggestions setting is shared with the Suggestions page."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes ocultar la estrella y dejar Acciones de IA en el menú Herramientas. El ajuste Sugerencias es el mismo que el de la página Sugerencias."
+          }
         }
       }
     },
@@ -4718,6 +7592,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Couldn't download the GIF. Try again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido descargar el GIF. Inténtalo de nuevo."
           }
         }
       }
@@ -4729,6 +7609,12 @@
             "state": "translated",
             "value": "A lighthouse at sunset"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un faro al atardecer"
+          }
         }
       }
     },
@@ -4738,6 +7624,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "An external service receives the text and may charge for the request. Live Translate stays on the iPhone."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un servicio externo recibe el texto y puede cobrar la petición. La traducción en directo se queda en el iPhone."
           }
         }
       }
@@ -4749,6 +7641,12 @@
             "state": "translated",
             "value": "A snippet is text you reuse often (address, signature, standard reply). Type its shortcut, for example “;adr”, and Swyp replaces it with the text."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un snippet es un texto que reutilizas a menudo (dirección, firma, respuesta tipo). Escribe su atajo, por ejemplo «;adr», y Swyp lo sustituye por el texto."
+          }
         }
       }
     },
@@ -4758,6 +7656,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "One-Handed"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una mano"
           }
         }
       }
@@ -4769,6 +7673,12 @@
             "state": "translated",
             "value": "Use a Google AI Studio key. "
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa una clave de Google AI Studio. "
+          }
         }
       }
     },
@@ -4778,6 +7688,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Use Image Playground"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar Image Playground"
           }
         }
       }
@@ -4789,6 +7705,12 @@
             "state": "translated",
             "value": "Confirm the image in Image Playground. You can then copy it and paste it in your app."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma la imagen en Image Playground. Después podrás copiarla para pegarla en tu app."
+          }
         }
       }
     },
@@ -4798,6 +7720,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Variables: {date}, {time}, {clipboard}, {cursor}. On the keyboard, type the shortcut or open Tools › Snippets. Press backspace right after an expansion to get the shortcut back."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variables: {fecha}, {hora}, {portapapeles}, {cursor}. En el teclado: escribe el atajo o abre Herramientas › Snippets. Borra justo después de una expansión para recuperar el atajo."
           }
         }
       }
@@ -4809,6 +7737,12 @@
             "state": "translated",
             "value": "Vibration and Sound"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibración y sonido"
+          }
         }
       }
     },
@@ -4818,6 +7752,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clear (Keep Pinned)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaciar (conservar los fijados)"
           }
         }
       }
@@ -4829,6 +7769,12 @@
             "state": "translated",
             "value": "Clear history?"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Vaciar el historial?"
+          }
         }
       }
     },
@@ -4838,6 +7784,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Clear…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaciar…"
           }
         }
       }
@@ -4849,6 +7801,12 @@
             "state": "translated",
             "value": "Show Translation"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver la traducción"
+          }
         }
       }
     },
@@ -4858,6 +7816,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Travel & Places"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viajes y lugares"
           }
         }
       }
@@ -4869,6 +7833,12 @@
             "state": "translated",
             "value": "Couldn't check the key (connection?)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido comprobar (¿conexión?)."
+          }
         }
       }
     },
@@ -4878,6 +7848,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check the key and model access in your account."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprueba la clave y el acceso al modelo en tu cuenta."
           }
         }
       }
@@ -4889,6 +7865,12 @@
             "state": "translated",
             "value": "Check Key"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar la clave"
+          }
         }
       }
     },
@@ -4898,6 +7880,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check the text to send or paste a selection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar el texto que se enviará o pegar una selección"
           }
         }
       }
@@ -4909,6 +7897,12 @@
             "state": "translated",
             "value": "[clipboard]"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[portapapeles]"
+          }
         }
       }
     },
@@ -4918,6 +7912,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "go"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ir"
           }
         }
       }
@@ -4929,6 +7929,12 @@
             "state": "translated",
             "value": "continue"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "continuar"
+          }
         }
       }
     },
@@ -4939,12 +7945,24 @@
             "state": "translated",
             "value": "send"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "enviar"
+          }
         }
       }
     },
     "iCloud": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "iCloud"
@@ -4959,6 +7977,12 @@
             "state": "translated",
             "value": "iOS blocked access to the clipboard (paste permission).\nSettings › Swyp › Paste from Other Apps › Allow, then reopen the keyboard."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS ha bloqueado la lectura del portapapeles (permiso para pegar).\nAjustes › Swyp › Pegar desde otras apps › Permitir, y vuelve a abrir el teclado."
+          }
         }
       }
     },
@@ -4968,6 +7992,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS didn't allow reading the clipboard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS no ha permitido leer el portapapeles."
           }
         }
       }
@@ -4979,6 +8009,12 @@
             "state": "translated",
             "value": "route"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ruta"
+          }
         }
       }
     },
@@ -4988,6 +8024,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "words"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "palabras"
           }
         }
       }
@@ -4999,6 +8041,12 @@
             "state": "translated",
             "value": "search"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "buscar"
+          }
         }
       }
     },
@@ -5008,6 +8056,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "join"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unirse"
           }
         }
       }
@@ -5019,12 +8073,24 @@
             "state": "translated",
             "value": "return"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "intro"
+          }
         }
       }
     },
     "snippets": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "snippets"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "snippets"
@@ -5038,6 +8104,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "next"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "siguiente"
           }
         }
       }
@@ -5057,12 +8129,24 @@
             "state": "translated",
             "value": "Undo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deshacer"
+          }
         }
       }
     },
     "urgence": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "SOS"
@@ -5077,6 +8161,28 @@
             "state": "translated",
             "value": "{cursor}"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{cursor}"
+          }
+        }
+      }
+    },
+    "{date}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{date}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{fecha}"
+          }
         }
       }
     },
@@ -5086,6 +8192,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "{date} and {time}: when the snippet is inserted. {clipboard}: the copied text (iOS may ask for permission to paste). {cursor}: where to place the cursor afterwards."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{fecha} y {hora}: en el momento de la inserción. {portapapeles}: el texto copiado (iOS puede pedir permiso para pegar). {cursor}: dónde colocar el cursor después."
           }
         }
       }
@@ -5097,6 +8209,12 @@
             "state": "translated",
             "value": "{time}"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{hora}"
+          }
         }
       }
     },
@@ -5106,6 +8224,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "{clipboard}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{portapapeles}"
           }
         }
       }
@@ -5117,6 +8241,12 @@
             "state": "translated",
             "value": "“%@”"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@»"
+          }
         }
       }
     },
@@ -5126,6 +8256,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "“%@” is not a valid word."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» no es una palabra válida."
           }
         }
       }
@@ -5137,6 +8273,12 @@
             "state": "translated",
             "value": "“Erase All” deletes learned words, the clipboard, snippets and recent emoji, and restores default settings. API keys are kept (AI Actions › Delete Key)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Borrar todo» elimina las palabras aprendidas, el portapapeles, los snippets y los emojis recientes, y restablece los ajustes por defecto. Las claves API se conservan (Acciones de IA › Eliminar la clave)."
+          }
         }
       }
     },
@@ -5146,6 +8288,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "“Check Key” loads the list of models available to your account."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Comprobar la clave» carga la lista de modelos disponibles con tu cuenta."
           }
         }
       }
@@ -5157,6 +8305,12 @@
             "state": "translated",
             "value": "“{clipboard}”"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«{portapapeles}»"
+          }
         }
       }
     },
@@ -5167,12 +8321,24 @@
             "state": "translated",
             "value": "Create one at %@. This is an API account, billed by usage, separate from a ChatGPT or Claude subscription."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se crea en %@. Es una cuenta de API, facturada por uso, distinta de la suscripción a ChatGPT o Claude."
+          }
         }
       }
     },
     "Échap": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escape"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Escape"
@@ -5187,6 +8353,12 @@
             "state": "translated",
             "value": "Write Tests"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir pruebas"
+          }
         }
       }
     },
@@ -5196,6 +8368,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Write Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir código"
           }
         }
       }
@@ -5207,6 +8385,12 @@
             "state": "translated",
             "value": "Type here…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe aquí…"
+          }
         }
       }
     },
@@ -5216,6 +8400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Write or paste some code first."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primero escribe o pega código."
           }
         }
       }
@@ -5227,6 +8417,12 @@
             "state": "translated",
             "value": "Swipe Typing"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritura deslizante (swipe)"
+          }
         }
       }
     },
@@ -5236,6 +8432,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smileys & People"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emoticonos y personas"
           }
         }
       }
@@ -5247,6 +8449,12 @@
             "state": "translated",
             "value": "Pin"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fijar"
+          }
         }
       }
     },
@@ -5256,6 +8464,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pinned"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fijado"
           }
         }
       }
@@ -5267,12 +8481,24 @@
             "state": "translated",
             "value": "items"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "elementos"
+          }
         }
       }
     },
     "−": {
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "−"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "−"
@@ -5287,6 +8513,12 @@
             "state": "translated",
             "value": "★ Favorites"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "★ Favoritos"
+          }
         }
       }
     },
@@ -5296,6 +8528,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "✅ Valid key · %lld models."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ Clave válida · %lld modelos."
           }
         }
       }
@@ -5307,6 +8545,12 @@
             "state": "translated",
             "value": "✅ Valid key."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✅ Clave válida."
+          }
         }
       }
     },
@@ -5317,6 +8561,12 @@
             "state": "translated",
             "value": "❌ Couldn't save to the Keychain (%@)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "❌ No se ha podido guardar en el Llavero (%@)."
+          }
         }
       }
     },
@@ -5326,6 +8576,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "❌ No connection: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "❌ Sin conexión: %@"
           }
         }
       }

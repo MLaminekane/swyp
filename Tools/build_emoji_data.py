@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construit SharedKit/Resources/Emoji/emoji.json (liste, catégories, teints, mots-clés FR/EN).
+"""Construit SharedKit/Resources/Emoji/emoji.json (liste, catégories, teints, mots-clés FR/EN/ES).
 
 Sources Unicode (licence Unicode, libre d'usage) :
 
@@ -7,8 +7,10 @@ Sources Unicode (licence Unicode, libre d'usage) :
     BASE=https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json
     curl -o ann-fr.json $BASE/cldr-annotations-full/annotations/fr/annotations.json
     curl -o ann-en.json $BASE/cldr-annotations-full/annotations/en/annotations.json
+    curl -o ann-es.json $BASE/cldr-annotations-full/annotations/es/annotations.json
     curl -o der-fr.json $BASE/cldr-annotations-derived-full/annotationsDerived/fr/annotations.json
     curl -o der-en.json $BASE/cldr-annotations-derived-full/annotationsDerived/en/annotations.json
+    curl -o der-es.json $BASE/cldr-annotations-derived-full/annotationsDerived/es/annotations.json
     python3 Tools/build_emoji_data.py <dossier contenant ces fichiers>
 """
 import json
@@ -84,7 +86,7 @@ def main(folder):
             del entry["t"]
 
     keywords = {}
-    for language in ("fr", "en"):
+    for language in ("fr", "en", "es"):
         annotations = load_annotations(folder, language)
         keywords[language] = [" | ".join(annotations.get(strip_fe0f(e["e"]), [])) for e in entries]
 

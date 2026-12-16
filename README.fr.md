@@ -4,7 +4,7 @@
 
 [![Tests](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml/badge.svg)](https://github.com/MLaminekane/swyp/actions/workflows/tests.yml)
 
-Clavier iPhone et iPad en Swift 6 et SwiftUI (iOS 17+), en français et en anglais.
+Clavier iPhone et iPad en Swift 6 et SwiftUI (iOS 17+), en français, en anglais et en espagnol.
 
 <p align="center">
   <img src="docs/typing.png" width="24%" alt="Frappe avec suggestions">
@@ -50,7 +50,7 @@ Au premier lancement, `build.sh` crée `Config/Local.xcconfig` avec ton équipe 
 
 Le projet Xcode est généré : modifie `project.yml`, pas le `.xcodeproj`.
 
-Les textes sont écrits en français dans le code et traduits en anglais dans `SharedKit/Localization/Localizable.xcstrings`. L'app et le clavier suivent la langue de l'iPhone.
+Les textes sont écrits en français dans le code et traduits en anglais et en espagnol dans `SharedKit/Localization/Localizable.xcstrings`. L'app et le clavier suivent la langue de l'iPhone.
 
 | Dossier | Contenu |
 |---|---|

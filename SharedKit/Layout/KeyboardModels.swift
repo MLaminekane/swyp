@@ -3,9 +3,20 @@ import Foundation
 /// Disposition des lettres choisie par l'utilisateur.
 public enum KeyboardLayoutType: String, CaseIterable, Codable, Sendable, Identifiable {
     case azerty, qwerty, qwertz
+    /// QWERTY avec la touche « ñ ».
+    case spanish = "qwerty-es"
 
     public var id: String { rawValue }
-    public var displayName: String { rawValue.uppercased() }
+    public var displayName: String { self == .spanish ? "QWERTY Ñ" : rawValue.uppercased() }
+
+    /// Disposition par défaut d'une langue.
+    public static func standard(for language: Language) -> KeyboardLayoutType {
+        switch language {
+        case .french: .azerty
+        case .english: .qwerty
+        case .spanish: .spanish
+        }
+    }
 }
 
 /// Page affichée par le clavier.

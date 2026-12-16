@@ -74,6 +74,10 @@ public final class SuggestionEngine {
     /// Mots que l'utilisateur a gardés malgré une correction (session en cours).
     public var rejectedCorrections: Set<String> = []
 
+    /// Langues actives : les mots courants des autres langues ne sont pas « corrigés ».
+    public var languages: [Language] = [.french, .english]
+    private func others(than language: Language) -> [Language] { languages.filter { $0 != language } }
+
     private let spellChecker: SpellChecking
     private let modelProvider: (Language) -> NGramModel?
     private var models: [Language: NGramModel?] = [:]
@@ -172,14 +176,18 @@ public final class SuggestionEngine {
         guard !contactNames.contains(lower), personal?.entry(for: lower)?.isKnown != true else { return nil }
         let model = model(for: language)
         let known = model?.entry(for: lower)
-        if let known, known.count >= 25 { return nil }
-        if let other = self.model(for: language.other)?.entry(for: lower), other.count >= 50 { return nil }
-
         let folded = TextFolding.fold(typed)
-        if language == .french, lower == folded, typed.count > 2 || lower == "ca",
+        if let known, known.count >= 25 {
+            // « mas » (mais, littéraire) existe, mais on veut presque toujours « más ».
+            guard language == .spanish, lower == folded,
+                  let variant = model?.variants(folded: folded).first, variant.count >= 100 * known.count else { return nil }
+        }
+        if isCommonElsewhere(lower, than: language) { return nil }
+
+        if language != .english, lower == folded, typed.count > 2 || lower == "ca",
            let variants = model?.variants(folded: folded), let variant = variants.first,
            variant.lower != lower, variant.count >= 10,
-           variant.count >= 50 * (known?.count ?? 0),
+           variant.count >= 50 * (known?.count ?? 0) || isSpanishTypo(typed, count: known?.count ?? 0, variant: variant, language: language),
            variant.count >= 3 * (variants.dropFirst().first?.count ?? 0) {
             return Suggestion(text: Casing.apply(typed: typed, to: variant.word, sentenceStart: false),
                               kind: .correction, isAutocorrection: true)
@@ -188,7 +196,7 @@ public final class SuggestionEngine {
 
         // 4. Mot valide pour le dictionnaire du système (nom rare, conjugaison…) : on le garde.
         guard typed.count >= 4, !spellChecker.isValid(typed, language: language),
-              !spellChecker.isValid(typed, language: language.other) else { return nil }
+              !others(than: language).contains(where: { spellChecker.isValid(typed, language: $0) }) else { return nil }
 
         // 5. Faute de frappe : meilleure proposition du système, classée par le modèle.
         var best: (text: String, score: Double)?
@@ -214,6 +222,12 @@ public final class SuggestionEngine {
                           kind: .correction, isAutocorrection: true)
     }
 
+    /// « entro » et « entró » existent tous les deux, « adios » non : quand le corpus hésite,
+    /// le correcteur du système dit si la forme sans accent est un vrai mot espagnol.
+    private func isSpanishTypo(_ typed: String, count: Int, variant: WordEntry, language: Language) -> Bool {
+        language == .spanish && variant.count >= 5 * count && !spellChecker.isValid(typed, language: .spanish)
+    }
+
     /// Mot connu de nos lexiques ou du dictionnaire du système.
     public func isKnownWord(_ word: String, language: Language) -> Bool {
         isKnownInLexicons(word.lowercased(), language: language) || spellChecker.isValid(word, language: language)
@@ -223,9 +237,12 @@ public final class SuggestionEngine {
         if contactNames.contains(lower) { return true }
         if personal?.entry(for: lower)?.isKnown == true { return true }
         if model(for: language)?.entry(for: lower) != nil { return true }
-        // Mot courant de l'autre langue (« weekend », « merci ») : on évite de le « corriger ».
-        if let other = model(for: language.other)?.entry(for: lower), other.count >= 50 { return true }
-        return false
+        return isCommonElsewhere(lower, than: language)
+    }
+
+    /// Mot courant d'une autre langue active (« weekend », « merci ») : on évite de le « corriger ».
+    private func isCommonElsewhere(_ lower: String, than language: Language) -> Bool {
+        others(than: language).contains { (model(for: $0)?.entry(for: lower)?.count ?? 0) >= 50 }
     }
 
     // MARK: Swipe
@@ -244,10 +261,12 @@ public final class SuggestionEngine {
         var words = initials.flatMap { model.swipeWords(initial: $0, endings: endings, rankLimit: Self.swipeVocabularySize) }
         // Au début d’une phrase, la langue du clavier peut encore être celle du
         // message précédent. Garder une préférence pour la langue courante.
-        if context.isSentenceStart, let other = self.model(for: language.other) {
-            for initial in initials {
-                for word in other.swipeWords(initial: initial, endings: endings, rankLimit: 3000) {
-                    words.append(SwipeWord(text: word.text, frequency: word.frequency * Weight.secondarySwipe))
+        if context.isSentenceStart {
+            for other in others(than: language).compactMap({ self.model(for: $0) }) {
+                for initial in initials {
+                    for word in other.swipeWords(initial: initial, endings: endings, rankLimit: 3000) {
+                        words.append(SwipeWord(text: word.text, frequency: word.frequency * Weight.secondarySwipe))
+                    }
                 }
             }
         }

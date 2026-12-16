@@ -25,9 +25,18 @@ public enum AccentMap {
         "&": ["§"],
     ]
 
+    /// En espagnol, l'accent de la langue passe en tête : c'est celui que l'appui long présélectionne.
+    private static let spanish: [String: [String]] = [
+        "a": ["á"], "e": ["é"], "i": ["í"], "o": ["ó"], "u": ["ú", "ü"], "n": ["ñ"],
+        ".": [",", "?", "¿", "!", "¡"],
+    ]
+
     /// Variantes de `base`, en majuscules si besoin. Tableau vide si aucune.
-    public static func variants(for base: String, uppercase: Bool) -> [String] {
-        guard let list = table[base.lowercased()] else { return [] }
+    public static func variants(for base: String, uppercase: Bool, language: Language = .french) -> [String] {
+        guard var list = table[base.lowercased()] else { return [] }
+        if language == .spanish, let first = spanish[base.lowercased()] {
+            list = Array((first + list.filter { !first.contains($0) }).prefix(max(list.count, first.count)))
+        }
         return uppercase ? list.map { $0.uppercased() } : list
     }
 }

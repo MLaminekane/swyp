@@ -12,7 +12,16 @@ struct AIPanelView: View {
     @State private var showSaved = false
 
     nonisolated static let primary: [AIAction] = [.reply, .improve, .fix, .summarize, .shorten]
-    nonisolated static let secondary: [AIAction] = [.rephrase, .formal, .friendly, .translateEnglish, .translateFrench]
+    nonisolated static let secondary: [AIAction] = [.rephrase, .formal, .friendly]
+
+    /// La grille a deux places pour traduire. Avec trois langues actives, la langue en cours de
+    /// frappe laisse la sienne : c'est celle du texte à traduire.
+    nonisolated static func translations(languages: [Language], current: Language) -> [AIAction] {
+        var targets = Language.allCases.filter(languages.contains)
+        if targets.count > 2 { targets.removeAll { $0 == current } }
+        if targets.count < 2 { targets = targets == [.english] ? [.english, .french] : [.english] + targets }
+        return targets.prefix(2).map(AIAction.translate)
+    }
 
     var body: some View {
         VStack(spacing: 8) {
@@ -119,7 +128,7 @@ struct AIPanelView: View {
                     }
                 } else {
                     let hasSaved = !state.settings.savedActions.isEmpty
-                    let presets = more ? Self.secondary : Self.primary.filter { !hasSaved || $0 != .shorten }
+                    let presets = more ? Self.secondary + Self.translations(languages: state.settings.languages, current: state.language) : Self.primary.filter { !hasSaved || $0 != .shorten }
                     ForEach(presets, id: \.settingKey) { action in
                         actionButton(action == .improve ? tr("Améliorer") : action.title, symbol: action.symbol,
                                      height: layout.height, enabled: ai.scope.kind != .empty || action == .reply || action == .summarize) {

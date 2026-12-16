@@ -64,7 +64,7 @@ targets:
       path: KeyboardExtension/Info.plist
       properties:
         CFBundleDisplayName: Swyp
-        CFBundleLocalizations: [fr, en]
+        CFBundleLocalizations: [fr, en, es]
         AppGroupIdentifier: $(APP_GROUP_ID)
         # Keychain partagé (clé API) : même valeur que l'entitlement keychain-access-groups.
         KeychainAccessGroup: $(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)
@@ -104,7 +104,7 @@ targets:
       path: KeyboardApp/Info.plist
       properties:
         CFBundleDisplayName: Swyp
-        CFBundleLocalizations: [fr, en]
+        CFBundleLocalizations: [fr, en, es]
         AppGroupIdentifier: $(APP_GROUP_ID)
         # Keychain partagé (clé API) : même valeur que l'entitlement keychain-access-groups.
         KeychainAccessGroup: $(AppIdentifierPrefix)$(KEYCHAIN_GROUP_ID)

@@ -177,7 +177,11 @@ final class AIController: KeyboardSearchField {
     func startLive() {
         guard state.hasFullAccess, phase == .menu, !showsTools, let anchor = documentScope() else { return }
         insertionAnchor = anchor
-        live = LiveTranslation(target: state.language.other,
+        // Une seule langue active : on propose quand même l'anglais, ou le français depuis l'anglais.
+        var languages = state.settings.languages
+        if languages.count < 2 { languages.append(languages.first == .english ? .french : .english) }
+        let start = languages.first { $0 != state.language } ?? .english
+        live = LiveTranslation(target: start, languages: languages,
                                preferences: state.settings.aiInstructions[AIProvider.apple.rawValue] ?? "", stream: stream)
         startPrompt()
     }
@@ -610,20 +614,23 @@ final class LiveTranslation {
     private(set) var error: String?
     private(set) var busy = false
     var ready: Bool { !busy && error == nil && !output.isEmpty }
-    var targetLabel: String { target == .english ? "EN" : "FR" }
+    var targetLabel: String { target.rawValue.uppercased() }
+    private let languages: [Language]
     private let stream: AIController.Stream
     private let preferences: String
     @ObservationIgnored private var waiting = false
     @ObservationIgnored private var task: Task<Void, Never>?
 
-    init(target: Language, preferences: String, stream: @escaping AIController.Stream) {
+    init(target: Language, languages: [Language], preferences: String, stream: @escaping AIController.Stream) {
         self.preferences = preferences
         self.target = target
+        self.languages = languages
         self.stream = stream
     }
 
     func toggle() {
-        target = target.other
+        let index = languages.firstIndex(of: target) ?? -1
+        target = languages[(index + 1) % languages.count]
         translate(delay: .zero)
     }
 
@@ -655,7 +662,7 @@ final class LiveTranslation {
             return
         }
         busy = true
-        let action: AIAction = target == .english ? .translateEnglish : .translateFrench
+        let action = AIAction.translate(to: target)
         waiting = true
         task = Task { [weak self, stream, preferences] in
             do {

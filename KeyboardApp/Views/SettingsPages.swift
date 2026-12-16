@@ -59,6 +59,20 @@ struct LayoutSettingsView: View {
             }
 
             Section {
+                ForEach(Language.allCases, id: \.self) { language in
+                    Toggle(language.displayName.localizedCapitalized, isOn: Binding(
+                        get: { settings.languages.contains(language) },
+                        set: { settings.setLanguage(language, active: $0) }
+                    ))
+                    .disabled(settings.languages == [language])
+                }
+            } header: {
+                Text("Langues de frappe")
+            } footer: {
+                Text("Swyp reconnaît la langue pendant la frappe, parmi celles qui sont activées. Moins il y en a, plus la détection est sûre.")
+            }
+
+            Section {
                 Toggle(isOn: $settings.numberRow) {
                     Label("Rangée de chiffres", systemImage: "number")
                 }
@@ -125,7 +139,7 @@ struct SuggestionSettingsView: View {
                     .disabled(!settings.predictionsEnabled)
                 Toggle("Apprendre mes mots", isOn: $settings.learningEnabled)
             } footer: {
-                Text("Après une pause, touche la suggestion marquée ✓ pour corriger le dernier mot en français ou en anglais. Swyp utilise des règles locales et, si disponible, Apple Intelligence sur l’iPhone. Retour arrière annule la correction. Retrouve tes mots appris dans Données › Mots appris.")
+                Text("Après une pause, touche la suggestion marquée ✓ pour corriger le dernier mot en français, en anglais ou en espagnol. Swyp utilise des règles locales et, si disponible, Apple Intelligence sur l’iPhone. Retour arrière annule la correction. Retrouve tes mots appris dans Données › Mots appris.")
             }
         }
         .navigationTitle("Suggestions")

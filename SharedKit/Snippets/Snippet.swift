@@ -39,17 +39,17 @@ public struct RenderedSnippet: Equatable, Sendable {
 
 /// Remplace les variables d'un snippet.
 public enum SnippetRenderer {
-    /// Variables proposées dans l'app (nom français, alias anglais acceptés aussi).
+    /// Variables proposées dans l'app (nom dans la langue de l'interface ; les autres sont acceptés aussi).
     public static var variables: [(token: String, label: String)] { [
-        ("{date}", tr("Date du jour")),
+        (tr("{date}"), tr("Date du jour")),
         (tr("{heure}"), tr("Heure")),
         (tr("{presse-papiers}"), tr("Contenu du presse-papiers")),
         (tr("{curseur}"), tr("Position du curseur après l'insertion")),
     ] }
 
-    private static let dateTokens = ["{date}"]
-    private static let timeTokens = ["{heure}", "{time}"]
-    private static let clipboardTokens = ["{presse-papiers}", "{clipboard}"]
+    private static let dateTokens = ["{date}", "{fecha}"]
+    private static let timeTokens = ["{heure}", "{time}", "{hora}"]
+    private static let clipboardTokens = ["{presse-papiers}", "{clipboard}", "{portapapeles}"]
     private static let cursorTokens = ["{curseur}", "{cursor}"]
 
     /// Le rendu a-t-il besoin du presse-papiers ? (Sa lecture est asynchrone, et seulement si nécessaire.)

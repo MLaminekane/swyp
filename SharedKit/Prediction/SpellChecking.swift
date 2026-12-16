@@ -74,19 +74,16 @@ public final class SystemSpellChecker: SpellChecking {
     }
 }
 
-/// Détection de la langue en cours de frappe (français / anglais).
+/// Détection de la langue en cours de frappe, parmi les langues actives.
 /// Biaisée vers la langue actuelle pour ne pas basculer sur un mot isolé.
 public final class LanguageDetector {
-    private lazy var recognizer: NLLanguageRecognizer = {
-        let value = NLLanguageRecognizer()
-        value.languageConstraints = [.french, .english]
-        return value
-    }()
+    private lazy var recognizer = NLLanguageRecognizer()
 
     public init() {}
 
     /// Deux indices nets dans les trois derniers mots permettent de changer de langue
     /// au milieu d’un message. Les mots partagés, prénoms et sigles restent neutres.
+    private static let commonWords: [Language: Set<String>] = [.french: french, .english: english, .spanish: spanish]
     private static let french: Set<String> = [
         "je", "tu", "vous", "nous", "ils", "elle", "elles", "suis", "es", "est", "sont", "pas",
         "bonjour", "salut", "merci", "beaucoup", "demain", "avec", "pour", "dans", "une", "les",
@@ -98,32 +95,42 @@ public final class LanguageDetector {
         "can", "could", "would", "will", "want", "have", "please", "what", "where", "very", "good"
     ]
 
-    public func detect(in text: String, current: Language) -> Language {
+    private static let spanish: Set<String> = [
+        "yo", "tú", "él", "ella", "ellos", "nosotros", "usted", "ustedes", "soy", "eres", "es", "está", "estoy",
+        "estás", "son", "hola", "gracias", "buenos", "buenas", "mañana", "con", "para", "por", "una", "los", "las",
+        "el", "que", "qué", "cómo", "muy", "bien", "puedo", "puedes", "quiero", "quieres", "hacer", "mi", "y",
+        "pero", "porque", "tengo", "tienes", "no", "del", "favor"
+    ]
+
+    public func detect(in text: String, current: Language, among languages: [Language] = [.french, .english]) -> Language {
+        guard languages.count > 1 else { return languages.first ?? current }
         let sentence = text.suffix(160).split(whereSeparator: { ".!?…".contains($0) || $0.isNewline }).last
         guard let sentence else { return current }
         let words = sentence.split(whereSeparator: { !$0.isLetter }).suffix(6).map { $0.lowercased() }
         guard words.count >= 2 else { return current }
         let votes = words.suffix(3).compactMap { word -> Language? in
-            if Self.french.contains(word) { return .french }
-            if Self.english.contains(word) { return .english }
-            return nil
+            // Un mot commun à deux langues actives (« es », « que ») ne départage rien.
+            let matches = languages.filter { Self.commonWords[$0]?.contains(word) == true }
+            return matches.count == 1 ? matches[0] : nil
         }
         if votes.count >= 2, votes.last == votes.dropLast().last { return votes.last ?? current }
         guard words.count >= 3, votes.count < 2, votes.last != current else { return current }
         let sample = words.joined(separator: " ")
         recognizer.reset()
-        recognizer.languageHints = current == .french
-            ? [.french: 0.6, .english: 0.4]
-            : [.english: 0.6, .french: 0.4]
+        recognizer.languageConstraints = languages.map(\.natural)
+        let share = 0.4 / Double(max(languages.count - 1, 1))
+        recognizer.languageHints = Dictionary(languages.map { ($0.natural, $0 == current ? 0.6 : share) },
+                                              uniquingKeysWith: max)
         recognizer.processString(sample)
-        let hypotheses = recognizer.languageHypotheses(withMaximum: 2)
+        let hypotheses = recognizer.languageHypotheses(withMaximum: languages.count)
         guard let (best, probability) = hypotheses.max(by: { $0.value < $1.value }), probability >= 0.8 else {
             return current
         }
-        switch best {
-        case .french: return .french
-        case .english: return .english
-        default: return current
-        }
+        return languages.first { $0.natural == best } ?? current
     }
+}
+
+extension Language {
+    /// Équivalent dans NaturalLanguage.
+    public var natural: NLLanguage { NLLanguage(rawValue: rawValue) }
 }

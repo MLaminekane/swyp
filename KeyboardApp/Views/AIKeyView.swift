@@ -269,7 +269,7 @@ struct AIKeyView: View {
 
             Section("Dans le clavier") {
                 Label("Dans ✨ › Texte, choisis Répondre, Améliorer ou Résumer. Pour un message reçu, copie-le puis touche le compteur de texte et Coller.", systemImage: "sparkles")
-                Label("Traduction en direct utilise Apple Intelligence sur cet iPhone. Tape ton brouillon, choisis FR ou EN, puis valide avant de l’insérer. Les traductions ponctuelles se trouvent dans Style et langues.", systemImage: "globe")
+                Label("Traduction en direct utilise Apple Intelligence sur cet iPhone. Tape ton brouillon, choisis la langue, puis valide avant de l’insérer. Les traductions ponctuelles se trouvent dans Style et langues.", systemImage: "globe")
                 Label("Agit sur la sélection, sinon sur le texte autour du curseur. Aperçu d'abord, puis « Remplacer » ou « Ajouter ». « Annuler la modification » ou ⌫ juste après remet l'original.", systemImage: "hand.tap")
             }
             .font(.footnote)

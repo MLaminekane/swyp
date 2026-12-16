@@ -4,16 +4,25 @@ import Foundation
 public enum Language: String, CaseIterable, Sendable {
     case french = "fr"
     case english = "en"
+    case spanish = "es"
 
     /// Libellé affiché sur la barre d'espace.
     public var displayName: String {
         switch self {
         case .french: "français"
         case .english: "English"
+        case .spanish: "español"
         }
     }
 
-    public var other: Language { self == .french ? .english : .french }
+    /// Nom en anglais, pour les consignes données aux modèles.
+    public var englishName: String {
+        switch self {
+        case .french: "French"
+        case .english: "English"
+        case .spanish: "Spanish"
+        }
+    }
 }
 
 /// Ce que le moteur sait du texte avant le curseur.
@@ -86,7 +95,8 @@ public enum Tokenizer {
                 tokens.append(.sentenceEnd)
             } else {
                 index += 1
-                if !character.isWhitespace, tokens.last != .contextBreak { tokens.append(.contextBreak) }
+                // « ¿ » et « ¡ » ouvrent la phrase : le contexte reste celui d'avant.
+                if !character.isWhitespace, character != "¿", character != "¡", tokens.last != .contextBreak { tokens.append(.contextBreak) }
             }
         }
         return tokens

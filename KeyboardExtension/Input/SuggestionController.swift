@@ -82,7 +82,7 @@ final class SuggestionController {
                         model: .onDevice, action: .fix, text: sample.phrase,
                         preferences: "Correct only grammatical agreement of the last word. Keep all other words exactly unchanged. Return the sentence in its original language.",
                         onText: { _ in })
-                    guard let change = sample.checkedChange(result) else { return }
+                    guard let change = sample.checkedChange(result, language: self?.state.language ?? .french) else { return }
                     correction = change
                 }
                 guard !Task.isCancelled, let self, self.grammarSample() == sample else { return }
@@ -113,6 +113,12 @@ final class SuggestionController {
     /// Crée le moteur, ou change l'endroit où l'on apprend si l'Accès complet a changé.
     /// Sans Accès complet, l'App Group est inaccessible : l'apprentissage reste en mémoire.
     func prepare() {
+        // Une langue désactivée dans l'app ne doit plus servir, même si elle était en cours.
+        if !state.settings.languages.contains(state.language), let first = state.settings.languages.first {
+            state.assign(\.language, first)
+            lastLanguageSample = nil
+        }
+        defer { engine?.languages = state.settings.languages }
         let persistent = state.hasFullAccess && state.settings.learningEnabled
         guard engine == nil || persistent != learningIsPersistent ||
                 (engine?.personal != nil) != state.settings.learningEnabled else { return }
@@ -168,7 +174,8 @@ final class SuggestionController {
     func warmUpSpellChecker() {
         warmUpTask?.cancel()
         warmUpTask = Task { [weak self] in
-            for language in [self?.state.language, self?.state.language.other].compactMap({ $0 }) {
+            guard let state = self?.state else { return }
+            for language in [state.language] + state.settings.languages.filter({ $0 != state.language }) {
                 try? await Task.sleep(for: .milliseconds(400))
                 guard !Task.isCancelled, let self else { return }
                 self.engine?.warmUpSpellChecker(language)
@@ -403,7 +410,7 @@ final class SuggestionController {
     func removesSpace(before punctuation: String) -> Bool {
         guard lastInsertWasSuggestion else { return false }
         if [".", ",", ")", "…"].contains(punctuation) { return true }
-        return state.language == .english && ["?", "!", ":", ";"].contains(punctuation)
+        return state.language != .french && ["?", "!", ":", ";"].contains(punctuation)
     }
 
     // MARK: Swipe
@@ -475,7 +482,7 @@ final class SuggestionController {
         let sample = String(text.suffix(160)).trimmingCharacters(in: .whitespacesAndNewlines)
         guard !sample.isEmpty, sample != lastLanguageSample else { return }
         lastLanguageSample = sample
-        state.assign(\.language, detector.detect(in: sample, current: state.language))
+        state.assign(\.language, detector.detect(in: sample, current: state.language, among: state.settings.languages))
     }
 }
 
@@ -530,7 +537,27 @@ struct GrammarSample: Equatable {
         (["i","he she it","we you they"], [
             ["am","is","are"], ["have","has","have"], ["do","does","do"],
             ["was","was","were"], ["go","goes","go"]
-        ] + englishForms)
+        ] + englishForms),
+        (["yo", "tú", "él ella usted", "nosotros nosotras", "vosotros vosotras", "ellos ellas ustedes"], [
+            ["soy","eres","es","somos","sois","son"],
+            ["estoy","estás","está","estamos","estáis","están"],
+            ["tengo","tienes","tiene","tenemos","tenéis","tienen"],
+            ["voy","vas","va","vamos","vais","van"],
+            ["hago","haces","hace","hacemos","hacéis","hacen"],
+            ["puedo","puedes","puede","podemos","podéis","pueden"],
+            ["quiero","quieres","quiere","queremos","queréis","quieren"],
+            ["vivo","vives","vive","vivimos","vivís","viven"],
+            ["pienso","piensas","piensa","pensamos","pensáis","piensan"]
+        ] + spanishForms)
+    ]
+
+    private static let spanishForms = [
+        "habl", "trabaj", "lleg", "mir", "pas", "esper", "necesit", "estudi", "compr", "llam"
+    ].map { stem in ["o", "as", "a", "amos", "áis", "an"].map { stem + $0 } }
+
+    /// « Para nosotros es importante » : après une préposition, le pronom n'est pas le sujet.
+    private static let spanishPrepositions: Set<String> = [
+        "para", "con", "de", "a", "por", "sin", "en", "entre", "sobre", "según", "contra", "hacia"
     ]
 
     var local: String? {
@@ -546,6 +573,10 @@ struct GrammarSample: Equatable {
            !["et", "mais", "car", "que", "si", "quand", "alors"].contains(words[words.count - 3]) {
             return nil
         }
+        if words.count > 2, Self.spanishPrepositions.contains(String(words[words.count - 3])),
+           Self.groups[2].subjects.contains(where: { $0.split(separator: " ").contains(subject) }) {
+            return nil
+        }
         for group in Self.groups {
             guard let index = group.subjects.firstIndex(where: { $0.split(separator: " ").contains(subject) }) else { continue }
             for forms in group.verbs where forms.contains(word) {
@@ -556,7 +587,7 @@ struct GrammarSample: Equatable {
         return nil
     }
 
-    func checkedChange(_ response: String) -> String? {
+    func checkedChange(_ response: String, language: Language = .french) -> String? {
         let result = response.trimmingCharacters(in: .whitespacesAndNewlines.union(.punctuationCharacters))
         let prefix = phrase.dropLast(word.count)
         guard result.hasPrefix(prefix) else { return nil }
@@ -566,7 +597,10 @@ struct GrammarSample: Equatable {
               change.prefix(2) == word.prefix(2), abs(change.count - word.count) <= 4 else { return nil }
         // Refuser une substitution lexicale qui partage seulement les premières lettres.
         let stem = word.commonPrefix(with: change)
-        let endings: Set<String> = ["", "s", "x", "e", "es", "ent", "nt", "t", "ez", "ons", "er",
+        let endings: Set<String> = language == .spanish
+            ? ["", "s", "n", "o", "a", "os", "as", "e", "es", "en", "an", "amos", "emos", "imos", "áis", "éis", "ís",
+               "é", "ó", "aste", "ió", "aron", "ieron", "mos"]
+            : ["", "s", "x", "e", "es", "ent", "nt", "t", "ez", "ons", "er",
                                     "é", "ée", "és", "ées", "ais", "ait", "aient", "ions", "iez", "aux", "al"]
         guard endings.contains(String(word.dropFirst(stem.count))),
               endings.contains(String(change.dropFirst(stem.count))) else { return nil }

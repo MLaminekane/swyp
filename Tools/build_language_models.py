@@ -5,8 +5,10 @@ Source : phrases Tatoeba (https://tatoeba.org), licence CC-BY 2.0 FR.
 
     curl -O https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2
     curl -O https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2
+    curl -O https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences.tsv.bz2
     python3 Tools/build_language_models.py fr fra_sentences.tsv.bz2
     python3 Tools/build_language_models.py en eng_sentences.tsv.bz2
+    python3 Tools/build_language_models.py es spa_sentences.tsv.bz2
 
 Le découpage en mots DOIT rester identique à SharedKit/Prediction/Tokenizer.swift.
 """
@@ -23,7 +25,7 @@ OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "SharedKit", "Resourc
 # Élisions françaises séparées du mot suivant : « l'arbre » → « l' » + « arbre ».
 FRENCH_ELISIONS = {"l", "d", "j", "m", "n", "s", "t", "c", "qu", "jusqu", "lorsqu", "puisqu", "quoiqu"}
 # Prénoms omniprésents dans Tatoeba (« Tom », « Mary ») : ils fausseraient les prédictions.
-EXCLUDED = {"tom", "mary", "marie", "tom's", "mary's"}
+EXCLUDED = {"tom", "mary", "marie", "maría", "tom's", "mary's"}
 
 SENTENCE_START = "<s>"
 MAX_WORDS = 60_000
@@ -54,6 +56,8 @@ def segments(text: str, language: str):
     """Découpe une phrase en suites de mots sans ponctuation entre eux.
     Renvoie des tuples (début_de_phrase, [mots])."""
     text = unicodedata.normalize("NFC", text.replace("’", "'"))
+    # « ¿ » et « ¡ » ouvrent la phrase sans couper le contexte, comme dans Tokenizer.swift.
+    text = re.sub("[¿¡]", " ", text)
     current, at_start, result = [], True, []
 
     def flush(next_is_start):
@@ -97,7 +101,8 @@ def build(language: str, corpus: str):
             lowered = [w.lower() for w in words]
             for index, (word, low) in enumerate(zip(words, lowered)):
                 unigrams[low] += 1
-                if not (at_start and index == 0):
+                # En espagnol, une citation rouvre une phrase (« dijo: "Hola" ») : sa majuscule ne compte pas.
+                if index > 0 or not (at_start or language == "es"):
                     surface[low][word] += 1
             context = ([SENTENCE_START] if at_start else []) + lowered
             for a, b in zip(context, context[1:]):
@@ -161,6 +166,6 @@ def build(language: str, corpus: str):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("fr", "en"):
-        sys.exit("Usage : build_language_models.py fr|en corpus.tsv.bz2")
+    if len(sys.argv) != 3 or sys.argv[1] not in ("fr", "en", "es"):
+        sys.exit("Usage : build_language_models.py fr|en|es corpus.tsv.bz2")
     build(sys.argv[1], sys.argv[2])

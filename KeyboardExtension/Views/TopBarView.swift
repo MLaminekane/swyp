@@ -238,8 +238,9 @@ struct TopBarView: View {
             ai.switchSection()
         } label: {
             Text(title)
+                .lineLimit(1).minimumScaleFactor(0.7)
                 .font(.system(size: 14, weight: selected ? .semibold : .regular))
-                .frame(width: 54, height: 34)
+                .frame(width: title.count > 8 ? 80 : 54, height: 34)   // « Herramientas »
                 .background(selected ? theme.key : Color.clear, in: Capsule())
                 .contentShape(Rectangle())
         }

@@ -135,8 +135,10 @@ extension SwipeRealVocabularyTests {
     @Test func tracesDecales() {
         let engine = SuggestionEngine(personal: nil, spellChecker: NoSpellChecker())
         for language in Language.allCases {
-            let board = keyboard(language == .french ? .azerty : .qwerty)
-            let words = language == .french
+            let board = keyboard(.standard(for: language))
+            let words = language == .spanish
+                ? ["gracias", "mañana", "trabajo", "siempre", "noche", "pero", "cuando", "tiempo", "amigos", "trabajar"]
+                : language == .french
                 ? ["bonjour", "demain", "merci", "maison", "salut", "soir", "avec", "pour", "mais", "travailler", "toujours", "encore"]
                 : ["thanks", "hello", "because", "tomorrow", "people", "with", "could", "about", "would", "today", "sometimes", "work"]
             let context = Tokenizer.context(before: "", language: language)

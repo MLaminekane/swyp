@@ -382,8 +382,15 @@ struct KeyboardTests {
 
     @Test func allActionsFit() {
         #expect(DevTool.allCases.count + 3 == 8)
-        #expect(AIPanelView.primary.count + 3 == 8 && AIPanelView.secondary.count + 3 == 8)
-        #expect(Set((AIPanelView.primary + AIPanelView.secondary).map(\.settingKey)) == Set(AIAction.presets.map(\.settingKey)))
+        #expect(AIPanelView.primary.count + 3 == 8 && AIPanelView.secondary.count + 2 + 3 == 8)
+        let translations = Language.allCases.map(AIAction.translate)
+        #expect(Set((AIPanelView.primary + AIPanelView.secondary + translations).map(\.settingKey)) == Set(AIAction.presets.map(\.settingKey)))
+        typealias Panel = AIPanelView
+        #expect(Panel.translations(languages: [.french, .english], current: .french) == [.translateFrench, .translateEnglish])
+        #expect(Panel.translations(languages: Language.allCases, current: .spanish) == [.translateFrench, .translateEnglish])
+        #expect(Panel.translations(languages: Language.allCases, current: .french) == [.translateEnglish, .translateSpanish])
+        #expect(Panel.translations(languages: [.spanish], current: .spanish) == [.translateEnglish, .translateSpanish])
+        #expect(Panel.translations(languages: [.english], current: .english) == [.translateEnglish, .translateFrench])
         for size in [CGSize(width: 304, height: 198), CGSize(width: 424, height: 216), CGSize(width: 800, height: 152)] {
             let grid = AIPanelView.ActionGrid(size: size)
             let rows = CGFloat(8 / grid.columns)
@@ -1112,5 +1119,30 @@ extension KeyboardTests {
             #expect(activations == tools)
             activations.removeAll()
         }
+    }
+}
+
+extension KeyboardTests {
+    @Test func espagnolDansLeClavier() {
+        let k = KeyboardFixture()
+        k.state.settings.languages = [.spanish, .english]
+        k.state.language = .french
+        k.suggestions.prepare()
+        #expect(k.state.language == .spanish)   // le français n'est plus actif
+        let doc = k.host.document
+        doc.autocorrectionType = .default
+        doc.before = "Hola, te veo manana"
+        k.actions.insertSpace()
+        #expect(doc.before == "Hola, te veo mañana ")
+    }
+
+    @Test(arguments: [("yo habla", "hablo"), ("ellos tiene", "tienen"), ("hoy nosotros va", "vamos")])
+    func accordsEspagnols(phrase: String, expected: String) {
+        #expect(GrammarSample(phrase, document: nil)?.local == expected)
+    }
+
+    @Test(arguments: ["para nosotros es", "uno de ellos es", "yo hablo", "ella está"])
+    func accordsEspagnolsCorrects(phrase: String) {
+        #expect(GrammarSample(phrase, document: nil)?.local == nil)
     }
 }
