@@ -17,6 +17,23 @@ struct LocalizationTests {
         #expect(undoTitle == "Annuler" && tr("Presse-papiers") == "Presse-papiers")   // tests lancés en français
     }
 
+    @Test func langueDesMenusEnregistree() throws {
+        let name = UUID().uuidString
+        let defaults = try #require(UserDefaults(suiteName: name))
+        defer { defaults.removePersistentDomain(forName: name) }
+        let store = SettingsStore(defaults: defaults)
+        var settings = store.load()
+        #expect(settings.menuLanguage == nil)
+        settings.menuLanguage = .spanish
+        store.save(settings)
+        #expect(store.load().menuLanguage == .spanish)
+        settings.menuLanguage = nil
+        store.save(settings)
+        #expect(store.load().menuLanguage == nil)
+        #expect(AppLanguage.locale(for: .spanish).language.languageCode == .spanish)
+        #expect(AppLanguage.locale(for: .spanish).region == Locale.current.region)
+    }
+
     /// Les variables proposées en anglais doivent être reconnues à l'insertion.
     @Test func variablesAnglaises() throws {
         let english = try table("en")

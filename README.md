@@ -50,7 +50,7 @@ On first run, `build.sh` creates `Config/Local.xcconfig` with your team and a un
 
 The Xcode project is generated: edit `project.yml`, not the `.xcodeproj`.
 
-Strings are written in French in the code and translated into English and Spanish in `SharedKit/Localization/Localizable.xcstrings`. The app and keyboard follow the iPhone's language.
+Strings are written in French in the code and translated into English and Spanish in `SharedKit/Localization/Localizable.xcstrings`. The app and keyboard follow the iPhone's language, unless another one is chosen in Layout › Menu Language.
 
 | Folder | Contents |
 |---|---|

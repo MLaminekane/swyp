@@ -1,20 +1,50 @@
 import Foundation
+import os
 
 /// Textes affichés : écrits en français dans le code, traduits dans `Localizable.xcstrings`
 /// (copié dans l'app, le clavier et SharedKit). Les littéraux passés directement à SwiftUI
 /// (`Text("…")`, `Button("…")`) sont traduits sans aide ; `tr` sert partout où il faut un `String`.
 public func tr(_ text: String.LocalizationValue) -> String {
-    String(localized: text, bundle: AppLanguage.bundle)
+    String(localized: text, bundle: AppLanguage.texts)
 }
 
 /// « Annuler » au sens de défaire (Undo), distinct du bouton « Annuler » (Cancel).
-public var undoTitle: String { String(localized: "undo", defaultValue: "Annuler", bundle: AppLanguage.bundle) }
+public var undoTitle: String { String(localized: "undo", defaultValue: "Annuler", bundle: AppLanguage.texts) }
 
 public enum AppLanguage {
     static let bundle = Bundle(for: Token.self)
     private final class Token {}
 
-    /// Langue de l'interface, selon celle de l'iPhone.
+    private struct Menus {
+        var choice: Language?
+        var bundle: Bundle?
+    }
+    private static let menus = OSAllocatedUnfairLock(uncheckedState: Menus())
+
+    /// Réglage « Langue des menus » ; nil : la langue de l'iPhone.
+    /// Sans effet sur la frappe, dont les langues se règlent à part.
+    public static func setMenus(_ choice: Language?) {
+        menus.withLockUnchecked {
+            guard $0.choice != choice else { return }
+            let path = choice.flatMap { bundle.path(forResource: $0.rawValue, ofType: "lproj") }
+            $0 = Menus(choice: choice, bundle: path.flatMap(Bundle.init(path:)))
+        }
+    }
+
+    /// Langue affichée dans les menus.
+    public static var menuLanguage: Language { menus.withLockUnchecked { $0.choice } ?? current }
+
+    /// Textes lus par `tr`.
+    static var texts: Bundle { menus.withLockUnchecked { $0.bundle } ?? bundle }
+
+    /// À placer dans l'environnement SwiftUI, pour les littéraux (`Text("…")`) et les dates.
+    /// La région de l'iPhone est gardée.
+    public static func locale(for choice: Language?) -> Locale {
+        guard let choice else { return .current }
+        return Locale(identifier: choice.rawValue + (Locale.current.region.map { "_" + $0.identifier } ?? ""))
+    }
+
+    /// Langue de l'iPhone parmi celles de Swyp. Sert aux choix par défaut de la frappe.
     public static let current = bundle.preferredLocalizations.first
         .flatMap { Language(rawValue: String($0.prefix(2))) } ?? .french
 

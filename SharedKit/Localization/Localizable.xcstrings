@@ -1330,6 +1330,22 @@
         }
       }
     },
+    "Automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automático"
+          }
+        }
+      }
+    },
     "Automatique (%@)": {
       "localizations": {
         "en": {
@@ -4562,6 +4578,22 @@
         }
       }
     },
+    "Langue des menus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu Language"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma de los menús"
+          }
+        }
+      }
+    },
     "Langue non prise en charge par Apple Intelligence.": {
       "localizations": {
         "en": {
@@ -5630,6 +5662,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posición del cursor tras la inserción"
+          }
+        }
+      }
+    },
+    "Pour l'app et le clavier. Automatique : la langue de l'iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For the app and the keyboard. Automatic uses your iPhone's language."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para la app y el teclado. Automático: el idioma del iPhone."
           }
         }
       }

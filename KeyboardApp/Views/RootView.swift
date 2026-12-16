@@ -66,6 +66,7 @@ struct RootView: View {
         }
         // Faire défiler ferme le clavier, sur tous les écrans (accueil, clés API, snippets, données).
         .scrollDismissesKeyboard(.immediately)
+        .environment(\.locale, AppLanguage.locale(for: model.settings.menuLanguage))
     }
 
     private func refresh() {

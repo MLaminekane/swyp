@@ -73,6 +73,17 @@ struct LayoutSettingsView: View {
             }
 
             Section {
+                Picker("Langue des menus", selection: $settings.menuLanguage) {
+                    Text("Automatique").tag(Language?.none)
+                    ForEach(Language.allCases, id: \.self) { language in
+                        Text(verbatim: language.displayName.localizedCapitalized).tag(Language?.some(language))
+                    }
+                }
+            } footer: {
+                Text("Pour l'app et le clavier. Automatique : la langue de l'iPhone.")
+            }
+
+            Section {
                 Toggle(isOn: $settings.numberRow) {
                     Label("Rangée de chiffres", systemImage: "number")
                 }

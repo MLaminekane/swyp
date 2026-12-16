@@ -7,13 +7,17 @@ import SharedKit
 @MainActor
 @Observable
 final class SettingsViewModel {
-    var settings: KeyboardSettings
+    var settings: KeyboardSettings {
+        // Avant le réaffichage, pour que les textes soient relus dans la bonne langue.
+        didSet { AppLanguage.setMenus(settings.menuLanguage) }
+    }
     private(set) var snippetCount = 0
     private let store: SettingsStore
 
     init(store: SettingsStore = SettingsStore()) {
         self.store = store
         settings = store.loadForUse()
+        AppLanguage.setMenus(settings.menuLanguage)
         refreshCounts()
     }
 

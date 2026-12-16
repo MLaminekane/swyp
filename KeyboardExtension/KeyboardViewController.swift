@@ -35,6 +35,7 @@ final class KeyboardViewController: UIInputViewController {
         // retient la hauteur annoncée à l'ouverture. Une hauteur qui change pendant l'apparition
         // laissait le clavier recouvrir le champ.
         state.assign(\.settings, SettingsStore().loadForUse())
+        AppLanguage.setMenus(state.settings.menuLanguage)
         // L'Info.plist annonce le français ; un iPhone dans une autre langue attend un clavier de cette langue.
         switch AppLanguage.current {
         case .french: break
@@ -149,6 +150,7 @@ final class KeyboardViewController: UIInputViewController {
 
     private func reloadSettings() {
         state.assign(\.settings, SettingsStore().loadForUse())
+        AppLanguage.setMenus(state.settings.menuLanguage)
         state.assign(\.hasFullAccess, hasFullAccess)
         // Pour l'app : « clavier actif, Accès complet » (sans Accès complet, l'App Group est illisible).
         if hasFullAccess {

@@ -30,6 +30,8 @@ public struct KeyboardSettings: Sendable, Equatable {
     public var layout: KeyboardLayoutType = .standard(for: AppLanguage.current)
     /// Langues de frappe actives, au moins une. La première sert à l'ouverture du clavier.
     public var languages: [Language] = AppLanguage.typingLanguages
+    /// Langue des menus de l'app et du clavier ; nil : celle de l'iPhone.
+    public var menuLanguage: Language?
     public var showsEmojiKey = true
     /// Rangée de chiffres 1–0 au-dessus des lettres.
     public var numberRow = false
@@ -104,6 +106,7 @@ public struct SettingsStore {
         static let tools = "settings.tools"
         static let layout = "settings.layout"
         static let languages = "settings.languages"
+        static let menuLanguage = "settings.menuLanguage"
         static let showsEmojiKey = "settings.showsEmojiKey"
         static let numberRow = "settings.numberRow"
         static let periodKey = "settings.periodKey"
@@ -154,6 +157,7 @@ public struct SettingsStore {
         }
         let languages = (defaults.stringArray(forKey: Key.languages) ?? []).compactMap(Language.init(rawValue:))
         if !languages.isEmpty { settings.languages = languages }
+        settings.menuLanguage = defaults.string(forKey: Key.menuLanguage).flatMap(Language.init(rawValue:))
         settings.showsEmojiKey = bool(Key.showsEmojiKey, default: settings.showsEmojiKey)
         settings.numberRow = bool(Key.numberRow, default: settings.numberRow)
         settings.showsPeriodKey = bool(Key.periodKey, default: settings.showsPeriodKey)
@@ -201,6 +205,7 @@ public struct SettingsStore {
         defaults.set(settings.tools.map(\.rawValue), forKey: Key.tools)
         defaults.set(settings.layout.rawValue, forKey: Key.layout)
         defaults.set(settings.languages.map(\.rawValue), forKey: Key.languages)
+        defaults.set(settings.menuLanguage?.rawValue ?? "auto", forKey: Key.menuLanguage)
         defaults.set(settings.showsEmojiKey, forKey: Key.showsEmojiKey)
         defaults.set(settings.numberRow, forKey: Key.numberRow)
         defaults.set(settings.showsPeriodKey, forKey: Key.periodKey)

@@ -75,6 +75,8 @@ struct KeyboardRootView: View {
                 .allowsHitTesting(false)
         }
         .environment(\.colorScheme, scheme)
+        .environment(\.locale, AppLanguage.locale(for: state.settings.menuLanguage))
+        .id(state.settings.menuLanguage)   // les textes de `tr` ne sont pas suivis par SwiftUI
         .hidesScrollEdgeEffects()
     }
 
